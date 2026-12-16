@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+node_modules/
+.DS_Store
+
+# Downloaded data and SLURM logs
+data/
+runs/slurm-*.out
+
+# Secrets never go in the repository
+.env
+secrets.yaml

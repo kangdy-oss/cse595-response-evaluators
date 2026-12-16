@@ -1,0 +1,204 @@
+{
+  "kind": "candidate",
+  "code_sha256": "9a0638eff098c7e0f4c9d13d7c61e7c3def9573e07a87ed8e9227483b9ec940e",
+  "combined_score": 0.5041498356311499,
+  "reference_label": "length_only",
+  "candidates": [
+    {
+      "code_sha256": "9a0638eff098c7e0f4c9d13d7c61e7c3def9573e07a87ed8e9227483b9ec940e",
+      "combined_score": 0.5041498356311499,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "ea68f8dc834585b4b3fccfc6cab70031454eb7c9f77d8d740a6ab7da2a55d1ea",
+      "evaluation_attempt": "attempt-f0kbhoey",
+      "in_loop_score": 0.5045852578913205
+    },
+    {
+      "code_sha256": "819ef892dccb35050c37d89fa74284157481e4f62da3280d050c22761b842c4c",
+      "combined_score": 0.50378606244751,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "993e6876351b551c28ab4cd2a9e4276e891a48b15abf0da262e0e4e461bee206",
+      "evaluation_attempt": "attempt-g4k0skj0",
+      "in_loop_score": 0.5040881979642192
+    },
+    {
+      "code_sha256": "25e6d1a591d961db2c4e5a468087667d3621b08a6bde27b4443eb7422ca8c773",
+      "combined_score": 0.5037636332205321,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "f60ac590e0d8eeda71ef1e60d71bcb96fe3c6ef029a78fee6e0d0fff79d455bd",
+      "evaluation_attempt": "attempt-8mo8_zaj",
+      "in_loop_score": 0.5042918085496663
+    },
+    {
+      "code_sha256": "dbc26d0766adab9dd11a924a4ca374ec37be47622a08d4f6af1cb8ef5f17d433",
+      "combined_score": 0.5037636332205321,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "9cc0b286277c8853b76bde222054352ba3c4aa7ba5ae6bcdb539ae9161e6ee01",
+      "evaluation_attempt": "attempt-79cfumw1",
+      "in_loop_score": 0.5042918085496663
+    },
+    {
+      "code_sha256": "3f5d046b28917394a1aaa87492e4d0647332acdd8666448edebd7a7a086271b5",
+      "combined_score": 0.5034953787783806,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "d5fa5b6d7b4703e35eb6bc1c7186bbc2b2bfc6015e9566f8ecbb5fe8980bbd7f",
+      "evaluation_attempt": "attempt-8dpebre3",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "fbd5b42a7e9a52dbb31849d4ecf5bc7203d0d14aa2a1b9d5c1ecfa4c41916598",
+      "combined_score": 0.5034953787783806,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "3a5c14fb3095a020b97959bcc13e3c6954721e41b60f9cbcf82e987f8492758e",
+      "evaluation_attempt": "attempt-tbd0y47c",
+      "in_loop_score": 0.5040605658283546
+    },
+    {
+      "code_sha256": "40a64a037a8d3e6e22f2f091bae4a623b69acaf78adf674acfbb44169193590d",
+      "combined_score": 0.5034953787783806,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "f680bb1298500b19b2bfd3a1bed2694ba1eebe4089d4e0048624dba299929dc6",
+      "evaluation_attempt": "attempt-vgn3wo43",
+      "in_loop_score": 0.5040605658283546
+    },
+    {
+      "code_sha256": "5b9e5a6e396518c120f14514ecec4287eb9bb57b00f4dabe6983fd7bcd59a682",
+      "combined_score": 0.5034040530034658,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "fa982bec0f4d278c1673452ac91202d44bfe0b8dec310bdf2d44d6814db04cee",
+      "evaluation_attempt": "attempt-tes32os8",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "d281cf28a3b4728fdd0a82e7aa8a57290be44f4b8d5aafcf52b71b9864f82f49",
+      "combined_score": 0.5032883327861226,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "b572daf7336e4b2e6e5bf9b66b933a27bbd75710dbd2b3819971779cf51b1bc7",
+      "evaluation_attempt": "attempt-qjk79as8",
+      "in_loop_score": 0.5036525707350095
+    },
+    {
+      "code_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+      "combined_score": 0.502615260241863,
+      "feature_count": 28.0,
+      "valid": true,
+      "evaluation": "a94c2c365ea5ab5c8cc2084aa1533cde07c6cf81a04000d13bd14268d436f2dc",
+      "evaluation_attempt": "attempt-r2sv7ldc",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "482b9ab5624108763944a122a19a33fede00e5e45b13bf85b642e9dac05c0145",
+      "combined_score": 0.5018402065321456,
+      "feature_count": 30.0,
+      "valid": true,
+      "evaluation": "d676296c1d4fcd371d444388b80faa3dfa4c1b3647cdf121486d24b13b5627d2",
+      "evaluation_attempt": "attempt-_5rnla3q",
+      "in_loop_score": 0.5029586991912376
+    },
+    {
+      "code_sha256": "5f5ccb82bd8fe6202e25dd906ba53124fad45e66afbb53cd1830f5d35c4830fd",
+      "combined_score": 0.5009518294736868,
+      "feature_count": 30.0,
+      "valid": true,
+      "evaluation": "9be789a8b5d445ac2a64d05bd6d63b00536c04b0e9565743444e2e3968e39667",
+      "evaluation_attempt": "attempt-1vcn5mgj",
+      "in_loop_score": 0.5024034768085657
+    },
+    {
+      "code_sha256": "5ad7776901ca8fd2f4d3ca4df47b13a879c09596b8f947108a32dbd16738e7fa",
+      "combined_score": 0.5006543005057389,
+      "feature_count": 28.0,
+      "valid": true,
+      "evaluation": "209515a66025a6b0bf8f729dcb9c6c8444fbef393b368a31cadf1e3299785763",
+      "evaluation_attempt": "attempt-cdlyvldn",
+      "in_loop_score": 0.5021409912434535
+    },
+    {
+      "code_sha256": "e5a66f55826da2d8a535965272ac0cf9fbeafacc1094cc419cab2dc35f762d53",
+      "combined_score": 0.5001506357501384,
+      "feature_count": 30.0,
+      "valid": true,
+      "evaluation": "6a8a38f28cd2f5602c8a6b91a33b008f9af9eac1bd78f4e9e415312b4e9e260f",
+      "evaluation_attempt": "attempt-9m4fnibt",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "ab62e41a163fca9d2f78b35c34855c6ea03ba8b3611aa5f74f7a3a351334612a",
+      "combined_score": 0.5001159128520863,
+      "feature_count": 27.0,
+      "valid": true,
+      "evaluation": "90ef4df74f3d4d26372e50d684f3ed5bcd3b6eddad728b333a5984f8bad5d48f",
+      "evaluation_attempt": "attempt-imi_90hl",
+      "in_loop_score": 0.5015311610936086
+    },
+    {
+      "code_sha256": "4271622a935de5c3b65b0c2e80656a86bb44613b657308e24ff93b52d612279a",
+      "combined_score": 0.49967545241571687,
+      "feature_count": 25.0,
+      "valid": true,
+      "evaluation": "a1ce38ec45d3bda37f68ff98424abbdede3672a85e0d1deac547acd757e877d4",
+      "evaluation_attempt": "attempt-5ja06z4n",
+      "in_loop_score": null
+    }
+  ],
+  "manifest_sha256": "1bdc5c734507748bbd335d41d2204e8c2800fb13a7f1592e17a594f18f1871a7",
+  "manifest_file": "manifest.json",
+  "outer_evaluated": false,
+  "final_selection": "native",
+  "search_diagnostics": {
+    "gain_interpretation": "Compare final scores on the common held-back schedule; in-loop gain and retention are descriptive only.",
+    "seed": {
+      "code_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+      "finalist": true,
+      "in_loop_score": 0.5024058399398843,
+      "in_loop_source": "initialization",
+      "final": {
+        "code_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+        "combined_score": 0.502615260241863,
+        "feature_count": 28.0,
+        "valid": true,
+        "evaluation": "a94c2c365ea5ab5c8cc2084aa1533cde07c6cf81a04000d13bd14268d436f2dc",
+        "evaluation_attempt": "attempt-r2sv7ldc",
+        "in_loop_score": null
+      }
+    },
+    "in_loop_leader": {
+      "code_sha256": "9a0638eff098c7e0f4c9d13d7c61e7c3def9573e07a87ed8e9227483b9ec940e",
+      "final_rank": 1
+    },
+    "gain_over_seed": {
+      "in_loop": 0.002179417951436169,
+      "final": 0.0015345753892869185,
+      "retained": 0.704121661600374,
+      "best_final": 0.0015345753892869185
+    },
+    "progress": {
+      "file": "progress.json",
+      "from_proposal": 0,
+      "to_proposal": 60,
+      "interpretation": "Running peak of last-known search scores; not a common-schedule improvement measure.",
+      "peak_score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 60,
+        "league_key": null
+      },
+      "last_known_peak_auc": 0.5037555200562929,
+      "best_so_far_auc": 0.5037555200562929,
+      "best_score": 0.5045852578913205,
+      "proposals_to_best": 60,
+      "cost_to_best_usd": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial"
+    }
+  }
+}

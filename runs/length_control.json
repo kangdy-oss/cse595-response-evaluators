@@ -1,0 +1,1944 @@
+{
+  "runs": {
+    "hs-mem05-r1": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2371019555019567,
+        "evolved_plus_length": 1.235603300746815
+      },
+      "reduction_pct": {
+        "evolved": 1.6039191476218018,
+        "evolved_plus_length": 1.7231185020492146
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.12596374524574963,
+          "with_length": 0.11016609191141744
+        },
+        "response_content_precision": {
+          "alone": 0.032516025698771336,
+          "with_length": 0.108305638959114
+        },
+        "content_word_jaccard": {
+          "alone": -0.1861144626293299,
+          "with_length": -0.2175799213804508
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.18199091643108323,
+          "with_length": 0.1398286614335977
+        },
+        "response_word_count_capped": {
+          "alone": -0.026495526740109757,
+          "with_length": -0.1000321008368251
+        },
+        "response_to_user_word_ratio_capped": {
+          "alone": 0.14175560232662945,
+          "with_length": 0.08843254708104362
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.010175053608125142,
+          "with_length": -0.004272344169500869
+        },
+        "response_paragraph_count_capped": {
+          "alone": 0.001078405003614748,
+          "with_length": -0.012406599795590195
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.11642875203382239,
+          "with_length": -0.11926785988205732
+        },
+        "has_bullets": {
+          "alone": 0.23772688035588777,
+          "with_length": 0.23598208056218622
+        },
+        "has_heading": {
+          "alone": -0.006566982702323836,
+          "with_length": -0.006913836473330881
+        },
+        "has_code": {
+          "alone": -0.0006261571924802166,
+          "with_length": 0.04420166792493531
+        },
+        "has_numeric_detail": {
+          "alone": -0.09493694759007801,
+          "with_length": -0.1044567978011398
+        },
+        "response_lexical_diversity": {
+          "alone": -0.1748515444562549,
+          "with_length": -0.04643079401358579
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.025394024227730162,
+          "with_length": -0.022478849315139646
+        },
+        "has_reasoning_signal": {
+          "alone": 0.02134069839640744,
+          "with_length": 0.020335119157085274
+        },
+        "has_second_person": {
+          "alone": 0.021261862119245002,
+          "with_length": 0.0191537796345449
+        },
+        "has_refusal_signal": {
+          "alone": -0.03574497041135031,
+          "with_length": -0.03929411584306822
+        },
+        "has_apology": {
+          "alone": -0.11891716857110299,
+          "with_length": -0.11291716228080806
+        },
+        "has_hedging": {
+          "alone": -0.006720133153660856,
+          "with_length": -0.00564107678895473
+        },
+        "user_requests_list": {
+          "alone": -0.029526027441315984,
+          "with_length": -0.03652380995732967
+        },
+        "list_request_with_bullets": {
+          "alone": -0.017230315961822253,
+          "with_length": -0.01420823928304732
+        },
+        "user_requests_steps": {
+          "alone": -0.023206236199135907,
+          "with_length": -0.021258016946397645
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.01504615946171833,
+          "with_length": 0.016086839698473132
+        },
+        "user_requests_explanation": {
+          "alone": 0.026209258197779653,
+          "with_length": 0.02299383665625565
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.007146061504561105,
+          "with_length": -0.008140819134600796
+        },
+        "user_requests_code": {
+          "alone": 0.01816126964795551,
+          "with_length": 0.020074087210327482
+        },
+        "code_request_with_code": {
+          "alone": 0.023273618369125136,
+          "with_length": 0.01957444930859445
+        },
+        "recommendation_request_with_advice": {
+          "alone": 0.043603360387498194,
+          "with_length": 0.04339423775845057
+        },
+        "requested_brevity_respected": {
+          "alone": 0.019237622296235598,
+          "with_length": 0.018305110659948845
+        },
+        "yes_no_request_with_explicit_opening": {
+          "alone": 0.0392805968578058,
+          "with_length": 0.037784857812630065
+        },
+        "response_content_word_repetition_ratio": {
+          "alone": -0.25519593306324323,
+          "with_length": -0.19195210664404555
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.23239474290060572,
+        "log_prompt_words": -0.08069591140771276
+      }
+    },
+    "hs-mem05-r2": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2372351183879038,
+        "evolved_plus_length": 1.2359588061351272
+      },
+      "reduction_pct": {
+        "evolved": 1.5933276955317655,
+        "evolved_plus_length": 1.6948424680681473
+      },
+      "coefficients": {
+        "response_has_example_signal": {
+          "alone": 0.06409200165739677,
+          "with_length": 0.05519831978168109
+        },
+        "example_request_with_example_signal": {
+          "alone": 0.039677425493507765,
+          "with_length": 0.04186018799700418
+        },
+        "content_word_coverage": {
+          "alone": 0.12605072989418717,
+          "with_length": 0.11913212513022327
+        },
+        "response_content_precision": {
+          "alone": 0.29447505586180234,
+          "with_length": 0.28916527436068645
+        },
+        "content_word_jaccard": {
+          "alone": -0.3314319198380674,
+          "with_length": -0.3008216208407862
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.1648440789978492,
+          "with_length": 0.11893087369359882
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.040500941986245174,
+          "with_length": -0.014812094244347818
+        },
+        "prompt_bigram_coverage": {
+          "alone": -0.02724910282297468,
+          "with_length": -0.02932527675201848
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.12301629138568045,
+          "with_length": -0.12305686290313263
+        },
+        "has_bullets": {
+          "alone": 0.2280203053729948,
+          "with_length": 0.2386454924836956
+        },
+        "has_heading": {
+          "alone": -0.0045114001022941285,
+          "with_length": -0.004332040968761719
+        },
+        "has_code": {
+          "alone": -0.0037025328976513605,
+          "with_length": 0.03649935300011442
+        },
+        "has_numeric_detail": {
+          "alone": -0.0910996751163984,
+          "with_length": -0.09577583103521983
+        },
+        "has_url": {
+          "alone": -0.027417118008484672,
+          "with_length": -0.019577125110271154
+        },
+        "has_direct_answer_opening": {
+          "alone": 0.009760567739092424,
+          "with_length": 0.010843229135404808
+        },
+        "has_reasoning_signal": {
+          "alone": 0.010283711114325331,
+          "with_length": 0.00921336808546755
+        },
+        "response_to_user_length_balance": {
+          "alone": 0.3004086875337929,
+          "with_length": 0.2164447798963866
+        },
+        "has_refusal_signal": {
+          "alone": -0.05635779070090597,
+          "with_length": -0.05809522241024661
+        },
+        "repeated_content_word_ratio": {
+          "alone": -0.1564419689940796,
+          "with_length": -0.18870897766832317
+        },
+        "generic_response_opening": {
+          "alone": 0.013556055907536094,
+          "with_length": 0.013247796881379892
+        },
+        "recommendation_request_with_advice": {
+          "alone": 0.03007786667208506,
+          "with_length": 0.029900308708520437
+        },
+        "has_hedging": {
+          "alone": -0.003081654781019289,
+          "with_length": -0.004449996611461014
+        },
+        "user_requests_list": {
+          "alone": -0.033616917834302214,
+          "with_length": -0.03961862277787115
+        },
+        "list_request_with_bullets": {
+          "alone": -0.02459395247546417,
+          "with_length": -0.019293516237219283
+        },
+        "user_requests_steps": {
+          "alone": 0.001727343191946807,
+          "with_length": -0.0006713303163218727
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.004351600057156656,
+          "with_length": 0.006957949503211002
+        },
+        "user_requests_explanation": {
+          "alone": 0.021752890374637724,
+          "with_length": 0.018585668172749037
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.011622516145696652,
+          "with_length": -0.0121890823704075
+        },
+        "user_requests_code": {
+          "alone": 0.01791010803897426,
+          "with_length": 0.01909924225391915
+        },
+        "code_request_with_code": {
+          "alone": 0.02105831597204527,
+          "with_length": 0.018196344439673925
+        },
+        "user_requests_comparison": {
+          "alone": 0.045067155811804385,
+          "with_length": 0.045123471371481275
+        },
+        "user_asks_yes_no_question": {
+          "alone": 0.046364304028838996,
+          "with_length": 0.04166793976842284
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.14762393702737464,
+        "log_prompt_words": -0.0711552831315842
+      }
+    },
+    "hs-mem05-r3": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2351956841453886,
+        "evolved_plus_length": 1.2330856703912105
+      },
+      "reduction_pct": {
+        "evolved": 1.7555393351845527,
+        "evolved_plus_length": 1.9233646975424068
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.10291442269001652,
+          "with_length": 0.09905105683685987
+        },
+        "response_content_precision": {
+          "alone": 0.01831283167142207,
+          "with_length": 0.10426282554090152
+        },
+        "content_word_jaccard": {
+          "alone": -0.15713858441295267,
+          "with_length": -0.18781781584431528
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.17856736030734316,
+          "with_length": 0.10350434033358788
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.03438765383696417,
+          "with_length": -0.01913225569013869
+        },
+        "response_paragraph_count_capped": {
+          "alone": -0.0003409360018401526,
+          "with_length": -0.027914030582986707
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.12483519998262546,
+          "with_length": -0.12463451556382887
+        },
+        "response_content_word_diversity": {
+          "alone": -0.008862605462505422,
+          "with_length": 0.02302928749366817
+        },
+        "response_repeated_bigram_fraction": {
+          "alone": -0.1660178347182727,
+          "with_length": -0.17060531790610126
+        },
+        "has_canned_self_reference": {
+          "alone": -0.013747290308781211,
+          "with_length": -0.019761544006427337
+        },
+        "has_bullets": {
+          "alone": 0.21392779884718266,
+          "with_length": 0.2300993957722868
+        },
+        "has_heading": {
+          "alone": -0.008997300281245488,
+          "with_length": -0.008307073738260378
+        },
+        "has_concrete_example_signal": {
+          "alone": 0.06117049209068859,
+          "with_length": 0.05366045397706519
+        },
+        "has_code": {
+          "alone": 0.0018954856817601773,
+          "with_length": 0.04341558808186846
+        },
+        "has_numeric_detail": {
+          "alone": -0.10025514232022559,
+          "with_length": -0.10455316010992784
+        },
+        "has_url": {
+          "alone": -0.028513001769587338,
+          "with_length": -0.0195989552431812
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.0039316608639595185,
+          "with_length": -0.0018103686390132496
+        },
+        "has_reasoning_signal": {
+          "alone": 0.004650922592841867,
+          "with_length": 0.0022123386394290456
+        },
+        "response_to_prompt_content_word_ratio_capped": {
+          "alone": 0.16991855668753494,
+          "with_length": 0.08990085067198517
+        },
+        "has_refusal_signal": {
+          "alone": -0.034172967260004815,
+          "with_length": -0.03685134864121268
+        },
+        "has_apology": {
+          "alone": -0.10533949641569788,
+          "with_length": -0.1013315632298645
+        },
+        "has_hedging": {
+          "alone": -0.006546314203507376,
+          "with_length": -0.0073014038948577276
+        },
+        "user_requests_list": {
+          "alone": -0.03598886361635772,
+          "with_length": -0.04016306538945758
+        },
+        "list_request_with_bullets": {
+          "alone": -0.008784591634705727,
+          "with_length": -0.007480941055237611
+        },
+        "user_requests_steps": {
+          "alone": -0.014702638657371262,
+          "with_length": -0.013355457853403585
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.009170202435029265,
+          "with_length": 0.010366158538171896
+        },
+        "user_requests_explanation": {
+          "alone": 0.007777051404060032,
+          "with_length": 0.006889465906901884
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.008055068543114951,
+          "with_length": -0.008705607552983607
+        },
+        "user_requests_code": {
+          "alone": 0.01931141411685411,
+          "with_length": 0.021658189967125402
+        },
+        "code_request_with_code": {
+          "alone": 0.020253500082100882,
+          "with_length": 0.01670647220088453
+        },
+        "user_requests_comparison": {
+          "alone": 0.03692440817172021,
+          "with_length": 0.03783880327707882
+        },
+        "user_asks_yes_no_question": {
+          "alone": 0.02999761312031308,
+          "with_length": 0.025350611229733158
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.1918540260489094,
+        "log_prompt_words": -0.070454431095053
+      }
+    },
+    "hs-mem05-r4": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2382495284153214,
+        "evolved_plus_length": 1.2353461312555387
+      },
+      "reduction_pct": {
+        "evolved": 1.5126439890423171,
+        "evolved_plus_length": 1.7435731379374264
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.12173308543000586,
+          "with_length": 0.11415522920902982
+        },
+        "response_content_precision": {
+          "alone": 0.04114713260117798,
+          "with_length": 0.11856591342547301
+        },
+        "content_word_jaccard": {
+          "alone": -0.07391123485394412,
+          "with_length": -0.06903957475486566
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.16625185011204624,
+          "with_length": 0.08445092386479418
+        },
+        "response_lexical_diversity": {
+          "alone": 0.09861684518258476,
+          "with_length": 0.2002205900691918
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.052495829145173055,
+          "with_length": -0.011346048351448937
+        },
+        "response_paragraph_count_capped": {
+          "alone": -0.012790768814593479,
+          "with_length": -0.04339345359341265
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.13367412263944703,
+          "with_length": -0.14271579758730013
+        },
+        "has_bullets": {
+          "alone": 0.21809695617565378,
+          "with_length": 0.23729323806067437
+        },
+        "has_heading": {
+          "alone": -0.005451841595665377,
+          "with_length": -0.005089640320437183
+        },
+        "has_code": {
+          "alone": -0.0037905685124550014,
+          "with_length": 0.037668144605863776
+        },
+        "has_numeric_detail": {
+          "alone": -0.10609000813261805,
+          "with_length": -0.11313504261830921
+        },
+        "response_to_user_length_ratio_capped": {
+          "alone": 0.1611197463410587,
+          "with_length": 0.08765759282280504
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.004172380578411511,
+          "with_length": -0.0013031970542714336
+        },
+        "has_reasoning_signal": {
+          "alone": 0.010285026787573568,
+          "with_length": 0.00884729130986101
+        },
+        "prompt_response_bigram_overlap": {
+          "alone": -0.12381692543937547,
+          "with_length": -0.14663108661863178
+        },
+        "user_requests_examples": {
+          "alone": 0.017129273825008996,
+          "with_length": 0.010679112815164413
+        },
+        "response_has_example_signal": {
+          "alone": 0.04228874411554033,
+          "with_length": 0.024907552813536293
+        },
+        "examples_request_with_example_signal": {
+          "alone": 0.04325317459765499,
+          "with_length": 0.05099808629006581
+        },
+        "has_refusal_signal": {
+          "alone": -0.032665960584466955,
+          "with_length": -0.03708460840428298
+        },
+        "has_apology": {
+          "alone": -0.10505443982925637,
+          "with_length": -0.10121318891396167
+        },
+        "has_hedging": {
+          "alone": 0.001362037001452486,
+          "with_length": -0.002245802014174944
+        },
+        "user_requests_list": {
+          "alone": -0.04615336520870263,
+          "with_length": -0.05266681183194216
+        },
+        "list_request_with_bullets": {
+          "alone": -0.014562210619018167,
+          "with_length": -0.011006620962889652
+        },
+        "user_requests_steps": {
+          "alone": -0.003864937143840406,
+          "with_length": -0.0014359923947370734
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.0029686382550996523,
+          "with_length": 0.004618590504174701
+        },
+        "user_requests_explanation": {
+          "alone": 0.01917102277353886,
+          "with_length": 0.014495810644376057
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.01184375599796702,
+          "with_length": -0.012764843883463047
+        },
+        "user_requests_code": {
+          "alone": 0.01897318592780415,
+          "with_length": 0.01993923175878179
+        },
+        "code_request_with_code": {
+          "alone": 0.022858929719194575,
+          "with_length": 0.0201289849423196
+        },
+        "user_requests_comparison": {
+          "alone": 0.038299828784197756,
+          "with_length": 0.040020455266365086
+        },
+        "explicit_length_request_followed": {
+          "alone": 0.049855382960758005,
+          "with_length": 0.04596616926505859
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.27511828468754435,
+        "log_prompt_words": -0.07320745995700415
+      }
+    },
+    "hs-mem05-r5": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2394092300810229,
+        "evolved_plus_length": 1.2362025529121923
+      },
+      "reduction_pct": {
+        "evolved": 1.4204041389996425,
+        "evolved_plus_length": 1.675455442223639
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.18157987799236505,
+          "with_length": 0.14358763203356423
+        },
+        "response_content_precision": {
+          "alone": 0.016342813145786464,
+          "with_length": 0.10392024503154917
+        },
+        "content_word_jaccard": {
+          "alone": -0.2260768858061672,
+          "with_length": -0.22641766229188026
+        },
+        "opening_sentence_content_coverage": {
+          "alone": -0.009905640761149996,
+          "with_length": -0.006926856418226095
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.12854205896320636,
+          "with_length": 0.07964573879470724
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.05449204455142185,
+          "with_length": -0.02574044390274753
+        },
+        "response_lexical_diversity": {
+          "alone": 0.06359654284842099,
+          "with_length": 0.18228947996516454
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.13172131289882244,
+          "with_length": -0.13979922138033946
+        },
+        "has_bullets": {
+          "alone": 0.20588780095791645,
+          "with_length": 0.2244867483190809
+        },
+        "has_heading": {
+          "alone": -0.00814534940065855,
+          "with_length": -0.007770655511563362
+        },
+        "has_code": {
+          "alone": 0.0011857460354711311,
+          "with_length": 0.0428953003497666
+        },
+        "has_numeric_detail": {
+          "alone": -0.10612343590537339,
+          "with_length": -0.11393958395783302
+        },
+        "table_request_with_table_response": {
+          "alone": 0.049415726568152046,
+          "with_length": 0.03778168173175094
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.0030664414558124907,
+          "with_length": 0.00010840977814524644
+        },
+        "has_reasoning_signal": {
+          "alone": 0.005859253921117542,
+          "with_length": 0.006508326366028834
+        },
+        "has_second_person": {
+          "alone": 0.020042794711615013,
+          "with_length": 0.0179773668555833
+        },
+        "has_refusal_signal": {
+          "alone": -0.03429544618126877,
+          "with_length": -0.03780292883751145
+        },
+        "has_apology": {
+          "alone": -0.11150628385547057,
+          "with_length": -0.10656617105624147
+        },
+        "has_hedging": {
+          "alone": -0.001333328991786534,
+          "with_length": -0.004474358072436346
+        },
+        "user_requests_list": {
+          "alone": -0.04721767794334025,
+          "with_length": -0.04997522897984656
+        },
+        "list_request_with_bullets": {
+          "alone": -0.006099299065585129,
+          "with_length": -0.0024496396941687953
+        },
+        "user_requests_steps": {
+          "alone": -0.03014311120606114,
+          "with_length": -0.02508365345302796
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.008783455623176312,
+          "with_length": 0.010277103460999852
+        },
+        "user_requests_explanation": {
+          "alone": 0.02017657023464509,
+          "with_length": 0.018811786234414693
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.008230367162940126,
+          "with_length": -0.009794465030540073
+        },
+        "user_requests_code": {
+          "alone": 0.015250672538259612,
+          "with_length": 0.016738490982148718
+        },
+        "code_request_with_code": {
+          "alone": 0.022939922614906315,
+          "with_length": 0.019978365780964194
+        },
+        "user_requests_comparison": {
+          "alone": 0.033412627725572706,
+          "with_length": 0.03575590786904016
+        },
+        "definition_request_with_definition_signal": {
+          "alone": 0.003725710623836886,
+          "with_length": 0.003914273151070832
+        },
+        "response_has_example_signal": {
+          "alone": 0.0780956772115385,
+          "with_length": 0.06144951142454985
+        },
+        "user_requests_advice": {
+          "alone": 0.03337318741898753,
+          "with_length": 0.040230392603896784
+        },
+        "advice_request_with_actionable_signal": {
+          "alone": 0.019337949667030778,
+          "with_length": 0.014332889798281602
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.2496285070904017,
+        "log_prompt_words": -0.08013347018805277
+      }
+    },
+    "hs-mem05-r6": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2363875060125107,
+        "evolved_plus_length": 1.2328411570892066
+      },
+      "reduction_pct": {
+        "evolved": 1.6607447224386673,
+        "evolved_plus_length": 1.942812690916329
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.11508921242930764,
+          "with_length": 0.08816170373813964
+        },
+        "response_content_precision": {
+          "alone": 0.15610908265998882,
+          "with_length": 0.2385373756078099
+        },
+        "content_word_jaccard": {
+          "alone": -0.22147095879910358,
+          "with_length": -0.19527800684438915
+        },
+        "prompt_bigram_coverage": {
+          "alone": 0.004032466405323826,
+          "with_length": 0.012928084334600586
+        },
+        "response_bigram_precision": {
+          "alone": -0.08957295634495774,
+          "with_length": -0.12975848637848
+        },
+        "response_lexical_diversity": {
+          "alone": 0.09002294832083511,
+          "with_length": 0.21237227919456822
+        },
+        "response_prompt_length_ratio_capped": {
+          "alone": 0.15219482193311423,
+          "with_length": 0.1012941827097785
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.2096444641074244,
+          "with_length": 0.13277316841130296
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.032095549682574054,
+          "with_length": -0.05662944558903213
+        },
+        "json_request_with_json_response": {
+          "alone": -0.035462470004344514,
+          "with_length": -0.03214938603464862
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.1338606208885174,
+          "with_length": -0.1423285553892975
+        },
+        "has_bullets": {
+          "alone": 0.18862338894629338,
+          "with_length": 0.20145780405439717
+        },
+        "table_request_with_table_response": {
+          "alone": 0.003050219162228232,
+          "with_length": -0.010769704155821333
+        },
+        "has_code": {
+          "alone": -0.00953335258879911,
+          "with_length": 0.026030711411237167
+        },
+        "numeric_request_with_numeric_response": {
+          "alone": -0.14253681463917764,
+          "with_length": -0.1421574719894742
+        },
+        "definition_request_with_definition_signal": {
+          "alone": 0.025544265052169494,
+          "with_length": 0.02709629207922004
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.030911552365001874,
+          "with_length": -0.02807366071373052
+        },
+        "has_reasoning_signal": {
+          "alone": 0.020638827093258698,
+          "with_length": 0.015941591632852997
+        },
+        "has_second_person": {
+          "alone": 0.024969855766855717,
+          "with_length": 0.02484486399712789
+        },
+        "has_refusal_signal": {
+          "alone": -0.03149505372392636,
+          "with_length": -0.03495920628567708
+        },
+        "has_apology": {
+          "alone": -0.11059536503243696,
+          "with_length": -0.10497758407996746
+        },
+        "has_hedging": {
+          "alone": -4.584636509382628e-05,
+          "with_length": -0.0035693244588492767
+        },
+        "user_requests_list": {
+          "alone": -0.03466142574017529,
+          "with_length": -0.04014401494083503
+        },
+        "list_request_with_bullets": {
+          "alone": -0.004150115504640417,
+          "with_length": 0.000836604063539248
+        },
+        "user_requests_steps": {
+          "alone": -0.017460206757361103,
+          "with_length": -0.013879359337623614
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.004982483577523756,
+          "with_length": 0.0055300813592999015
+        },
+        "user_requests_explanation": {
+          "alone": 0.026174535093078752,
+          "with_length": 0.022351157663081045
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.0066527065427962745,
+          "with_length": -0.007998774420334757
+        },
+        "user_requests_code": {
+          "alone": 0.013593552444177382,
+          "with_length": 0.014712366500289092
+        },
+        "code_request_with_code": {
+          "alone": 0.018187951176518398,
+          "with_length": 0.015641437571280836
+        },
+        "user_requests_comparison": {
+          "alone": 0.03822613899631622,
+          "with_length": 0.04115750046178379
+        },
+        "direct_yes_no_answer_to_yes_no_question": {
+          "alone": 0.04233168119301717,
+          "with_length": 0.04224248896400755
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.27951326511882973,
+        "log_prompt_words": -0.06848224618776544
+      }
+    },
+    "hs-mem0-r1": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2336066843213982,
+        "evolved_plus_length": 1.232537454649256
+      },
+      "reduction_pct": {
+        "evolved": 1.881924516664868,
+        "evolved_plus_length": 1.9669684443718416
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.1298297525331388,
+          "with_length": 0.1060324828197314
+        },
+        "response_content_precision": {
+          "alone": 0.15411616920691437,
+          "with_length": 0.21326200510447343
+        },
+        "content_word_jaccard": {
+          "alone": -0.090150220919771,
+          "with_length": -0.1020764150900114
+        },
+        "response_ends_with_terminal_punctuation": {
+          "alone": 0.030459958000989586,
+          "with_length": 0.031389721253454225
+        },
+        "response_word_count_capped": {
+          "alone": 0.2218466469451605,
+          "with_length": 0.08646849345178112
+        },
+        "response_content_lexical_diversity": {
+          "alone": 0.18260240116437734,
+          "with_length": 0.20909453888872487
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.09890312312194582,
+          "with_length": -0.11544446596443403
+        },
+        "has_bullets": {
+          "alone": 0.20818556792666115,
+          "with_length": 0.2201812745821486
+        },
+        "has_heading": {
+          "alone": -0.006269901105290281,
+          "with_length": -0.006259800289695555
+        },
+        "has_code": {
+          "alone": 0.0011204236576593414,
+          "with_length": 0.04498694549848556
+        },
+        "has_numeric_detail": {
+          "alone": -0.09636390108919597,
+          "with_length": -0.10443525098275769
+        },
+        "has_url": {
+          "alone": -0.015148394593609213,
+          "with_length": -0.009535144532015129
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.027207627118530194,
+          "with_length": -0.025491539031112738
+        },
+        "has_reasoning_signal": {
+          "alone": 0.0027298040941514724,
+          "with_length": 0.0017235881193540525
+        },
+        "content_bigram_coverage": {
+          "alone": 0.029176335547012253,
+          "with_length": 0.03654614936927862
+        },
+        "has_refusal_signal": {
+          "alone": -0.03786391352466258,
+          "with_length": -0.039442195807958186
+        },
+        "has_apology": {
+          "alone": -0.10649931449545967,
+          "with_length": -0.10464251084085255
+        },
+        "has_hedging": {
+          "alone": -0.004192091847110758,
+          "with_length": -0.00690353137020195
+        },
+        "user_requests_list": {
+          "alone": -0.045199186377400745,
+          "with_length": -0.04837534608291584
+        },
+        "list_request_with_bullets": {
+          "alone": -0.01336072381395088,
+          "with_length": -0.009840009864761736
+        },
+        "user_requests_steps": {
+          "alone": -0.007380034223781438,
+          "with_length": -0.0036793520161764737
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.0046099547317110644,
+          "with_length": 0.0021399555167093045
+        },
+        "user_requests_explanation": {
+          "alone": 0.012122906073294405,
+          "with_length": 0.011518513083497058
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.01251650343582485,
+          "with_length": -0.013346778921099131
+        },
+        "user_requests_code": {
+          "alone": 0.02406839388376667,
+          "with_length": 0.025852285601664596
+        },
+        "code_request_with_code": {
+          "alone": 0.020925601237390894,
+          "with_length": 0.016225711515058437
+        },
+        "user_requests_comparison": {
+          "alone": 0.04622854603585564,
+          "with_length": 0.04683273217998685
+        },
+        "user_asks_yes_no_question": {
+          "alone": 0.007268253762865283,
+          "with_length": 0.011490954992335059
+        },
+        "examples_request_with_example_signal": {
+          "alone": 0.05431047021797441,
+          "with_length": 0.05537213336165286
+        },
+        "yes_no_question_with_direct_polarity": {
+          "alone": 0.034881368666810554,
+          "with_length": 0.03548515917405602
+        },
+        "response_has_example_signal": {
+          "alone": 0.05311272317651719,
+          "with_length": 0.046008946073619834
+        },
+        "content_bigram_precision": {
+          "alone": -0.1555619988081509,
+          "with_length": -0.17349684424405143
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.1829779336919275,
+        "log_prompt_words": -0.07152345681543237
+      }
+    },
+    "hs-mem0-r2": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2389636133790125,
+        "evolved_plus_length": 1.2368878132476104
+      },
+      "reduction_pct": {
+        "evolved": 1.4558474077174477,
+        "evolved_plus_length": 1.6209515017287957
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.16433076704659752,
+          "with_length": 0.13257025181611118
+        },
+        "response_content_precision": {
+          "alone": -0.019040523796645982,
+          "with_length": 0.07402451000887142
+        },
+        "content_word_jaccard": {
+          "alone": -0.17412240986801436,
+          "with_length": -0.19609139381588883
+        },
+        "response_content_word_diversity": {
+          "alone": 0.19469798190787901,
+          "with_length": 0.13817418353218822
+        },
+        "response_word_repetition_rate": {
+          "alone": 0.13299737549333698,
+          "with_length": -0.020816669744102467
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.09983142536928506,
+          "with_length": 0.07389994007818582
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.03778897138502896,
+          "with_length": -0.019084597925294454
+        },
+        "response_paragraph_count_capped": {
+          "alone": -0.013127406412356647,
+          "with_length": -0.04160080489649129
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.14011763507499747,
+          "with_length": -0.14442957322539188
+        },
+        "has_bullets": {
+          "alone": 0.230842660562232,
+          "with_length": 0.24455153499842613
+        },
+        "has_heading": {
+          "alone": -0.007926939080675746,
+          "with_length": -0.006357481926684935
+        },
+        "has_code": {
+          "alone": -0.006642896246199317,
+          "with_length": 0.043136896300289246
+        },
+        "has_numeric_detail": {
+          "alone": -0.1055564241101852,
+          "with_length": -0.11218463940184442
+        },
+        "example_request_with_illustration": {
+          "alone": 0.07445746946317895,
+          "with_length": 0.07529176359440128
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.016645383852620516,
+          "with_length": -0.012724306895056006
+        },
+        "has_reasoning_signal": {
+          "alone": 0.024757257518301,
+          "with_length": 0.019240596147591882
+        },
+        "has_second_person": {
+          "alone": 0.04587474137168989,
+          "with_length": 0.03965690571528921
+        },
+        "has_refusal_signal": {
+          "alone": -0.03551077329803136,
+          "with_length": -0.03886354467964735
+        },
+        "has_apology": {
+          "alone": -0.09933285606351247,
+          "with_length": -0.09875826323009917
+        },
+        "has_hedging": {
+          "alone": -0.004344209591901068,
+          "with_length": -0.006419985651124366
+        },
+        "user_requests_list": {
+          "alone": -0.05368523695089341,
+          "with_length": -0.05528842529318066
+        },
+        "list_request_with_bullets": {
+          "alone": -0.011017989266174472,
+          "with_length": -0.009977592965720782
+        },
+        "user_requests_steps": {
+          "alone": -0.018347369954426988,
+          "with_length": -0.016007790366371427
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.009742171663929078,
+          "with_length": 0.011483848745010038
+        },
+        "user_requests_explanation": {
+          "alone": 0.01798689972879236,
+          "with_length": 0.014975273500413517
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.013562828204908287,
+          "with_length": -0.014619382578716887
+        },
+        "user_requests_code": {
+          "alone": 0.018085923503244374,
+          "with_length": 0.019931803611108717
+        },
+        "code_request_with_code": {
+          "alone": 0.019477561930426476,
+          "with_length": 0.016818526166775954
+        },
+        "user_requests_comparison": {
+          "alone": 0.040993157562462836,
+          "with_length": 0.04113670698439709
+        },
+        "user_asks_yes_no_question": {
+          "alone": -0.015262640345803682,
+          "with_length": -0.02118156564805207
+        },
+        "yes_no_question_with_direct_polarity": {
+          "alone": 0.034699040743892504,
+          "with_length": 0.035873286984128505
+        },
+        "user_requests_examples": {
+          "alone": -0.023695122346926212,
+          "with_length": -0.023095896423186477
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.22643622912171185,
+        "log_prompt_words": -0.08631028326165893
+      }
+    },
+    "hs-mem0-r3": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2365694826099258,
+        "evolved_plus_length": 1.232969949874789
+      },
+      "reduction_pct": {
+        "evolved": 1.6462707464556359,
+        "evolved_plus_length": 1.932568825981018
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.1949154359423753,
+          "with_length": 0.15844549492575905
+        },
+        "response_content_precision": {
+          "alone": 0.011923163035116542,
+          "with_length": 0.11688366097503419
+        },
+        "content_word_jaccard": {
+          "alone": -0.2072523675803123,
+          "with_length": -0.21516849606917893
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.17595137389546595,
+          "with_length": 0.10242530797794139
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.03863171176691334,
+          "with_length": -0.04414184846457808
+        },
+        "prompt_content_bigram_coverage": {
+          "alone": -0.033129576575494535,
+          "with_length": -0.03183440112516047
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.11803550013258095,
+          "with_length": -0.11543490043791693
+        },
+        "response_content_lexical_diversity": {
+          "alone": 0.1183650112347006,
+          "with_length": 0.17580021602077667
+        },
+        "requested_number_match_coverage": {
+          "alone": -0.06129751018512729,
+          "with_length": -0.060983478071031855
+        },
+        "response_ends_with_sentence_punctuation": {
+          "alone": 0.04125101626713454,
+          "with_length": 0.04057811238870013
+        },
+        "has_bullets": {
+          "alone": 0.21856180930408517,
+          "with_length": 0.23419963884904407
+        },
+        "has_heading": {
+          "alone": -0.007643765709246167,
+          "with_length": -0.006979818809189339
+        },
+        "has_code": {
+          "alone": -0.00039250038829440563,
+          "with_length": 0.04916756264356789
+        },
+        "has_numeric_detail": {
+          "alone": -0.07209533758288203,
+          "with_length": -0.07855503851711297
+        },
+        "response_to_user_word_count_ratio": {
+          "alone": 0.0750011512608988,
+          "with_length": 0.03024800707342038
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.025839634808688484,
+          "with_length": -0.02553459133913785
+        },
+        "has_reasoning_signal": {
+          "alone": 0.017974096576703263,
+          "with_length": 0.01236588437164629
+        },
+        "has_second_person": {
+          "alone": 0.02207534553784915,
+          "with_length": 0.021249060886179047
+        },
+        "has_refusal_signal": {
+          "alone": -0.03483213436070396,
+          "with_length": -0.03836192007416807
+        },
+        "has_apology": {
+          "alone": -0.1186250523543666,
+          "with_length": -0.11291302077767837
+        },
+        "has_hedging": {
+          "alone": -0.00443770633690498,
+          "with_length": -0.006319366731614082
+        },
+        "user_requests_list": {
+          "alone": -0.042014988629116734,
+          "with_length": -0.04735706289242067
+        },
+        "list_request_with_bullets": {
+          "alone": -0.009964632209312194,
+          "with_length": -0.005463388360142263
+        },
+        "user_requests_steps": {
+          "alone": -0.024476289053901472,
+          "with_length": -0.019317532085845385
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.011437657270284797,
+          "with_length": 0.011122260141907703
+        },
+        "user_requests_explanation": {
+          "alone": 0.019589932143615135,
+          "with_length": 0.01609068912064901
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.013564785167734137,
+          "with_length": -0.013548878030404138
+        },
+        "user_requests_code": {
+          "alone": 0.016278334573195906,
+          "with_length": 0.01840959298931308
+        },
+        "code_request_with_code": {
+          "alone": 0.024575790720254665,
+          "with_length": 0.020343191017153747
+        },
+        "user_requests_comparison": {
+          "alone": 0.03993469904641547,
+          "with_length": 0.04171236865074618
+        },
+        "yes_no_question_with_direct_yes_no_opening": {
+          "alone": 0.03507285154472141,
+          "with_length": 0.03591506684191462
+        },
+        "examples_request_with_example_signal": {
+          "alone": 0.059902312899061484,
+          "with_length": 0.06124331353982899
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.21272900063091754,
+        "log_prompt_words": -0.08768199443708435
+      }
+    },
+    "hs-mem0-r4": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2390793254636543,
+        "evolved_plus_length": 1.23429117030174
+      },
+      "reduction_pct": {
+        "evolved": 1.4466439499220995,
+        "evolved_plus_length": 1.8274821664895247
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.1757130983176572,
+          "with_length": 0.13356003904389346
+        },
+        "response_content_precision": {
+          "alone": 0.00645435295291091,
+          "with_length": 0.10735005039481084
+        },
+        "content_word_jaccard": {
+          "alone": -0.21147490476063788,
+          "with_length": -0.21482905233600905
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.139533387045381,
+          "with_length": 0.0843099538473193
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.09207189800489268,
+          "with_length": 0.014383169740321009
+        },
+        "yes_no_question_with_direct_yes_no_opening": {
+          "alone": 0.030173117427120928,
+          "with_length": 0.03017416456063612
+        },
+        "response_unique_word_ratio": {
+          "alone": 0.058967990654204834,
+          "with_length": 0.1843021525066983
+        },
+        "multi_question_with_multiple_sentences": {
+          "alone": -0.0030784837910392293,
+          "with_length": -0.00441054067767218
+        },
+        "response_paragraph_count_capped": {
+          "alone": -0.015998401054209896,
+          "with_length": -0.053722936814582095
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.05898254929917329,
+          "with_length": -0.06277459667354898
+        },
+        "has_bullets": {
+          "alone": 0.18564346838192222,
+          "with_length": 0.20361716373933528
+        },
+        "has_heading": {
+          "alone": -0.014516946580104401,
+          "with_length": -0.013859669490866627
+        },
+        "has_code": {
+          "alone": 0.0015489159478520517,
+          "with_length": 0.048665549371111005
+        },
+        "user_question_count_capped": {
+          "alone": 0.01707981984189255,
+          "with_length": 0.01975131458110281
+        },
+        "has_url": {
+          "alone": -0.027230609455223653,
+          "with_length": -0.01745135662839643
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.026847183926119237,
+          "with_length": -0.023249882183679002
+        },
+        "has_reasoning_signal": {
+          "alone": 0.018645201992790218,
+          "with_length": 0.01318947722921197
+        },
+        "has_second_person": {
+          "alone": 0.02192752061141816,
+          "with_length": 0.022362145551425697
+        },
+        "has_refusal_signal": {
+          "alone": -0.03568428366611549,
+          "with_length": -0.04001588953530882
+        },
+        "has_apology": {
+          "alone": -0.11320942866452638,
+          "with_length": -0.1078333000728631
+        },
+        "has_hedging": {
+          "alone": -0.004284153235494901,
+          "with_length": -0.007461183924627857
+        },
+        "user_requests_list": {
+          "alone": -0.02780957269547917,
+          "with_length": -0.032873682431653874
+        },
+        "list_request_with_bullets": {
+          "alone": -0.009297049422487505,
+          "with_length": -0.006251897037967795
+        },
+        "user_requests_steps": {
+          "alone": -0.02378450939010108,
+          "with_length": -0.020310297634619334
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.010847946532882723,
+          "with_length": 0.013178594674668108
+        },
+        "user_requests_explanation": {
+          "alone": 0.017524724204662674,
+          "with_length": 0.014378068281019646
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.00915337343035038,
+          "with_length": -0.010001210534681736
+        },
+        "user_requests_code": {
+          "alone": 0.0174894522069163,
+          "with_length": 0.019660836166278894
+        },
+        "code_request_with_code": {
+          "alone": 0.017266575486335624,
+          "with_length": 0.01466151935344117
+        },
+        "user_requests_comparison": {
+          "alone": 0.03355063340596521,
+          "with_length": 0.03434678174464705
+        },
+        "prompt_number_coverage": {
+          "alone": -0.055037975642134106,
+          "with_length": -0.052421649716638416
+        },
+        "response_unique_number_count_capped": {
+          "alone": -0.15502971540679114,
+          "with_length": -0.16267374799664192
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.2846074484972604,
+        "log_prompt_words": -0.08870328043079215
+      }
+    },
+    "hs-mem0-r5": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.242825650822385,
+        "evolved_plus_length": 1.2384678943597336
+      },
+      "reduction_pct": {
+        "evolved": 1.1486703421224043,
+        "evolved_plus_length": 1.495275692899689
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.1854361621982752,
+          "with_length": 0.14503884627132424
+        },
+        "response_content_precision": {
+          "alone": 0.024420343240303816,
+          "with_length": 0.12035677771901354
+        },
+        "content_word_jaccard": {
+          "alone": -0.24588448667181179,
+          "with_length": -0.24348532308323684
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.1352449727704637,
+          "with_length": 0.07597708983274606
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.06099973919634292,
+          "with_length": -0.028864367855347475
+        },
+        "response_lexical_diversity": {
+          "alone": 0.05780658684940598,
+          "with_length": 0.19001052611716118
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.1338652487844364,
+          "with_length": -0.1405923241046424
+        },
+        "has_bullets": {
+          "alone": 0.21386346185158386,
+          "with_length": 0.232206961643506
+        },
+        "has_heading": {
+          "alone": -0.007055884250811,
+          "with_length": -0.007064698666064628
+        },
+        "has_code": {
+          "alone": 0.0009961301935867454,
+          "with_length": 0.04200908713427229
+        },
+        "has_numeric_detail": {
+          "alone": -0.10440194876270617,
+          "with_length": -0.1124205848565869
+        },
+        "has_url": {
+          "alone": -0.030125412395230155,
+          "with_length": -0.019962762601006538
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.027636428188925227,
+          "with_length": -0.026862382676536796
+        },
+        "has_reasoning_signal": {
+          "alone": 0.017071778660294478,
+          "with_length": 0.012692294554537121
+        },
+        "has_second_person": {
+          "alone": 0.023809623662822764,
+          "with_length": 0.022508044435771875
+        },
+        "has_refusal_signal": {
+          "alone": -0.03381307538360175,
+          "with_length": -0.037494285465945715
+        },
+        "has_apology": {
+          "alone": -0.1113409306137577,
+          "with_length": -0.10572313037484024
+        },
+        "has_hedging": {
+          "alone": -0.0029217080321435975,
+          "with_length": -0.006027387019852351
+        },
+        "user_requests_list": {
+          "alone": -0.0319576823483139,
+          "with_length": -0.03929855089118175
+        },
+        "list_request_with_bullets": {
+          "alone": -0.03206554042239196,
+          "with_length": -0.02548150824083128
+        },
+        "user_requests_steps": {
+          "alone": -0.018721088157738597,
+          "with_length": -0.014113576166174896
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.009106013009759498,
+          "with_length": 0.009991240166216303
+        },
+        "user_requests_explanation": {
+          "alone": 0.018063741079534693,
+          "with_length": 0.015715311062445825
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.010485600899440074,
+          "with_length": -0.011535872343626616
+        },
+        "user_requests_code": {
+          "alone": 0.01996674095889471,
+          "with_length": 0.02120641493407996
+        },
+        "code_request_with_code": {
+          "alone": 0.018865902631294305,
+          "with_length": 0.016806519156357905
+        },
+        "user_requests_comparison": {
+          "alone": 0.03908551319019828,
+          "with_length": 0.04080363189942008
+        },
+        "yes_no_question_with_direct_yes_no": {
+          "alone": 0.036778226103035175,
+          "with_length": 0.039570433502959634
+        },
+        "user_requests_examples": {
+          "alone": -0.05165518022931123,
+          "with_length": -0.046312758415041705
+        },
+        "examples_request_with_examples_or_bullets": {
+          "alone": 0.09637196312556531,
+          "with_length": 0.09329007980585338
+        },
+        "user_requests_brevity": {
+          "alone": -0.00295319315378538,
+          "with_length": -0.007400935689242431
+        },
+        "brevity_request_with_short_response": {
+          "alone": -0.0169040425663215,
+          "with_length": -0.014974470529278375
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.2755819347670414,
+        "log_prompt_words": -0.08234094052688616
+      }
+    },
+    "hs-mem0-r6": {
+      "cv_rmse": {
+        "length_only": 1.2572675098289308,
+        "evolved": 1.2373693729683208,
+        "evolved_plus_length": 1.2333140728971768
+      },
+      "reduction_pct": {
+        "evolved": 1.5826494127186508,
+        "evolved_plus_length": 1.905198117703144
+      },
+      "coefficients": {
+        "content_word_coverage": {
+          "alone": 0.1688884056516967,
+          "with_length": 0.12739271979020725
+        },
+        "response_content_precision": {
+          "alone": 0.03394576079066856,
+          "with_length": 0.1324037166896676
+        },
+        "content_word_jaccard": {
+          "alone": -0.22396308165093254,
+          "with_length": -0.22487872978394707
+        },
+        "shared_content_word_count_capped": {
+          "alone": 0.12970435146988415,
+          "with_length": 0.0750828722776992
+        },
+        "response_sentence_count_capped": {
+          "alone": 0.05307270562298888,
+          "with_length": -0.04482723680884354
+        },
+        "requested_item_count_met": {
+          "alone": -0.010595200703601773,
+          "with_length": -0.009624222822996444
+        },
+        "response_bullet_count_capped": {
+          "alone": -0.11966261093289343,
+          "with_length": -0.1210262662797782
+        },
+        "has_bullets": {
+          "alone": 0.20791579010384428,
+          "with_length": 0.23192361668070016
+        },
+        "has_heading": {
+          "alone": -0.009366948209528441,
+          "with_length": -0.007940075676033193
+        },
+        "has_code": {
+          "alone": 0.012127664469371685,
+          "with_length": 0.05430931934811409
+        },
+        "has_numeric_detail": {
+          "alone": -0.09190222457603563,
+          "with_length": -0.09823069217991559
+        },
+        "response_ends_with_terminal_punctuation": {
+          "alone": 0.03578034649143845,
+          "with_length": 0.036770596952924436
+        },
+        "has_direct_answer_opening": {
+          "alone": -0.008658657035101477,
+          "with_length": -0.006467021100448111
+        },
+        "has_reasoning_signal": {
+          "alone": 0.00827756051184282,
+          "with_length": 0.005773715654234355
+        },
+        "response_content_lexical_diversity": {
+          "alone": 0.12457094884197858,
+          "with_length": 0.18856970003633972
+        },
+        "has_refusal_signal": {
+          "alone": -0.03562971524618544,
+          "with_length": -0.039425486156133005
+        },
+        "has_apology": {
+          "alone": -0.11773111442747537,
+          "with_length": -0.11194333015642234
+        },
+        "has_hedging": {
+          "alone": -0.004683770001716917,
+          "with_length": -0.00709126059429379
+        },
+        "user_requests_list": {
+          "alone": -0.03413241977984818,
+          "with_length": -0.03770899451455349
+        },
+        "list_request_with_bullets": {
+          "alone": -0.011693701238692313,
+          "with_length": -0.006677617383035909
+        },
+        "user_requests_steps": {
+          "alone": -0.0256798750884983,
+          "with_length": -0.019503314899037782
+        },
+        "steps_request_with_list_format": {
+          "alone": 0.005926506067206061,
+          "with_length": 0.006946243336993091
+        },
+        "user_requests_explanation": {
+          "alone": 0.016367241952321736,
+          "with_length": 0.013405005289173141
+        },
+        "explanation_request_with_reasoning_signal": {
+          "alone": -0.010427708029782169,
+          "with_length": -0.010911357864189595
+        },
+        "user_requests_code": {
+          "alone": 0.016237876504544373,
+          "with_length": 0.018219530758328037
+        },
+        "code_request_with_code": {
+          "alone": 0.01977468447468666,
+          "with_length": 0.01738389500043193
+        },
+        "user_requests_comparison": {
+          "alone": 0.03944482739849314,
+          "with_length": 0.04097707899225704
+        },
+        "user_asks_yes_no_question": {
+          "alone": 0.009109960039646819,
+          "with_length": 0.013580710102945762
+        },
+        "user_requests_concise_answer": {
+          "alone": -0.0332402342095355,
+          "with_length": -0.03799013745683968
+        },
+        "response_gives_concrete_example": {
+          "alone": 0.07183087702536546,
+          "with_length": 0.05581714594727672
+        },
+        "user_requests_detailed_answer": {
+          "alone": 0.00878454262648441,
+          "with_length": 0.010106333959090708
+        },
+        "response_offers_actionable_guidance": {
+          "alone": 0.06868018844007431,
+          "with_length": 0.06550213164888634
+        }
+      },
+      "length_coefficients": {
+        "log_response_words": 0.21665269707703969,
+        "log_prompt_words": -0.08584683350578959
+      }
+    }
+  },
+  "recurring_features": {
+    "content_word_coverage": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": 0.14937039128094773,
+      "with_length": 0.12310780612718841
+    },
+    "response_content_precision": {
+      "runs": 12,
+      "same_sign": 11,
+      "alone": 0.0642268505890181,
+      "with_length": 0.1439198328181171
+    },
+    "content_word_jaccard": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": -0.1957492931492537,
+      "with_length": -0.19945700101124664
+    },
+    "response_bullet_count_capped": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": -0.11942524726457854,
+      "with_length": -0.12429207828263904
+    },
+    "has_bullets": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": 0.2131079907321881,
+      "with_length": 0.22788707914545678
+    },
+    "has_code": {
+      "runs": 12,
+      "same_sign": 6,
+      "alone": -0.0004844701533481899,
+      "with_length": 0.04274884380580215
+    },
+    "has_direct_answer_opening": {
+      "runs": 12,
+      "same_sign": 11,
+      "alone": -0.015879200556817356,
+      "with_length": -0.013587013336214608
+    },
+    "has_reasoning_signal": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": 0.013542844938300642,
+      "with_length": 0.010670299272275032
+    },
+    "has_refusal_signal": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": -0.03650550702843531,
+      "with_length": -0.03980756267843001
+    },
+    "has_hedging": {
+      "runs": 12,
+      "same_sign": 11,
+      "alone": -0.003435739961573968,
+      "with_length": -0.005658723094370703
+    },
+    "user_requests_list": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": -0.03849694704710385,
+      "with_length": -0.04333280133193237
+    },
+    "list_request_with_bullets": {
+      "runs": 12,
+      "same_sign": 11,
+      "alone": -0.013568343469520433,
+      "with_length": -0.009774530585123597
+    },
+    "user_requests_steps": {
+      "runs": 12,
+      "same_sign": 11,
+      "alone": -0.017169912720022575,
+      "with_length": -0.014051306122478088
+    },
+    "steps_request_with_list_format": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": 0.008081065723789766,
+      "with_length": 0.009058238803819585
+    },
+    "user_requests_explanation": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": 0.018576397771663426,
+      "with_length": 0.01585088213458138
+    },
+    "explanation_request_with_reasoning_signal": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": -0.010271772922093003,
+      "with_length": -0.011129756055420657
+    },
+    "user_requests_code": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": 0.017943910362048947,
+      "with_length": 0.01962517272778041
+    },
+    "code_request_with_code": {
+      "runs": 12,
+      "same_sign": 12,
+      "alone": 0.020788196201189935,
+      "with_length": 0.017705451371078058
+    },
+    "shared_content_word_count_capped": {
+      "runs": 11,
+      "same_sign": 11,
+      "alone": 0.1554642035881302,
+      "with_length": 0.09734807914049823
+    },
+    "response_sentence_count_capped": {
+      "runs": 11,
+      "same_sign": 1,
+      "alone": 0.046064736253333655,
+      "with_length": -0.023133410296450774
+    },
+    "has_heading": {
+      "runs": 11,
+      "same_sign": 11,
+      "alone": -0.00785938718344031,
+      "with_length": -0.007352253806444346
+    },
+    "has_apology": {
+      "runs": 11,
+      "same_sign": 11,
+      "alone": -0.11074104093846028,
+      "with_length": -0.10625629318305445
+    },
+    "user_requests_comparison": {
+      "runs": 11,
+      "same_sign": 11,
+      "alone": 0.03919704873900017,
+      "with_length": 0.04051867624520031
+    },
+    "has_numeric_detail": {
+      "runs": 10,
+      "same_sign": 10,
+      "alone": -0.09688250451856985,
+      "with_length": -0.10376866214606473
+    },
+    "has_second_person": {
+      "runs": 7,
+      "same_sign": 7,
+      "alone": 0.025708820540213673,
+      "with_length": 0.023964595296560275
+    },
+    "response_paragraph_count_capped": {
+      "runs": 5,
+      "same_sign": 4,
+      "alone": -0.008235821455877085,
+      "with_length": -0.03580756513661258
+    },
+    "response_lexical_diversity": {
+      "runs": 5,
+      "same_sign": 5,
+      "alone": 0.02703827574899839,
+      "with_length": 0.14769241626649998
+    },
+    "has_url": {
+      "runs": 5,
+      "same_sign": 5,
+      "alone": -0.025686907244427005,
+      "with_length": -0.01722506882297409
+    },
+    "user_asks_yes_no_question": {
+      "runs": 5,
+      "same_sign": 5,
+      "alone": 0.0154954981211721,
+      "with_length": 0.014181730089076949
+    },
+    "response_has_example_signal": {
+      "runs": 4,
+      "same_sign": 4,
+      "alone": 0.0593972865402482,
+      "with_length": 0.04689108252334677
+    },
+    "user_requests_examples": {
+      "runs": 3,
+      "same_sign": 3,
+      "alone": -0.019407009583742817,
+      "with_length": -0.019576514007687923
+    },
+    "examples_request_with_example_signal": {
+      "runs": 3,
+      "same_sign": 3,
+      "alone": 0.052488652571563627,
+      "with_length": 0.055871177730515885
+    },
+    "response_content_lexical_diversity": {
+      "runs": 3,
+      "same_sign": 3,
+      "alone": 0.14184612041368552,
+      "with_length": 0.1911548183152804
+    }
+  }
+}

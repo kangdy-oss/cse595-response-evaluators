@@ -1,0 +1,14 @@
+# Direct OpenAI profile (key in OPENAI_API_KEY, never here); low reasoning effort, matching the mode-choice case study.
+llm:
+  api_base: https://api.openai.com/v1
+  models:
+    - name: gpt-6-luna
+      weight: 1.0
+  temperature: null
+  top_p: null
+  # Includes reasoning tokens; billed only for tokens used.
+  max_tokens: 32000
+  timeout: 600
+  retries: 2
+  retry_delay: 5
+  reasoning_effort: low

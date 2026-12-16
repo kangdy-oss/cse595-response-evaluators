@@ -1,0 +1,204 @@
+{
+  "kind": "candidate",
+  "code_sha256": "dde2c1e9beb1e13c5c53e3c638845b5299b1776ce2623721489f14f078d7562b",
+  "combined_score": 0.5038104290858678,
+  "reference_label": "length_only",
+  "candidates": [
+    {
+      "code_sha256": "dde2c1e9beb1e13c5c53e3c638845b5299b1776ce2623721489f14f078d7562b",
+      "combined_score": 0.5038104290858678,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "2f256b704389c23c321fa75fd8278a1749cd39e4ae38ebc37b00d1babff468ca",
+      "evaluation_attempt": "attempt-n03tjlc1",
+      "in_loop_score": 0.5041667073947811
+    },
+    {
+      "code_sha256": "e75eb038abf491cf30e464ec6fa54e7d46ee6d5f1c0863d31162f4a64b11edb0",
+      "combined_score": 0.5038104290858678,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "cf42cbf667f8f8c17540d5af0a54480f349f6281c94c786cf92df0c101d12695",
+      "evaluation_attempt": "attempt-5a1iw3d0",
+      "in_loop_score": 0.5041667073947811
+    },
+    {
+      "code_sha256": "f428ef8c1db376a9560447cca05ef3ab8572ae6a86d39a4128d429aa122548d1",
+      "combined_score": 0.5037289741434169,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "e397881b44f11f2249d06dc505e502fb30db48c3c7299a2293ac7917584533ce",
+      "evaluation_attempt": "attempt-12slw98u",
+      "in_loop_score": 0.5040443183536323
+    },
+    {
+      "code_sha256": "30dac6550208852d9d51d77916a35deecdd30aa9be4fed2fadc0bcdfd3a902ef",
+      "combined_score": 0.5036479319690833,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "b9a22869684a7e5cc3c53442c804e748f7e809ab7926661e1dfc7b0e0ac197e1",
+      "evaluation_attempt": "attempt-6lr55_57",
+      "in_loop_score": 0.5039401822045216
+    },
+    {
+      "code_sha256": "161f405c7083bf117d71910c42d8120b9880fb0a0713263cb16020988f01e771",
+      "combined_score": 0.503616137773157,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "63b4a99f94f69d6ac2cc424e24312270e2fa454492cdef32f9c031edbe3d1ff6",
+      "evaluation_attempt": "attempt-oqittdz0",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "2192ba02cabb46f1ecd3357aeb04f647e98f40365bcffff3daad77c1ba23b6e5",
+      "combined_score": 0.5036103868027172,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "1a340f1ad7b113bcdfa2ed716e2048ff9f346bd3370baacf66c629c24f854462",
+      "evaluation_attempt": "attempt-rcilpqkx",
+      "in_loop_score": 0.5040011074645605
+    },
+    {
+      "code_sha256": "a709e6dc5b4208088cb5afe26f3daa62556f6073143001e93a0853a2d0598625",
+      "combined_score": 0.503605811084393,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "de55f4dda65dd060439d081afb86c329788e3b20daae6daaa5dcd91e9c130ac3",
+      "evaluation_attempt": "attempt-uiox429a",
+      "in_loop_score": 0.5040126888616611
+    },
+    {
+      "code_sha256": "bcb5db96da5850192975343d7dbf467aaca0d40ee515a3dbbded8cfb5230031b",
+      "combined_score": 0.5032374892288721,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "5fe6fe084bf42373cfab7d01f91787f89ec3ba31bc6dba27c365d4ce72021d16",
+      "evaluation_attempt": "attempt-gj8x1p3k",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "024c5c61c2631b396179f6433e9bb7540f8617ca241712e841921991fad0a82b",
+      "combined_score": 0.5030273857537877,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "c22ea4dc3fcb526acbd42b2eeb96287a602bbdf4af636a4690a4d72e82979102",
+      "evaluation_attempt": "attempt-4a854635",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "66393f3ef374163d3597e80922b7bdb2088bc9b1a8321d358a264ad923e61867",
+      "combined_score": 0.5029306619158606,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "483a4753153c08f3bedb198bc8d7e3aba7a58e28d6446324f46184ae7e7b8bf7",
+      "evaluation_attempt": "attempt-dtws1ftn",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "e3eb2492ac5e5d8d108c61de7afa1664e4ac1304daf532ec2537eda34a997513",
+      "combined_score": 0.5029080231958538,
+      "feature_count": 32.0,
+      "valid": true,
+      "evaluation": "e00a9a06ce56650fda6d4dafdf6b58b7b7927dd42228fb4f6f456c05fa41156e",
+      "evaluation_attempt": "attempt-qgptj7dm",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+      "combined_score": 0.502615260241863,
+      "feature_count": 28.0,
+      "valid": true,
+      "evaluation": "a94c2c365ea5ab5c8cc2084aa1533cde07c6cf81a04000d13bd14268d436f2dc",
+      "evaluation_attempt": "attempt-emy27uuz",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "817c0ff328f316f2d886606bfeb677fbe78352ac062d07d8e64570ade07a57ed",
+      "combined_score": 0.5004459121659278,
+      "feature_count": 31.0,
+      "valid": true,
+      "evaluation": "4d95a5ee832b14b7d18a85be834f5307ebdf98ff68fdf2a90f325db78676209c",
+      "evaluation_attempt": "attempt-zgdvuqf6",
+      "in_loop_score": 0.5018079779883359
+    },
+    {
+      "code_sha256": "685b56ca605ec7307455b4a9f75dc8a8589313fcd614d2f12a6370184532c1fd",
+      "combined_score": 0.5004165020585702,
+      "feature_count": 29.0,
+      "valid": true,
+      "evaluation": "b20a2112db51998583558117e6979bc47bf68597af0dabf4790e8cdebeb9eb68",
+      "evaluation_attempt": "attempt-xsxopbai",
+      "in_loop_score": null
+    },
+    {
+      "code_sha256": "41f0219277e32148a889f9d1e31a10d66c609283275937506821b54a5416942a",
+      "combined_score": 0.49968387523750324,
+      "feature_count": 26.0,
+      "valid": true,
+      "evaluation": "967a1a19ad8118ace7ee749afb6ce169f3f77ad5f40560cd697261d5e5b94bbd",
+      "evaluation_attempt": "attempt-r0ccl9pf",
+      "in_loop_score": 0.501179550049268
+    },
+    {
+      "code_sha256": "4271622a935de5c3b65b0c2e80656a86bb44613b657308e24ff93b52d612279a",
+      "combined_score": 0.49967545241571687,
+      "feature_count": 25.0,
+      "valid": true,
+      "evaluation": "a1ce38ec45d3bda37f68ff98424abbdede3672a85e0d1deac547acd757e877d4",
+      "evaluation_attempt": "attempt-_fe5p5j8",
+      "in_loop_score": 0.501154016514039
+    }
+  ],
+  "manifest_sha256": "e24f536024cd53f454add557f6960073438992fcd92502b238a05f9e1afce5e6",
+  "manifest_file": "manifest.json",
+  "outer_evaluated": false,
+  "final_selection": "native",
+  "search_diagnostics": {
+    "gain_interpretation": "Compare final scores on the common held-back schedule; in-loop gain and retention are descriptive only.",
+    "seed": {
+      "code_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+      "finalist": true,
+      "in_loop_score": 0.5024058399398843,
+      "in_loop_source": "initialization",
+      "final": {
+        "code_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+        "combined_score": 0.502615260241863,
+        "feature_count": 28.0,
+        "valid": true,
+        "evaluation": "a94c2c365ea5ab5c8cc2084aa1533cde07c6cf81a04000d13bd14268d436f2dc",
+        "evaluation_attempt": "attempt-emy27uuz",
+        "in_loop_score": null
+      }
+    },
+    "in_loop_leader": {
+      "code_sha256": "e75eb038abf491cf30e464ec6fa54e7d46ee6d5f1c0863d31162f4a64b11edb0",
+      "final_rank": 2
+    },
+    "gain_over_seed": {
+      "in_loop": 0.0017608674548967862,
+      "final": 0.0011951688440048347,
+      "retained": 0.6787386754642983,
+      "best_final": 0.0011951688440048347
+    },
+    "progress": {
+      "file": "progress.json",
+      "from_proposal": 0,
+      "to_proposal": 60,
+      "interpretation": "Running peak of last-known search scores; not a common-schedule improvement measure.",
+      "peak_score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "last_known_peak_auc": 0.5035195730324046,
+      "best_so_far_auc": 0.5035195730324046,
+      "best_score": 0.5041667073947811,
+      "proposals_to_best": 51,
+      "cost_to_best_usd": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial"
+    }
+  }
+}

@@ -1,0 +1,981 @@
+{
+  "definition": "One row per committed batch: the highest last-known in-loop combined_score in the population, its source hash and scoring context, and the cumulative provider-reported API cost of this output directory, which for a continuation includes the inherited ancestor calls.",
+  "rows": [
+    {
+      "completed_proposals": 0,
+      "best_score": 0.5024058399398843,
+      "best_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 0,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "not_started",
+      "recorded_at": "2026-12-04T06:26:57.156892+00:00"
+    },
+    {
+      "completed_proposals": 1,
+      "best_score": 0.5024058399398843,
+      "best_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 0,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:27:08.160626+00:00"
+    },
+    {
+      "completed_proposals": 2,
+      "best_score": 0.5024058399398843,
+      "best_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 0,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:27:18.227816+00:00"
+    },
+    {
+      "completed_proposals": 3,
+      "best_score": 0.5024058399398843,
+      "best_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 0,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:27:28.509831+00:00"
+    },
+    {
+      "completed_proposals": 4,
+      "best_score": 0.5024058399398843,
+      "best_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 0,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:27:36.622340+00:00"
+    },
+    {
+      "completed_proposals": 5,
+      "best_score": 0.5024058399398843,
+      "best_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 0,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:27:45.021898+00:00"
+    },
+    {
+      "completed_proposals": 6,
+      "best_score": 0.5026968790203257,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 6,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:27:55.244657+00:00"
+    },
+    {
+      "completed_proposals": 7,
+      "best_score": 0.5026968790203257,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 6,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:28:06.461165+00:00"
+    },
+    {
+      "completed_proposals": 8,
+      "best_score": 0.5026968790203257,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 6,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:28:17.200421+00:00"
+    },
+    {
+      "completed_proposals": 9,
+      "best_score": 0.5026968790203257,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 6,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:28:28.308737+00:00"
+    },
+    {
+      "completed_proposals": 10,
+      "best_score": 0.5026968790203257,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          42
+        ],
+        "proposal_index": 6,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:28:38.334306+00:00"
+    },
+    {
+      "completed_proposals": 11,
+      "best_score": 0.502772327027365,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          43
+        ],
+        "proposal_index": 11,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:29:05.334645+00:00"
+    },
+    {
+      "completed_proposals": 12,
+      "best_score": 0.502772327027365,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          43
+        ],
+        "proposal_index": 11,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:29:14.583942+00:00"
+    },
+    {
+      "completed_proposals": 13,
+      "best_score": 0.502772327027365,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          43
+        ],
+        "proposal_index": 11,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:29:25.592748+00:00"
+    },
+    {
+      "completed_proposals": 14,
+      "best_score": 0.502772327027365,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          43
+        ],
+        "proposal_index": 11,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:29:35.072425+00:00"
+    },
+    {
+      "completed_proposals": 15,
+      "best_score": 0.502772327027365,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          43
+        ],
+        "proposal_index": 11,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:29:44.990073+00:00"
+    },
+    {
+      "completed_proposals": 16,
+      "best_score": 0.502772327027365,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          43
+        ],
+        "proposal_index": 11,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:29:53.837347+00:00"
+    },
+    {
+      "completed_proposals": 17,
+      "best_score": 0.502772327027365,
+      "best_sha256": "74be6f5b125c840df291b855accce161f558b432f77677f23fd258feac6d1d48",
+      "score_context": {
+        "seeds": [
+          43
+        ],
+        "proposal_index": 11,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:30:05.924115+00:00"
+    },
+    {
+      "completed_proposals": 18,
+      "best_score": 0.502795339898248,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          43
+        ],
+        "proposal_index": 18,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:30:18.711677+00:00"
+    },
+    {
+      "completed_proposals": 19,
+      "best_score": 0.502795339898248,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          43
+        ],
+        "proposal_index": 18,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:30:28.597203+00:00"
+    },
+    {
+      "completed_proposals": 20,
+      "best_score": 0.502795339898248,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          43
+        ],
+        "proposal_index": 18,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:30:38.805904+00:00"
+    },
+    {
+      "completed_proposals": 21,
+      "best_score": 0.5025604707791419,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          44
+        ],
+        "proposal_index": 21,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:31:25.146413+00:00"
+    },
+    {
+      "completed_proposals": 22,
+      "best_score": 0.5025604707791419,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          44
+        ],
+        "proposal_index": 21,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:31:38.734111+00:00"
+    },
+    {
+      "completed_proposals": 23,
+      "best_score": 0.5025604707791419,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          44
+        ],
+        "proposal_index": 21,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:31:52.757109+00:00"
+    },
+    {
+      "completed_proposals": 24,
+      "best_score": 0.5025604707791419,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          44
+        ],
+        "proposal_index": 21,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:32:07.610689+00:00"
+    },
+    {
+      "completed_proposals": 25,
+      "best_score": 0.5025604707791419,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          44
+        ],
+        "proposal_index": 21,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:32:23.135167+00:00"
+    },
+    {
+      "completed_proposals": 26,
+      "best_score": 0.5025604707791419,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          44
+        ],
+        "proposal_index": 21,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:32:33.811284+00:00"
+    },
+    {
+      "completed_proposals": 27,
+      "best_score": 0.5025604707791419,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          44
+        ],
+        "proposal_index": 21,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:32:43.973766+00:00"
+    },
+    {
+      "completed_proposals": 28,
+      "best_score": 0.5025604707791419,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          44
+        ],
+        "proposal_index": 21,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:32:50.754019+00:00"
+    },
+    {
+      "completed_proposals": 29,
+      "best_score": 0.5025604707791419,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          44
+        ],
+        "proposal_index": 21,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:33:05.073131+00:00"
+    },
+    {
+      "completed_proposals": 30,
+      "best_score": 0.5025604707791419,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          44
+        ],
+        "proposal_index": 21,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:33:15.490491+00:00"
+    },
+    {
+      "completed_proposals": 31,
+      "best_score": 0.5031252954328093,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          45
+        ],
+        "proposal_index": 31,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:33:49.134088+00:00"
+    },
+    {
+      "completed_proposals": 32,
+      "best_score": 0.5031252954328093,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          45
+        ],
+        "proposal_index": 31,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:33:57.832547+00:00"
+    },
+    {
+      "completed_proposals": 33,
+      "best_score": 0.5031252954328093,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          45
+        ],
+        "proposal_index": 31,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:34:08.884247+00:00"
+    },
+    {
+      "completed_proposals": 34,
+      "best_score": 0.5031252954328093,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          45
+        ],
+        "proposal_index": 31,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:34:20.114706+00:00"
+    },
+    {
+      "completed_proposals": 35,
+      "best_score": 0.5031252954328093,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          45
+        ],
+        "proposal_index": 31,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:34:30.245058+00:00"
+    },
+    {
+      "completed_proposals": 36,
+      "best_score": 0.5031252954328093,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          45
+        ],
+        "proposal_index": 31,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:34:40.558526+00:00"
+    },
+    {
+      "completed_proposals": 37,
+      "best_score": 0.5031252954328093,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          45
+        ],
+        "proposal_index": 31,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:34:55.014447+00:00"
+    },
+    {
+      "completed_proposals": 38,
+      "best_score": 0.5031252954328093,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          45
+        ],
+        "proposal_index": 31,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:35:07.640414+00:00"
+    },
+    {
+      "completed_proposals": 39,
+      "best_score": 0.5031252954328093,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          45
+        ],
+        "proposal_index": 31,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:35:18.231399+00:00"
+    },
+    {
+      "completed_proposals": 40,
+      "best_score": 0.5031252954328093,
+      "best_sha256": "3913fc663ea66a4c50fe2195f644cc31cb84dc8e55e9d93d58b2b15a741ec75c",
+      "score_context": {
+        "seeds": [
+          45
+        ],
+        "proposal_index": 31,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:35:29.866304+00:00"
+    },
+    {
+      "completed_proposals": 41,
+      "best_score": 0.5030124936104743,
+      "best_sha256": "fe221248158b2b583c2dec27c6d5a30904eeda1f7f74295525fc0195ca77be70",
+      "score_context": {
+        "seeds": [
+          46
+        ],
+        "proposal_index": 41,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:36:04.296710+00:00"
+    },
+    {
+      "completed_proposals": 42,
+      "best_score": 0.5030124936104743,
+      "best_sha256": "fe221248158b2b583c2dec27c6d5a30904eeda1f7f74295525fc0195ca77be70",
+      "score_context": {
+        "seeds": [
+          46
+        ],
+        "proposal_index": 41,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:36:16.188231+00:00"
+    },
+    {
+      "completed_proposals": 43,
+      "best_score": 0.5030207042884023,
+      "best_sha256": "c4e376e968d61c30a2fb1ed62919246338aee096501cdc6ecf29999135115946",
+      "score_context": {
+        "seeds": [
+          46
+        ],
+        "proposal_index": 43,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:36:26.111464+00:00"
+    },
+    {
+      "completed_proposals": 44,
+      "best_score": 0.5031640241113,
+      "best_sha256": "7e4bb7a8f457dc47fa88ac0b72ab5907d93fd7850f999fb1db41ac4306f9ecb5",
+      "score_context": {
+        "seeds": [
+          46
+        ],
+        "proposal_index": 44,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:36:37.172596+00:00"
+    },
+    {
+      "completed_proposals": 45,
+      "best_score": 0.5031640241113,
+      "best_sha256": "7e4bb7a8f457dc47fa88ac0b72ab5907d93fd7850f999fb1db41ac4306f9ecb5",
+      "score_context": {
+        "seeds": [
+          46
+        ],
+        "proposal_index": 44,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:36:48.433045+00:00"
+    },
+    {
+      "completed_proposals": 46,
+      "best_score": 0.5031640241113,
+      "best_sha256": "7e4bb7a8f457dc47fa88ac0b72ab5907d93fd7850f999fb1db41ac4306f9ecb5",
+      "score_context": {
+        "seeds": [
+          46
+        ],
+        "proposal_index": 44,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:36:57.838420+00:00"
+    },
+    {
+      "completed_proposals": 47,
+      "best_score": 0.5031640241113,
+      "best_sha256": "7e4bb7a8f457dc47fa88ac0b72ab5907d93fd7850f999fb1db41ac4306f9ecb5",
+      "score_context": {
+        "seeds": [
+          46
+        ],
+        "proposal_index": 44,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:37:09.544375+00:00"
+    },
+    {
+      "completed_proposals": 48,
+      "best_score": 0.5031640241113,
+      "best_sha256": "7e4bb7a8f457dc47fa88ac0b72ab5907d93fd7850f999fb1db41ac4306f9ecb5",
+      "score_context": {
+        "seeds": [
+          46
+        ],
+        "proposal_index": 44,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:37:19.828103+00:00"
+    },
+    {
+      "completed_proposals": 49,
+      "best_score": 0.5031640241113,
+      "best_sha256": "7e4bb7a8f457dc47fa88ac0b72ab5907d93fd7850f999fb1db41ac4306f9ecb5",
+      "score_context": {
+        "seeds": [
+          46
+        ],
+        "proposal_index": 44,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:37:30.778200+00:00"
+    },
+    {
+      "completed_proposals": 50,
+      "best_score": 0.5031640241113,
+      "best_sha256": "7e4bb7a8f457dc47fa88ac0b72ab5907d93fd7850f999fb1db41ac4306f9ecb5",
+      "score_context": {
+        "seeds": [
+          46
+        ],
+        "proposal_index": 44,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:37:42.549734+00:00"
+    },
+    {
+      "completed_proposals": 51,
+      "best_score": 0.5035119339474995,
+      "best_sha256": "43be11365d15d4c5050d52abbcde24b30b55a7860832a09a307d5005e6533d6b",
+      "score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:38:14.087161+00:00"
+    },
+    {
+      "completed_proposals": 52,
+      "best_score": 0.5035119339474995,
+      "best_sha256": "43be11365d15d4c5050d52abbcde24b30b55a7860832a09a307d5005e6533d6b",
+      "score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:38:24.945638+00:00"
+    },
+    {
+      "completed_proposals": 53,
+      "best_score": 0.5035119339474995,
+      "best_sha256": "43be11365d15d4c5050d52abbcde24b30b55a7860832a09a307d5005e6533d6b",
+      "score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:38:35.234555+00:00"
+    },
+    {
+      "completed_proposals": 54,
+      "best_score": 0.5035119339474995,
+      "best_sha256": "43be11365d15d4c5050d52abbcde24b30b55a7860832a09a307d5005e6533d6b",
+      "score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:38:44.246378+00:00"
+    },
+    {
+      "completed_proposals": 55,
+      "best_score": 0.5035119339474995,
+      "best_sha256": "43be11365d15d4c5050d52abbcde24b30b55a7860832a09a307d5005e6533d6b",
+      "score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:39:07.664982+00:00"
+    },
+    {
+      "completed_proposals": 56,
+      "best_score": 0.5035119339474995,
+      "best_sha256": "43be11365d15d4c5050d52abbcde24b30b55a7860832a09a307d5005e6533d6b",
+      "score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:39:19.127556+00:00"
+    },
+    {
+      "completed_proposals": 57,
+      "best_score": 0.5035119339474995,
+      "best_sha256": "43be11365d15d4c5050d52abbcde24b30b55a7860832a09a307d5005e6533d6b",
+      "score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:39:28.129319+00:00"
+    },
+    {
+      "completed_proposals": 58,
+      "best_score": 0.5035119339474995,
+      "best_sha256": "43be11365d15d4c5050d52abbcde24b30b55a7860832a09a307d5005e6533d6b",
+      "score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:39:36.060533+00:00"
+    },
+    {
+      "completed_proposals": 59,
+      "best_score": 0.5035119339474995,
+      "best_sha256": "43be11365d15d4c5050d52abbcde24b30b55a7860832a09a307d5005e6533d6b",
+      "score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:39:46.178710+00:00"
+    },
+    {
+      "completed_proposals": 60,
+      "best_score": 0.5035119339474995,
+      "best_sha256": "43be11365d15d4c5050d52abbcde24b30b55a7860832a09a307d5005e6533d6b",
+      "score_context": {
+        "seeds": [
+          47
+        ],
+        "proposal_index": 51,
+        "league_key": null
+      },
+      "fitness_is_stale": 0.0,
+      "reported_cost_usd": 0.0,
+      "cost_status": "partial",
+      "recorded_at": "2026-12-04T06:39:57.079812+00:00"
+    }
+  ]
+}

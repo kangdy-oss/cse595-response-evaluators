@@ -1,0 +1,33 @@
+{
+  "call_id": "ec48d1a0230e4228910aa75d8220a131",
+  "status": "response",
+  "provider_host": "api.openai.com",
+  "model": "gpt-6-luna",
+  "session_id": "helpsteer-30a123cda74246a588299fabd53a6569",
+  "started_at": "2026-12-04T06:15:35.971118+00:00",
+  "generation_id": "chatcmpl-ErGrwaR5uel16lQ7MhR3GEsyhY9Io",
+  "request_id": "req_d7117eb44b2244d6b558be9ee19b438e",
+  "response_model": "gpt-6-luna",
+  "response_provider": null,
+  "http_status": null,
+  "sdk_retries": 0,
+  "usage": {
+    "prompt_tokens": 3785,
+    "completion_tokens": 504,
+    "total_tokens": 4289,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 3782
+    }
+  },
+  "cost_usd": null,
+  "request_parameters": {
+    "max_completion_tokens": 32000,
+    "seed": 1161414768,
+    "reasoning_effort": "low",
+    "store": false
+  },
+  "system_fingerprint": null,
+  "finished_at": "2026-12-04T06:15:40.023262+00:00",
+  "elapsed_s": 4.0521449856460094
+}
