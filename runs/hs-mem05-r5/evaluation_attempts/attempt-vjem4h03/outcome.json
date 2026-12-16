@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vjem4h03",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:40:24.129383+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033675760627084,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "3ef427a9890bbd834e809d4962f1da28a659c3684a389b9a42953253667c779b"
+    }
+  }
+}

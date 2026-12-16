@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-pgy3jcix",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:03.031260+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035967801516447,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d5546341092504d38d5e86a10a591a3056d61414c6ddd26691cc48ea84b3adce"
+    }
+  }
+}

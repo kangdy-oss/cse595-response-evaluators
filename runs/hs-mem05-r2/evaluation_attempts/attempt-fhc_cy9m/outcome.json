@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fhc_cy9m",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:16:14.454872+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028905566535906,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "01461b8f7919d18f6b5d065e976edb9aa4dcb9e5d9afd4c91920dbc27cd87bfa"
+    }
+  }
+}

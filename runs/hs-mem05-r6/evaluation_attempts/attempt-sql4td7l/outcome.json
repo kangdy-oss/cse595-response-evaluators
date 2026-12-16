@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-sql4td7l",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:47:23.861857+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5038464722537339,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f2bb1e5fb44f99b35669fa46e4a311eabf7f7783659214626aaa6f200647c289"
+    }
+  }
+}

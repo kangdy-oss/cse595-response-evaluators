@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zydysc46",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:30:58.539145+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.500167223017739,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "fb9319cbe06110ecbd81f6bfe24e126d7eb01840ad9ae048d6f92af85013e3b1"
+    }
+  }
+}

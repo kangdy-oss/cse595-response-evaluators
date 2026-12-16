@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-19wbvish",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:34:10.153875+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032304855499888,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "08a0f8158f34109cc91851a22963cc12270c766842bb0463b56262fec01dfdc3"
+    }
+  }
+}

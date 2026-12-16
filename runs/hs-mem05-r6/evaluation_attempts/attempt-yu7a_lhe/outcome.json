@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-yu7a_lhe",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:48:10.567131+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039753630771114,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c58bb50b42b088783e9ed0112fa42e38bb5e6bd645c8bb4578f7e5b2b42268ab"
+    }
+  }
+}

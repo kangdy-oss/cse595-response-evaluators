@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-v50sijmt",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:53:39.995845+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5004169729199652,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "518ac224acbc93453adb5071b5503e4d53ec61865c3397e6cad68d54a84af2d6"
+    }
+  }
+}

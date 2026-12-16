@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_746mggp",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:44:00.828123+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006502473473206,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "be5f0da4010372ec41182d405544b2926056a14c395a46e03c0967618e9a74c4"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-emy27uuz",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:27:23.803243+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502615260241863,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "a94c2c365ea5ab5c8cc2084aa1533cde07c6cf81a04000d13bd14268d436f2dc"
+    }
+  }
+}

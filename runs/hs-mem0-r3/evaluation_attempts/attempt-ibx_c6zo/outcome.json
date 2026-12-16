@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ibx_c6zo",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:26:28.004150+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030463043347816,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "e31efd10abb55af317df3d3df09fe29077a18aff63eb535f6b21d75e680b2857"
+    }
+  }
+}

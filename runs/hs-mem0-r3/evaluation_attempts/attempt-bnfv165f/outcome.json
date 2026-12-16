@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bnfv165f",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:29:52.689643+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5002762858040062,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "8ef7c0dd2ebb25b714e83a2dd6cb549894f7d42cbc4c361891d2e9bdffaf47dd"
+    }
+  }
+}

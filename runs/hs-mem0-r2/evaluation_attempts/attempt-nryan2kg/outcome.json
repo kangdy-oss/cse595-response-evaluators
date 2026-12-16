@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nryan2kg",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:50.858393+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034708605366599,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6b46e2224d14cb7814f8e20a37d7ef6532a4c5c5432b39aeecf30196262d9e3e"
+    }
+  }
+}

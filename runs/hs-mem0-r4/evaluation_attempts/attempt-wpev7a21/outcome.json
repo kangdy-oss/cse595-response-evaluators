@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wpev7a21",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:26:01.582942+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5038535918479949,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d18dcb942c5ce4f4fd3b2b2735835f6a543299a04bec8b669cc26144ec8f6205"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-gyqabrfd",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:40.034148+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5015930526049291,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "1c6c74fe888e4fe5b30afba558e5878a15a47b725b85efea821ca18c16a8be66"
+    }
+  }
+}

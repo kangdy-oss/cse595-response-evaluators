@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mctxt6z0",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:11.140239+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5016913558458586,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "13db8271b67b32341f07f44f0de0bd545635654f0d4a829aa95710217b59776e"
+    }
+  }
+}

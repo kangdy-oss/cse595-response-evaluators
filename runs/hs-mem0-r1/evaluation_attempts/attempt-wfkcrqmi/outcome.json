@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wfkcrqmi",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:09:59.274662+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5049853722635969,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "897828cff7bd8a586f15f99829420b74cde3a7c19b8992ed4097c1d5b092ef0b"
+    }
+  }
+}

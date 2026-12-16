@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-jhqc_b35",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:06:34.844985+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023926258486655,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0ed65f1d8e187ad18e57b7f91a79a08c85af46c50f93c672838c8c781ff6141b"
+    }
+  }
+}

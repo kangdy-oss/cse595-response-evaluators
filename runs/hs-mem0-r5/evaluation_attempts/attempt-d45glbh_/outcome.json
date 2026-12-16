@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-d45glbh_",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:33:15.684169+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027965926863726,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a29baa7be4282ee8580b9f8f8a8d43f5801fed1b32541e165a0c89829387afb2"
+    }
+  }
+}

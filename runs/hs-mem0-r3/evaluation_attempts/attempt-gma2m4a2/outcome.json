@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-gma2m4a2",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:37:49.615460+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040881979642192,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "66c0c042264f9633eee3d6d5e7a2f617c461c4d8d54a6864b210070bfd5df724"
+    }
+  }
+}

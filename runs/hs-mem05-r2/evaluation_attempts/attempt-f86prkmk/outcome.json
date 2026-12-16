@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-f86prkmk",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:11.401657+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040338055242033,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "efd5d9f9cf36fd56cfe374b580660cd32331489a8b1dce6e01c5895d233eb583"
+    }
+  }
+}

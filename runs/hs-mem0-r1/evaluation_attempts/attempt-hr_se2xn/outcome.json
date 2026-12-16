@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hr_se2xn",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:51.810003+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5051902585235427,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c13ef8bc41f004c4b6e583fab596e1d14ccaa48d4f9eed76a375728e5421ad8a"
+    }
+  }
+}

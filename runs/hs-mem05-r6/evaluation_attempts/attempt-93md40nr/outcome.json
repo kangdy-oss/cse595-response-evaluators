@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-93md40nr",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:52:30.856811+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5042677501949537,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "abbf0f31cd502a418e2e500d4b50cab8d15b6aceea8b0612cceb49bd9cdbe641"
+    }
+  }
+}

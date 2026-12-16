@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-x49jexw0",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:11.325605+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040338055242033,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b7363f20ad9945a13d33d3e0d980e03cac17d2dd1621835b51559d85e8445a3f"
+    }
+  }
+}

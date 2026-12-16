@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nxksz533",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:34:39.299559+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5042872587224515,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d8fa8e9ae9b3cdf7600599fdf2c6ada91268a6843d15679c6ac96f1b27636c55"
+    }
+  }
+}

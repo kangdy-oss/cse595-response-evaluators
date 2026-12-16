@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-kjzquehy",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:14.195491+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.50354283193581,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ebc6caf5ed7d2d44cd8b569738b8d0d84836f8fdb55b9fdbdd5b4e01f92a55fb"
+    }
+  }
+}

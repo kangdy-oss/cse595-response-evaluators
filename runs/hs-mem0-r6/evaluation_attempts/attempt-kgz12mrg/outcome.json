@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-kgz12mrg",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:52:45.982256+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031095219433702,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f8e94156d85473dd4cd6efe26ef7c5388c3a694a89367e2c4181067fe044b12b"
+    }
+  }
+}

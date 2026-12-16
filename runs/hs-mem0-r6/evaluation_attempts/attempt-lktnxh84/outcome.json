@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lktnxh84",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:42:18.583104+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.50081548941067,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "cdaec4f590953e9b508d12471717009776fc444645dae38cf888c45ea462afba"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ywimoyie",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:08:21.065701+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034386845889217,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bc1ce9a2a7a3e32edbaf42167ea9c30e6620ce4904421db0f426408fee3edd23"
+    }
+  }
+}

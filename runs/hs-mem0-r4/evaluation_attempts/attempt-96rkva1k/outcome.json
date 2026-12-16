@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-96rkva1k",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:19:38.896655+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5004752500167627,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "4bd1343ea97def60c4d1e26a97d0c494cff000a894e297746430af0d8c328706"
+    }
+  }
+}

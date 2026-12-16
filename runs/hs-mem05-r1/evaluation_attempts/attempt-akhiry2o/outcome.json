@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-akhiry2o",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:00.558058+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032786465779769,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "8d3c1079c25107e2937840123d18963b9c929ff9bb80d9ff526f68d4d28bb960"
+    }
+  }
+}

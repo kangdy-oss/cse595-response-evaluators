@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-gtw7m0db",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:34:50.624636+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035527574890124,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c39748c4dc904d5da6287cde152b0d261349afdb313885329f3951067bd5d473"
+    }
+  }
+}

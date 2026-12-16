@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-tv3lxi6d",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:37:14.975203+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034789866166923,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ec32f2e1fd87b5a0b9f0659ae97d2404a6150d0510ad0fb988e1ed14315d445b"
+    }
+  }
+}

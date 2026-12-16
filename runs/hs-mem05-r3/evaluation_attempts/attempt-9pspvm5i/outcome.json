@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-9pspvm5i",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:27:51.491560+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032039326247268,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "8523cffc00210beb3173f57a5730ce72b3dc6204dab0ca232c14bcd303aadbe0"
+    }
+  }
+}

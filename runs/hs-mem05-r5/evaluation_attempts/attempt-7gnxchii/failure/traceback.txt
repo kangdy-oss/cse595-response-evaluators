@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "/home/kangdy/evolve_private-main/evolve_harness/storage/attempts.py", line 45, in record_call
+    result = call()
+             ^^^^^^
+  File "/home/kangdy/evolve_private-main/evolve_harness/storage/attempts.py", line 111, in call
+    metrics, details = self.evaluator.evaluate(code, seeds)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kangdy/evolve_private-main/evolve_harness/evaluation/callback.py", line 72, in evaluate
+    else _EVALUATOR.evaluate(source, seeds))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kangdy/evolve_private-main/templates/problem/helpsteer_problem/problem.py", line 123, in evaluate
+    self.features[code_hash] = extract(code, self.records, self.workers)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kangdy/evolve_private-main/templates/problem/helpsteer_problem/problem.py", line 68, in extract
+    return map_records(WORKER, code, records, validate=validate, workers=workers, chunk_rows=CHUNK_ROWS,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kangdy/evolve_private-main/evolve_harness/evaluation/sandbox.py", line 220, in map_records
+    raise cancellation.error
+  File "/home/kangdy/evolve_private-main/evolve_harness/evaluation/sandbox.py", line 217, in map_records
+    parts[pass_index][start] = future.result()
+                               ^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib64/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kangdy/evolve_private-main/evolve_harness/evaluation/sandbox.py", line 201, in job
+    return run(batches[pass_index][start:start + widths[pass_index]], budgets[pass_index])
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kangdy/evolve_private-main/evolve_harness/evaluation/sandbox.py", line 187, in run
+    return run_isolated(worker, code, batch, limits=limits, max_source_bytes=max_source_bytes,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/kangdy/evolve_private-main/evolve_harness/evaluation/sandbox.py", line 133, in run_isolated
+    raise failure("Isolated execution failed or exceeded a resource limit", "isolated_execution",
+evolve_harness.problem.InvalidCandidate: Isolated execution failed or exceeded a resource limit

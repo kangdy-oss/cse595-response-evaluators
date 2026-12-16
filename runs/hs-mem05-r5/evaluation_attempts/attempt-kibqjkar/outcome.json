@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-kibqjkar",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:35.456732+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032463246101724,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "85f3f25599b784fd65f31b3c4a3fb99f383bf5c81850b85953d12224c8f658b3"
+    }
+  }
+}

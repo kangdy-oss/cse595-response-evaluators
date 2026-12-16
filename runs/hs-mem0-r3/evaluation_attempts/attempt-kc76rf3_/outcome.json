@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-kc76rf3_",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:33:44.865411+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.501077447713487,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "1dff3fd773603883578f526ca804359c98c13828361d5116da88e9edc5531b9a"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-txyk4fri",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:36:59.798409+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033983446597432,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "38c2183b6346d6538f0ebdfd393154e328dc370eb8c6c45bb956f7b8ce450d1b"
+    }
+  }
+}

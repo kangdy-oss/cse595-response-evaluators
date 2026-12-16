@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cbmq55t7",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:19:57.704712+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030505049183619,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "fdfc34858517ed05def531bf47bf10be50ececc1872ecd92820dabfcbc3f394b"
+    }
+  }
+}

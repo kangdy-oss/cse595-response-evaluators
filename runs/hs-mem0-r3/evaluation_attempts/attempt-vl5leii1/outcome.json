@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vl5leii1",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:35:52.690732+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036525707350095,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "16d5d9d8dfe79c12333d88da6d3509fbaf165f5c7f5c6ec11196e076b354642c"
+    }
+  }
+}

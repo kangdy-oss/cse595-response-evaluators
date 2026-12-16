@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-5d6giroc",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:52:46.161356+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503171291075915,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c5591ac3ec2b9e6ae7dc767a33dafd7b5464883bd091a759a041a302897fd389"
+    }
+  }
+}

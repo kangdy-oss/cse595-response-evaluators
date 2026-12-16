@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xr106dp6",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:07:27.646676+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5052710945242066,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "da5b244cb2e65c7389d494236651be82ba8e3ed2eff46687382d74ea3ba71603"
+    }
+  }
+}

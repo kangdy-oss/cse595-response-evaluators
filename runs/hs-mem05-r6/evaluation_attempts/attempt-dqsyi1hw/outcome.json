@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dqsyi1hw",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:46:01.397227+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5000859310483755,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "60b806424f6a513df6e3ccb48811b2843046313984c127b932bc4ec1563eacd6"
+    }
+  }
+}

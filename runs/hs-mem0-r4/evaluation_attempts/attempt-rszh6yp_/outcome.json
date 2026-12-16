@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rszh6yp_",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:25:40.747995+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032039444982601,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "eeb5527d4225c41f3cb5d186993daaa4bf6454546326d70690bf6b9c895f691f"
+    }
+  }
+}

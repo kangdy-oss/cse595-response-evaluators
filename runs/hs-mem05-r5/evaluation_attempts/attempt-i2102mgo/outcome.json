@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-i2102mgo",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:29:43.900500+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029123962751522,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "aaaa6adbd29ce522e5bde25e2103069bdab7f56211ae3e62ebe2d208090bf7db"
+    }
+  }
+}

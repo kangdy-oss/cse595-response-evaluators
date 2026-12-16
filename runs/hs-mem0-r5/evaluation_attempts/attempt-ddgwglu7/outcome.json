@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ddgwglu7",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:34:28.806148+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028536415378523,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c62acef2da77d8ff6e2aaaf0fa650250796c5e0d513a0bcc0f74629ed0a2e63a"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vf_zpspa",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:49:42.843190+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036844536421912,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "936d1f6222aab97800c06c56b48fded2ed13d50007afbb46383b5d0a553cb4e3"
+    }
+  }
+}

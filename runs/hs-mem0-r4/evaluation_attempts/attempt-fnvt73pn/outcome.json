@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fnvt73pn",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:03.079628+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033076932078817,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "adc6e887ee287b959a8746bfc634b85e5d5e24f251db4f298ece1b9b2fff92b3"
+    }
+  }
+}

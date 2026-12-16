@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rlc2c_4v",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:18:01.540296+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.4997105892459794,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "602667a2a4266f360eefbd79d83c7466a12f0f298f2ffd42d40cdb7b8b2ed2f2"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ufvcor49",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:37:34.072233+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5012546251330575,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "079c5a2160a99bd7644c497e0f6fe36c7300a78ab2125766f87e47d79a81e1c9"
+    }
+  }
+}

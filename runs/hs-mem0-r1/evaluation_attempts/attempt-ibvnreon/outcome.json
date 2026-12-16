@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ibvnreon",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:12:08.792372+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5046611380888291,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "3534091d73c25a46146337adfa59fa1b1c22e6c0a4517c196adcfea9dfa1cea1"
+    }
+  }
+}

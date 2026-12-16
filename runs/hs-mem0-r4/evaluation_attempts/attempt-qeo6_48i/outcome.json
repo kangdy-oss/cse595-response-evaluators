@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qeo6_48i",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:07.396154+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025933802068046,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "98e2de969b30f0e2fa1985653d75a9553e9ffca951dfaef4eade2eb3cfba6d23"
+    }
+  }
+}

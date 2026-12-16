@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wi_qyna4",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:46:07.223446+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030341983312059,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a1a5f2655ea4e99cbd17d5bf5df4b8faea3d4c4f2f757f0dcab6983b34f9bc7a"
+    }
+  }
+}

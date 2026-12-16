@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rsz9_zhm",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:39.337791+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036407769916768,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "eeecc28f063b806e294c21ec03080a9d80f2276e521351e3e8921c8965378df6"
+    }
+  }
+}

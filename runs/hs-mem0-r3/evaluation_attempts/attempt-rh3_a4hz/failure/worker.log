@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/bootstrap.py", line 24, in <module>
+    runpy.run_path("/worker.py", run_name="__main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/worker.py", line 33, in <module>
+    main()
+  File "/worker.py", line 20, in main
+    row_names, values = module.features(record["prompt"], record["response"])
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/candidate.py", line 70, in features
+    code_fence_count
+UnboundLocalError: cannot access local variable 'code_fence_count' where it is not associated with a value

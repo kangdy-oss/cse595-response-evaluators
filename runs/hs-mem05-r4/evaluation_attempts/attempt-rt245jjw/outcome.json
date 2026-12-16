@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rt245jjw",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:50.169028+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040126888616611,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c503c17d275e2980112347fa4a021f110da12416dfd2455eacc1861d0a1415b6"
+    }
+  }
+}

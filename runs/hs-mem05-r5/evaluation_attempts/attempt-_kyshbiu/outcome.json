@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_kyshbiu",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:41:52.181722+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.4998927836921259,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "d6176171376dc0ecd1a566be6f902195657b27fb525a02e2d8ffc559edde7d5e"
+    }
+  }
+}

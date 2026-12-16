@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ry2lt82w",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:15:34.764491+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5024255722395294,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f691a91c4f921b57ac336e59024096472bef46a2c706d25d58fe26eb8b999ffe"
+    }
+  }
+}

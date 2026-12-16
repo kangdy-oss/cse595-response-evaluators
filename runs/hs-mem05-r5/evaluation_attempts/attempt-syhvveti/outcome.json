@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-syhvveti",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:41:17.653533+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5038052351570024,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ecf06015daba23be852d307905aef44b161b38996ce6252c96955ffea4090a5d"
+    }
+  }
+}

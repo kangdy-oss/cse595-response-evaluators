@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-3jsscic2",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:44:08.901057+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5021763733535468,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "980ccf403bf270d7f5c418361d09cca096f5c8dc90464e6b58245ba8c48fedac"
+    }
+  }
+}

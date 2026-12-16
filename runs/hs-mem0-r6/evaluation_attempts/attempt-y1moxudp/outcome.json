@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-y1moxudp",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:43:52.126320+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006751945701826,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "097053e7cc662635f2f3e147866393840e44c0481d68e0cfe088f9bfb74195cc"
+    }
+  }
+}

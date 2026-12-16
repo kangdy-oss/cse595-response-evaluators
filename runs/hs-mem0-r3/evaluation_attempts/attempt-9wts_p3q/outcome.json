@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-9wts_p3q",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:49.559279+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023850042783412,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "0c47b297c2bfbcff323461481342fe7cfef1afc4a391b884638c452fb3430f47"
+    }
+  }
+}

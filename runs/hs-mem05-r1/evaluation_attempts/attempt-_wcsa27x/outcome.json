@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_wcsa27x",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:15:30.111235+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033166357849225,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "5d765ad0cf3e8fd6216962556389bb1214439bb326589b09fef947c593d0deaa"
+    }
+  }
+}

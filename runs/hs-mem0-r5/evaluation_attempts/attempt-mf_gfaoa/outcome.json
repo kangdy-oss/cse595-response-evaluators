@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mf_gfaoa",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:43.453606+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035119339474995,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "24eb7561e6c9294c1ee9712098bef7b0ef157639e57ed1008178df3eac9e5fbc"
+    }
+  }
+}

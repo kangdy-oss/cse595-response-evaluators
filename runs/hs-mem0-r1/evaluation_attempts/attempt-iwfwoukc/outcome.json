@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-iwfwoukc",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:09:18.541260+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039664828793033,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d849d6a9a4877c26bf3928e92425241a2c09f0865dc5b9c68249ac74723df628"
+    }
+  }
+}

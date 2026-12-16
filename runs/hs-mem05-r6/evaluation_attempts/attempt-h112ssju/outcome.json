@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-h112ssju",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:39.154139+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.504345776375479,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e5218e02a9ee8a3d4fe56038b2f5ff7aefea231530fc2615d547c915211afe79"
+    }
+  }
+}

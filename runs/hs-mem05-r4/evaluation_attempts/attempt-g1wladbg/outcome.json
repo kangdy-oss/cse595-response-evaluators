@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-g1wladbg",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:02.673525+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033372928860222,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "70b46b47ddfa68fe3003d0428053e731ca610ee72af231271e09b304eedad330"
+    }
+  }
+}

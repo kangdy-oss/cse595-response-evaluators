@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fj_rrx8b",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:08.563820+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034045328202914,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0cc4f712861553053220cabda61086b75d85d917667edbf2362edf9b6dae54a0"
+    }
+  }
+}

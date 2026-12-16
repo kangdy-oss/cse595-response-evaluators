@@ -1,0 +1,20 @@
+{
+  "attempt_id": "attempt-v7f1xb48",
+  "phase": "proposal",
+  "started_at": "2026-12-04T03:02:01.733739+00:00",
+  "code_sha256": "d8df530658b64fd8d299920ee2fab704b8b3a0a39f205907a51ae355d5bd9cd2",
+  "source_redacted": false,
+  "context": {
+    "seeds": [
+      42
+    ],
+    "sample_index": 0,
+    "proposal_index": 1,
+    "league_key": null,
+    "problem": "helpsteer_problem.problem:PROBLEM",
+    "manifest_sha256": "aaaea67d8272fcd01718897e6b1d8dadfd31087e0ee64bd214f4b61b7bcb96b1",
+    "infrastructure_attempt": 1,
+    "infrastructure_max_attempts": 3,
+    "retry_of": null
+  }
+}

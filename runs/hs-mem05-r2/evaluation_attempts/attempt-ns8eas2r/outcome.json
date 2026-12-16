@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ns8eas2r",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:24:58.367121+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5042139729917369,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0eaa57618c5600c4ba4248799d9dfae968eb1772397e0b5e527f095ba5803d67"
+    }
+  }
+}

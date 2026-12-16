@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zzb_8sux",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:40.989196+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5038680375822125,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "be6d9781104bc56859edda9b5847fc48fbaf922ef7fbb6eef7c822fc1527c74e"
+    }
+  }
+}

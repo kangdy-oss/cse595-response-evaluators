@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-522gerfh",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:15:29.516652+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.49967545241571687,
+      "feature_count": 25.0
+    },
+    "details": {
+      "evaluation": "a1ce38ec45d3bda37f68ff98424abbdede3672a85e0d1deac547acd757e877d4"
+    }
+  }
+}

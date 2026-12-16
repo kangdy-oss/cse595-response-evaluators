@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-tqerpnrm",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:22.660329+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026623887733611,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "fa4f786e775c6dd7b6bcf7ee806072872213413851652b48e0a724d0f0551a42"
+    }
+  }
+}

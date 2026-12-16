@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-d9735rsr",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:54.998897+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031952708488469,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "77d1fbbb05efd7c6ac37ed576b6d2bb603d8716ba82b8091d8b1a77b298b01b7"
+    }
+  }
+}

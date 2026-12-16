@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-tes32os8",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:38:00.607827+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034040530034658,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "fa982bec0f4d278c1673452ac91202d44bfe0b8dec310bdf2d44d6814db04cee"
+    }
+  }
+}

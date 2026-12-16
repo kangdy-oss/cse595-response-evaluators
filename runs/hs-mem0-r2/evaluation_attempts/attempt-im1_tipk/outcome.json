@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-im1_tipk",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:19:48.180410+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032569013409051,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "396fb671f4a09a8b9101987ee880f1eff863cc75f60218866623c55d2be5e957"
+    }
+  }
+}

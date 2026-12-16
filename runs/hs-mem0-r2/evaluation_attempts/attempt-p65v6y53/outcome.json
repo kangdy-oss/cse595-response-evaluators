@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-p65v6y53",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:20:30.246615+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030116465073993,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f31926305fa52da1ebc50e28bbddb15e5bb4f4c0b9e77c7b9d9f335d5d4ae7fc"
+    }
+  }
+}

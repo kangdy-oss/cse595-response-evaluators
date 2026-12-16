@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cnczax5p",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:06.851245+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5037653445941553,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "2942877964bf8b759243dd8a7292d3f80fad140ef36312e3a9294c2b6fa0d389"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uoyum7qm",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:35:52.863781+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5014001497933288,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "2f170cf8f09f5e8d8cf3c06e332e1802e8d442dee2293a991eafda09e84981ef"
+    }
+  }
+}

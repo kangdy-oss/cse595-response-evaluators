@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bthwhozc",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:07:56.490896+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5007694022128916,
+      "feature_count": 27.0
+    },
+    "details": {
+      "evaluation": "bf5a830fb6db871b135806e07992c4c6308e389a08f5fd79cfbc85be9feb5a9b"
+    }
+  }
+}

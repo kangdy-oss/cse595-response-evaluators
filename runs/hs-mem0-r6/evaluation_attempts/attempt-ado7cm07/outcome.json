@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ado7cm07",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:52:48.880566+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039839637710732,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "41aef5be5acda448b0cfd5cd27f161bbbbae166734b769df07c9077e36521164"
+    }
+  }
+}

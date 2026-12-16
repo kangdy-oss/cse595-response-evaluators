@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-r1omszp_",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:37:24.151230+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5044095185726801,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d3c75b94431b8564916dbdada6616f493b0f95c3a36e9a363a9f15213afe7509"
+    }
+  }
+}

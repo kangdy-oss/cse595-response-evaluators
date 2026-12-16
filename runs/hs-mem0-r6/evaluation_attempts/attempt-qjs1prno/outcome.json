@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qjs1prno",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:47:44.614421+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025030096819795,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bd6d56c41e2af95296423c72b7f44f2ae0b53980e04c519cc9e8ab8f7c36b875"
+    }
+  }
+}

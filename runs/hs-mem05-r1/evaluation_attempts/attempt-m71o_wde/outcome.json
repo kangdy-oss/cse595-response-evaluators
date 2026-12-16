@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-m71o_wde",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:02:39.301237+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502838629344436,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "de1e2c627321dde10d1bf46c72fdaef96dac00fbbbbb647afd5a4f2df4ab9b54"
+    }
+  }
+}

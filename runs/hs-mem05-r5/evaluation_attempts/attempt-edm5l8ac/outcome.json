@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-edm5l8ac",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:40:13.833343+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5015553978156575,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "9e18c7e9917bdb0ac4d97dc7235d1213904748d10e82e7c10b80878679de470d"
+    }
+  }
+}

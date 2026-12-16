@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lhjl8acb",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:18:11.870333+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5002626288308045,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "d415989fb407a61f1331f4e9fc9478e9f26751a6b123babee550ccf34eb46828"
+    }
+  }
+}

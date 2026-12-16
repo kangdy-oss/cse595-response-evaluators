@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wyclqone",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:36:46.868535+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5014035516080232,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "e445f3964c1fc6034c877173349ac15dc77b981f5682485178844a6d505a30f9"
+    }
+  }
+}

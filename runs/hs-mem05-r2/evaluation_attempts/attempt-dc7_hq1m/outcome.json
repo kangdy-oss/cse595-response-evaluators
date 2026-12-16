@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dc7_hq1m",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:09.608796+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5042139729917369,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "94ebb5fbb5208e87c21ad129960ca5c756503cb6db399698c81820fd55caf014"
+    }
+  }
+}

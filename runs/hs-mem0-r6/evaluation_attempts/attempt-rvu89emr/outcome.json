@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rvu89emr",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:49:23.795722+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029206292818278,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "fb5996885d4c26237702bb94f777eb04129d697d8adf1edf9e3ac2bb4cf4ac4f"
+    }
+  }
+}

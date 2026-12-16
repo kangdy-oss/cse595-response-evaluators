@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-inocxm2g",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:02.974400+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033290664366464,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "233798d5cbdd461c2bea06550c1e939f46c9b7a1f4afe971028e7edeec5808ab"
+    }
+  }
+}

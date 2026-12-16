@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dlkbzpp6",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:47:39.497168+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036463890086929,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "09d890737e24e3e0f39313a65a07354432c29735cae345371e52be31998d9b06"
+    }
+  }
+}

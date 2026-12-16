@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nobelx3i",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:17:51.566323+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026455217662985,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "a167e93e62443e79aa121aa9dca3effa1ceae39836dbef51f2cca1a3cdc67116"
+    }
+  }
+}

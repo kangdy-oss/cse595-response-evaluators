@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-jd6vf_lf",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:15:01.953710+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006467081319357,
+      "feature_count": 27.0
+    },
+    "details": {
+      "evaluation": "4d5d57517e7a739a73b7f4b4fd26ac79b1b9f10372665ded85b53ea142869359"
+    }
+  }
+}

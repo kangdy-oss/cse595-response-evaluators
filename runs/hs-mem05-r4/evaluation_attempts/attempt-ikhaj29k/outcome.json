@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ikhaj29k",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:26:43.912323+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039056615858731,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ce7da3bf8a1189c981a020baa3bd87e9b65adab21baef833943d32613dd13c52"
+    }
+  }
+}

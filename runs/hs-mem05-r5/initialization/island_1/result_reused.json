@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "metrics": {
+    "combined_score": 0.5024058399398843,
+    "feature_count": 28.0,
+    "fitness_epoch": 0,
+    "fitness_is_stale": 0.0,
+    "evaluation_iteration": 0
+  },
+  "evaluation": "c1317982c495ed4aff48e77ed426d92c7cfd176f588c030dd7605fa93bddef4a",
+  "evaluation_attempt": "attempt-3nzpexoc",
+  "code_sha256": "7ca701166169fa4ecc29cf910fe75c849942e403914d1c7f0b769fdcbce596ab",
+  "design_rationale": "Use interpretable lexical-overlap features and lightweight cues for structure, task fit, directness, and uncertainty. These are intended to capture helpfulness beyond response length, though surface-level cues can miss nuance.",
+  "reused_from": "/home/kangdy/evolve_private-main/runs/hs-pilot2/initialization/island_1",
+  "source_metrics": {
+    "combined_score": 0.5024058399398843,
+    "feature_count": 28.0,
+    "fitness_epoch": 0,
+    "fitness_is_stale": 0.0,
+    "evaluation_iteration": 0
+  }
+}

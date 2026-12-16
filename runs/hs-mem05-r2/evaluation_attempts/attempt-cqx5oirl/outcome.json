@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cqx5oirl",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:26:50.513031+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5038866700657594,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b563e8305ed76da48ac8e69b2ffc8be55b06ee79aee6f0c355cdb5a89af7e887"
+    }
+  }
+}

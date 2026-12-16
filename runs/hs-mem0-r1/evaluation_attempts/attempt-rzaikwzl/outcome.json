@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rzaikwzl",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:07:43.395948+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5011402463791189,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "be65754b973b367f71c91543c37d3bf72b3ea88f66139c295424c0225e2d04ff"
+    }
+  }
+}

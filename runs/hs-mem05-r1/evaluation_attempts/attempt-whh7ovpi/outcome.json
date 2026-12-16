@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-whh7ovpi",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:06:10.424414+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5024109811214121,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c859ded25408b6d44245d8eee8852abce5db54ed8181304a36dd3cfb89ce357c"
+    }
+  }
+}

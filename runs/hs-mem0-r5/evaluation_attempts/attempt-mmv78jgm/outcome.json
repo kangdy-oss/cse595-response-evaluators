@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mmv78jgm",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:58.106527+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5024240949877513,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "dd5558a39bf67f1bb755fc4b2fb084589f380536c9e5c76a221bf6c373b82081"
+    }
+  }
+}

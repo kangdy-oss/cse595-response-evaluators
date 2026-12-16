@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-q9gf3pak",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:52.520819+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032910929039898,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "edf4d781a7464733fb7b9807a936d2910ee8e823ee38f29b208ad11763bd63a8"
+    }
+  }
+}

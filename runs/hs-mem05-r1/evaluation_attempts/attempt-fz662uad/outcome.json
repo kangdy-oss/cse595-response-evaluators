@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fz662uad",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:10:35.523709+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031962140859776,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0dd8d04ed1ca6800581925e61127ab57590251194613ea3fef34d543c1e9a452"
+    }
+  }
+}

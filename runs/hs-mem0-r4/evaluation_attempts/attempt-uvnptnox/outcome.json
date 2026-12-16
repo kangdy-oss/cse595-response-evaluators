@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uvnptnox",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:13.685700+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035661879380968,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e47c0377dc5facf509c752a2a57f7e8e03756e851a22fce039d8f70ba3af2876"
+    }
+  }
+}

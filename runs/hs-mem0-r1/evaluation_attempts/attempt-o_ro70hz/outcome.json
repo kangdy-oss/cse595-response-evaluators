@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-o_ro70hz",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:14:17.168050+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5043322303017427,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "de98b5de1d6781b14bc4407df4dbf2e166e8f2fa35d39131c217c82597a98e9f"
+    }
+  }
+}

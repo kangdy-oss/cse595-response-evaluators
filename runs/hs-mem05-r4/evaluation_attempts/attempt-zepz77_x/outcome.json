@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zepz77_x",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:20:07.639796+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5003903476388487,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "30bc61895a1eb3e158a316ceb156e892d7a4ef67cab9682e9cb8a9b961fcc53f"
+    }
+  }
+}

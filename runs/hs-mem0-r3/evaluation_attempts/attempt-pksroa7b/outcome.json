@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-pksroa7b",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:35:07.204432+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025565515866399,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "98571c307bc05fdd122355d4681beadac1e0a34c1edb2f1ac9f28268fb899357"
+    }
+  }
+}

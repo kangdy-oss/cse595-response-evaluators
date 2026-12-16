@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_lkbyh_j",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:45:00.888551+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028777164640457,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "9995b2c2d023564a785393409108327ba9a1acce439b9a9634b1d70a455ac252"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-eo90bvkz",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:10:23.695868+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5047720721481551,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "76630d41ff3aa2d11a156ae5523f3417e8f48aefb20e307380555ade956e9910"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cby_gtms",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:35:59.955019+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026847365442856,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a63990e573e04e9a0290d025cd1630191fb5fdabfcdfd96bf3b98c3fb3b69953"
+    }
+  }
+}

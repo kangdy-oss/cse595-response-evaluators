@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rhugy2zu",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:02:20.635058+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023994069143739,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "9edf5907a37f45267d30869745399446e74e6aec596cbc85d555d5df80308d1a"
+    }
+  }
+}

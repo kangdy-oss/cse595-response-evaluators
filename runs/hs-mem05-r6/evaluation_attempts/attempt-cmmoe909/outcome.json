@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cmmoe909",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:49:44.622878+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026720015273549,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f489fdcfaa09d5773886a97c58406256a8e7d2fc7d117b85320fc6fcaca933a0"
+    }
+  }
+}

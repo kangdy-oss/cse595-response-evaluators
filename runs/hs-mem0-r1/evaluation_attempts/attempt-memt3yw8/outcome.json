@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-memt3yw8",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:12:47.864863+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5050457873015776,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "4be4737da12e9b5efa3e9862cda084061326c15a54f7698231701ee98df26dc5"
+    }
+  }
+}

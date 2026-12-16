@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xb27r0uk",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:21.148494+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035406529864468,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c7659a93e3696d27d3eda34e8d56fa2472c0006d4c649b8d430f11c009681ae1"
+    }
+  }
+}

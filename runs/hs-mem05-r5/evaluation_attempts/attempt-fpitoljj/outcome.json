@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fpitoljj",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:19.141180+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5012367422875492,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f7cc12e8b7b2c83218f569cbdce0120c8e5cab773967801021e3ed01d58c414c"
+    }
+  }
+}

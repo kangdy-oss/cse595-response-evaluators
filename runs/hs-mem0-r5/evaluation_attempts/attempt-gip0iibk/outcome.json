@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-gip0iibk",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:33:31.348389+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028516042289167,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b218305480809d3db3c549195c7b0aea7886f9f8ee5df243952c0b2bbfd77178"
+    }
+  }
+}

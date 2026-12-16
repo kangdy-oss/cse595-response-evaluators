@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xy63qlei",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:05.162682+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034962547437137,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0610098210958297f65d4d8fbf51f7d8b23695e614d108279072c6070bfe4633"
+    }
+  }
+}

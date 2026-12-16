@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fjgdpd37",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:14:14.034237+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035016837294806,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "13c2ebc8de03f8c684723d06b40ee5a36b17457acffe3146b8d88af342ca15d8"
+    }
+  }
+}

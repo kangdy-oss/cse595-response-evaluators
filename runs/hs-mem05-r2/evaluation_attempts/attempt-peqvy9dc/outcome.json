@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-peqvy9dc",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:19:39.181544+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034655987556804,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "dadb9ff619d6455a67fd427eed549154890ac1ab4616590c86a288347e3b0eba"
+    }
+  }
+}

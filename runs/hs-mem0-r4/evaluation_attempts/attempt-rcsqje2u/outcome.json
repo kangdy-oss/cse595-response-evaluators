@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rcsqje2u",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:20:05.680616+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502829820038782,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6a8a29dececfb6332804a9e36c37bb5736b24fbad5f5764e486195fa155f74ab"
+    }
+  }
+}

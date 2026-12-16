@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-3cmfmaez",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:10.376349+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5011036379699988,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "7a0aa1627f7c1cd99a4fe95c4021cdfaa931633b53001b0d543eb010f6247be2"
+    }
+  }
+}

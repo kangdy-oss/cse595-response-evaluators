@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-7piek4io",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:32:32.239486+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025036466333422,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "99e551e4a979bf2d769122b5b5b38a5620e3a77ed398d01976a8205dad1f2757"
+    }
+  }
+}

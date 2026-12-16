@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-al_piu9a",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:40.757719+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006916720631377,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c9fde12b8223ed3ef9ecc68f8c0d9abbb19c797408b46459cfa08a20553dd895"
+    }
+  }
+}

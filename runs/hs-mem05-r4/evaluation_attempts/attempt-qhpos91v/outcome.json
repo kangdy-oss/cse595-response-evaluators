@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qhpos91v",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:25:08.186802+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503637807316077,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "8ded393563c693e209a23fc3add47a03334610f6e546c1c904d2c0547a132133"
+    }
+  }
+}

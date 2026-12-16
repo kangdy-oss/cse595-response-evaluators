@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-je8nkuhm",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:44:57.951739+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027814134792254,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "5670014e35c980bbf5adffdd6a7e20651b1a726421c6ff4ebc1f534e3013725c"
+    }
+  }
+}

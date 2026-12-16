@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-tn40_k_5",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:21:57.524639+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033367512873457,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "9c37663a9b74f3c275e07e608d6a89c7315ae4c5c982894a0406d53f72126371"
+    }
+  }
+}

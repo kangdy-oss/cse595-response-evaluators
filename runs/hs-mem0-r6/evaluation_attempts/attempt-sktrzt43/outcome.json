@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-sktrzt43",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:44:06.185703+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5002747675546482,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c47fced70773181b3c886ef51af5bc355d4f153e715ac2a8c059fa2b80e8299b"
+    }
+  }
+}

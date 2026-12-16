@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mcn_ntjm",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:28:14.160884+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.4999003624353019,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "46c1625374393fd8036943da64af4fc4dc604f5253770cbd6795277ea609b357"
+    }
+  }
+}

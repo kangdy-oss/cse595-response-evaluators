@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ocqt53bz",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:50.638728+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5010358347013726,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "aa5501a19d2767d5e31c4c4fe54654c45dd8d377f88741adddb1e8aab693ebbd"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wc46wmcy",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:33:40.112191+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5013635474796725,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "88dffba9876ea1dd21dacb10eea452fd349e7e801c9ebf009b00fa60f02d493f"
+    }
+  }
+}

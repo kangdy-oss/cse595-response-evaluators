@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-jyru9ap4",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:16:37.248362+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030434421527434,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "07b90e0b11cc36b28d2fb348839399768b4ee14a77ae01aaabbfeb3bb1b75d35"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rnrc39el",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:20:21.018246+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033580709293316,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "04046b8bfb1dc816ec4020b6764246d0022371cbe832491b79e649fba9dff98b"
+    }
+  }
+}

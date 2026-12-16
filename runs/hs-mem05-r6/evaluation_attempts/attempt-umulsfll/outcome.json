@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-umulsfll",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:39.044019+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040005434849165,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "32b806ae184df2888deb1769d49722a7dc9c7e60ce19bff2ef32a06a50d100f6"
+    }
+  }
+}

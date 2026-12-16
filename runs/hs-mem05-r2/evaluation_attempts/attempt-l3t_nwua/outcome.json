@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-l3t_nwua",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:21:19.567203+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033649529274661,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d91871d80c478dd4a94fe8b409e2919d05d64f763d9e1c6230fa81d87ee52de8"
+    }
+  }
+}

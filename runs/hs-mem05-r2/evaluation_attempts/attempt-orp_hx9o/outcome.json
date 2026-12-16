@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-orp_hx9o",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:24:31.033359+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.500565835849089,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "26ad54c14415a0fc913462106ff6abeaa9c71c5e88494be31162d6dcaa76997c"
+    }
+  }
+}

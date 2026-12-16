@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-8mo8_zaj",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:38:01.170933+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5037636332205321,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f60ac590e0d8eeda71ef1e60d71bcb96fe3c6ef029a78fee6e0d0fff79d455bd"
+    }
+  }
+}

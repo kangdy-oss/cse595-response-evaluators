@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-tbo07xbo",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:30:52.179380+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5005154288362613,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "f8f03c846c607af9f5ac56f4a5919b2acfed1d39ac3b1fe5f75575c6a0b554a1"
+    }
+  }
+}

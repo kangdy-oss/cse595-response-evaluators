@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ev5geszk",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:46:15.322202+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033135404339287,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "62986f14b81f5f69b829043c58e1c8f38ac5a533147353970ee00187bf32c4a3"
+    }
+  }
+}

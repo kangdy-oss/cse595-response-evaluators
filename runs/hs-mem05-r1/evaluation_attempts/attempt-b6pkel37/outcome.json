@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-b6pkel37",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:10:39.218501+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033089992361515,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "3166a555e076642cbf09cb8eafe762954b8fe610c58d35d2efc40f93f6bcb5ba"
+    }
+  }
+}

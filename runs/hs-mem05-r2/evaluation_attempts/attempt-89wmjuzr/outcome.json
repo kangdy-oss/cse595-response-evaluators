@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-89wmjuzr",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:19:27.720148+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033588628885944,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "df46b90b7f9f04fc6f5395c03bbc0db69d62ba5279d00b7b8358c91128f87038"
+    }
+  }
+}

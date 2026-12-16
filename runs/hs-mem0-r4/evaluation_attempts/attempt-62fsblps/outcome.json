@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-62fsblps",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:26:14.849725+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029676562358982,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bb42375947d1c94ade1cd1a6aaa292a5dc9a033ac65d911d1a6591de01b2add2"
+    }
+  }
+}

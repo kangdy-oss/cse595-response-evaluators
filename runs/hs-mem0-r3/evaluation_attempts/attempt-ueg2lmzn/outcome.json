@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ueg2lmzn",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:33:40.280206+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5009454525899196,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "34ab70f344c7eb2541453b8d5b6fe70e3ca434c20cc6e189b95e6c738cf6cc0d"
+    }
+  }
+}

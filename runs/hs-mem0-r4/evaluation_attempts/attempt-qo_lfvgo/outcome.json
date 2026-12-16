@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qo_lfvgo",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:21:41.626173+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027668635482907,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "aa77c21e8099bafc3488c6fa96bb1d2c92b5e6806a01fbe65b745fb0d9d2141f"
+    }
+  }
+}

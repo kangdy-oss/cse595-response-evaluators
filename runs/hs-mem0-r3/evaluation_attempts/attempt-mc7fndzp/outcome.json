@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mc7fndzp",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:29:59.878532+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032920979928809,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ff50f2f1b1e24c104c46b4bdbc3a18d8427f985bef059ab39db60f7185d53acf"
+    }
+  }
+}

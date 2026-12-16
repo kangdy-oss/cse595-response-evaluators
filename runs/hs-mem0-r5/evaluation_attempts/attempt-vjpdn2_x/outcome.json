@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vjpdn2_x",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:43.070593+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503223588111388,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "feb15ecea00a02c2b9729f2e775399e703a57262bfc4040337c844080196ca9e"
+    }
+  }
+}

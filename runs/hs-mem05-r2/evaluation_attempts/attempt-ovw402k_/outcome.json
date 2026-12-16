@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ovw402k_",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:18:30.436076+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5022623205385308,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0f3de040a2181c7b9086109564824834ea591cf6435da241b5f211577cbea37d"
+    }
+  }
+}

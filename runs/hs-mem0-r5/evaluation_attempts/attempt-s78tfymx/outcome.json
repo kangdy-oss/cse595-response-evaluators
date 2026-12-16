@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-s78tfymx",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:58.239995+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502417469173668,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "8ceba131695f3379f00d1d4c6dfd1f7deee48d308f390a09e6a58de5e3ef33a1"
+    }
+  }
+}

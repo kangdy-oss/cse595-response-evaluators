@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-m5qi556n",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:24:38.211258+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040915849473041,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "86213520e50211bef74f09c268a50a20b303007584a3e2b19afb50c669aa0b24"
+    }
+  }
+}

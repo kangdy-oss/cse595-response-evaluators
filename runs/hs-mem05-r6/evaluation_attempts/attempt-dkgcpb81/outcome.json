@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dkgcpb81",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:53:40.120650+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502615784389818,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "fc405e383bf8418d132bde99ad6162182173320f8e03cdb3c0146202a3dac5a8"
+    }
+  }
+}

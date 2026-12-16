@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ctdwmj7q",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:51.421848+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029043379019272,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "3bdb8615f481168f2fefd2497459014c83c9dd1797edc9e10969a88f74c0d570"
+    }
+  }
+}

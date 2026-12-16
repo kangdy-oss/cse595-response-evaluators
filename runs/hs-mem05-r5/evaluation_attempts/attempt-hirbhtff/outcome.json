@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hirbhtff",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:36:59.432251+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033997322098273,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "590bd1e6a2635e0097a61e4b4a1bccb4c87c5889f2ad3b3cf6780860a20bfa16"
+    }
+  }
+}

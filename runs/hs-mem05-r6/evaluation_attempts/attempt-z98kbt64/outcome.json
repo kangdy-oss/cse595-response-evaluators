@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-z98kbt64",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:49.849916+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.504264875183853,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6071caa3dd7c26cf0231d3004803b1321c5a1c305fc8d22ef101600e0e8a5efa"
+    }
+  }
+}

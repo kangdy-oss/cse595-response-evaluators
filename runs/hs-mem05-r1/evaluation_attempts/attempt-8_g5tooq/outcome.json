@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-8_g5tooq",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:12:30.706497+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030907535751744,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b4f33ff75b1e1a44782371ac2d3ba676c5f6949e5ddb2c5851785be8ebad6535"
+    }
+  }
+}

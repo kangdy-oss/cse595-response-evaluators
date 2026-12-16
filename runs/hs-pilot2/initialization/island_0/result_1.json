@@ -1,0 +1,9 @@
+{
+  "valid": false,
+  "reason": "The generated module is not valid Python syntax",
+  "design_rationale": "Use a compact set of interpretable features to complement the baseline\u2019s word counts: prompt\u2013response relevance, answer structure, actionable detail, and common quality cues such as uncertainty, refusal, or an explicit correction. These are imperfect proxies for helpfulness and may miss semantic correctness, but they should capture variation that length alone cannot.",
+  "metrics": {
+    "valid": 0.0,
+    "combined_score": 0.0
+  }
+}

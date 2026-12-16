@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lvgomd_8",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:16:32.061409+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5007187556991787,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "90d1b7796624393f43afe21e13b6bbe7e9fe4189619303982f479f26b54c3169"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-50ik0pux",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:32:53.682955+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503354166390418,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "38361181609b7a0e38254b33d97591f198eb78ef0c4f6146b14d25aabdb57964"
+    }
+  }
+}

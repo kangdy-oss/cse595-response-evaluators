@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rkfzkxxa",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:06:27.186346+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029653314757933,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6c3076cf5673286fd0a609af2b8944cb78b7acdfd6e494f4229d616631657af7"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-df7z_iy8",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:47.496981+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036669595615918,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b2f0ad20cb65e9a344a86ac90166885f8e3a85537c79155977d433f0fc2845ee"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ptehhbxm",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:07:56.370529+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034401287274443,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7a165b3a0993cf32b36e7ced29cead3abd403ed1e3670705d459e3059e863ec0"
+    }
+  }
+}

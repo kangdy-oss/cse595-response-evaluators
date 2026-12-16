@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fb5vp19v",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:25:17.913366+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030304713531966,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bb7c7469b781b8e440cba28ed93f8d69558296dbbfb22ba4ab738cd78dc200b7"
+    }
+  }
+}

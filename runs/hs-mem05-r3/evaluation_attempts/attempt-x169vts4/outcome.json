@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-x169vts4",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:32:50.738693+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.500973231348316,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e7cc259013294ecb0cf529e1058cb4998e406f1db947b4c1b4e26ae2bed74401"
+    }
+  }
+}

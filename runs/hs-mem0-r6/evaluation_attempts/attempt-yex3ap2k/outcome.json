@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-yex3ap2k",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:44:20.118366+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006021520566925,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "5cb73d577a3f5024412b218ab1a86e58c907e613479aea014cd72c195a46ff3b"
+    }
+  }
+}

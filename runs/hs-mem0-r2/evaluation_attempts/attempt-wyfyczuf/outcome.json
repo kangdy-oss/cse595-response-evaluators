@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wyfyczuf",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:45.989614+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031274476098619,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "4dc2788d46a43d2ccc30d3e59c0bd0a3f18cdc5ec0d05bf086a54592423c1db3"
+    }
+  }
+}

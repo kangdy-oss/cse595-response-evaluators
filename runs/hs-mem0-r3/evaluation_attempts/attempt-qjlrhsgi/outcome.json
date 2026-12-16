@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qjlrhsgi",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:34:13.950470+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5037461949161305,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "062a36b4a4e665ac86a09cbc8d63211be2a8ac96bd88b60f0f209a2519a91efa"
+    }
+  }
+}

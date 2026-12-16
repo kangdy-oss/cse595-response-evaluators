@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-emlacs6b",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:34:18.851985+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030830301545257,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7f71e1e73621167ff936b35ea09bb17b85a0577e496cceb578fa6c0d0ebf12f7"
+    }
+  }
+}

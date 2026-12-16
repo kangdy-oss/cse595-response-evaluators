@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vnnlgbxi",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:05:22.912284+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.49985227079844785,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "8606a5bcc17d6d25c4a05d5985ddb7e4bc749420a36bfcbcb7d9a0e4b8112bd2"
+    }
+  }
+}

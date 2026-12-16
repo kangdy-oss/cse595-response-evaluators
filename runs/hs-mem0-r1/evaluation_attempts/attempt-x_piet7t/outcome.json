@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-x_piet7t",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:19.469625+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5050024276907362,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c6491fa56775f7e27e17cad66aaef547387dea04c7b8566de95c7ffb309bf2ee"
+    }
+  }
+}

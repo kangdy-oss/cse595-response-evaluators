@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lchz_iou",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:52:46.102902+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032009965528897,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "79dff40929f4582bb1ee7b34a77f5c14c08c989849c331016d2d62635319bb4e"
+    }
+  }
+}

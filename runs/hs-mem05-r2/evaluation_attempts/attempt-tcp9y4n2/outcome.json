@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-tcp9y4n2",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:24:58.105482+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5043252366277902,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "10225e76e6a9f58e9fd8a228e3c8990be8a6aff2b0c3a5c00863af9a05506582"
+    }
+  }
+}

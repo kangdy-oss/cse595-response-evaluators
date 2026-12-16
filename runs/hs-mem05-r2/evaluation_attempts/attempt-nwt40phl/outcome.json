@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nwt40phl",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:11.067334+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034476780371604,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f454649738edbe1755310a0128c785d50990c7ccda07ad079dd636055943d5ae"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fk4_vh8p",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:26:50.638404+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039666697973079,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "102e6814fd3e649d07987a909cd5822d7fbeef9359b87181b41a9e1e18b3a7d4"
+    }
+  }
+}

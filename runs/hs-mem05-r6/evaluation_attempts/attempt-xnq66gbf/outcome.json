@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xnq66gbf",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:53:39.936581+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025150536350992,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "cfe21124b222ee172e13cb4b725c356f9633816d3fe083904055b0a5c73337b4"
+    }
+  }
+}

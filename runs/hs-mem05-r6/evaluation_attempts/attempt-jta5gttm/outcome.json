@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-jta5gttm",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:46:22.341671+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030975666643837,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "78d92c09e90a4089834568cb96155ce5663e03903a0452a1f3733cc7be26c4e3"
+    }
+  }
+}

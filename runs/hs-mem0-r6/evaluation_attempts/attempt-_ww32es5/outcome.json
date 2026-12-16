@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_ww32es5",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:46:06.871228+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029709897945366,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "7e4310329618c6ec60320224dc9061c1563059df08dd2c2619fc8a877b97f363"
+    }
+  }
+}

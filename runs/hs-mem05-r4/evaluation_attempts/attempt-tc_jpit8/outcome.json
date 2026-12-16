@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-tc_jpit8",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:21:54.084047+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5037007009828766,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "650debd1f444ff72d550fbb0bd11047325882599caee078f43b4d5619283ecc7"
+    }
+  }
+}

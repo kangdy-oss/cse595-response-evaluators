@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vt17w2mv",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:27:44.526366+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5017124184392433,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f6eb796f7275fd8e7833c0b4ea39896928a76b53350a147fa7786a4d6d94b2d5"
+    }
+  }
+}

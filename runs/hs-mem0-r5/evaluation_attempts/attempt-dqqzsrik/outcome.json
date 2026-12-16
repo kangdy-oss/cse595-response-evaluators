@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dqqzsrik",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:58.530985+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023888222978563,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "453ef39984477dc2e9ecb4974124c4b39df896ded50d03fc30f025734ba5b04b"
+    }
+  }
+}

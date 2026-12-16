@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-q95gu9el",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:54.994789+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5008309589876113,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "85899c6cf0633f29e5dd8d44c3af77a49b65ee66588fdcebed48dcb4cf374ef8"
+    }
+  }
+}

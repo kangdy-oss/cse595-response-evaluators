@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-azospknn",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:52.826843+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5050070774940909,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "612c6b95d1512f03bece203aa919df18c8e8aa6b64195cc7f32c280c02bcaace"
+    }
+  }
+}

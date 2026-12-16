@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hzr35smk",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:45.800169+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026593403299401,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "80bea705e26cfd50787e8a050197b950dd072d590ba558bfbbcb1eaa1123150c"
+    }
+  }
+}

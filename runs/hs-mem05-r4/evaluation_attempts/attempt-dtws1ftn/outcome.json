@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dtws1ftn",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:27:23.888467+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029306619158606,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "483a4753153c08f3bedb198bc8d7e3aba7a58e28d6446324f46184ae7e7b8bf7"
+    }
+  }
+}

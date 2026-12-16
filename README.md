@@ -30,10 +30,18 @@ p is from an exact permutation test over all 924 ways to split the 12 runs, befo
 | `templates/problem/helpsteer_problem/` | The case study: data download (`prepare_data.py`), problem definition and scorer (`problem.py`), sandbox worker (`worker.py`), smoke check (`check.py`), LLM settings (`luna_openai_low.yaml`), the SLURM script for the runs (`memory_ablation.sbatch`) and the analysis scripts (`analyze.py`, `token_budget.py`, `length_control.py`) |
 | `evolve_harness/` | The search harness our team built on OpenEvolve, written by Yilin (Tony) Zhuang. Its manual is `HARNESS.md`. |
 | `openevolve/` | OpenEvolve (upstream, Apache-2.0) |
-| `runs/` | Records of the 12 runs (`hs-mem0-r*`: memory off, `hs-mem05-r*`: memory on) and the summary files the report's numbers come from (`helpsteer_summary.json`, `token_budget.json`, `length_control.json`) |
+| `runs/` | Records of the 12 runs (`hs-mem0-r*`: memory off, `hs-mem05-r*`: memory on), the shared start program (`hs-pilot2/initialization/`), and the summary files the report's numbers come from (`helpsteer_summary.json`, `token_budget.json`, `length_control.json`) |
 | `results/` | Token-budget figures. `response_evaluators_token_budget_col.png` is the one in the report. |
 
-Each run folder keeps the files the analysis needs: `progress.json`, `selection.json`, `outer_assessment.json`, `outer_evidence/` and `api_usage/` (token counts for every LLM call). Three things stay on the Great Lakes cluster and are not included: the full run folders, the attempt records behind the invalid-proposal counts, and the pilot run that produced the shared start program.
+Each run folder holds:
+- the final evaluator (`selected_policy.py`) and the frozen settings (`manifest.json`);
+- the start it reused (`initialization/`);
+- every evaluation attempt, with the candidate's source and any failure (`evaluation_attempts/`);
+- the search progress and final selection (`progress.json`, `selection.json`, `evidence/`);
+- the one-time test and LLMBar results (`outer_assessment.json`, `outer_evidence/`);
+- the token counts of every LLM call (`api_usage/`).
+
+Two parts stay on the Great Lakes cluster because of their size: the search transcripts (`epoch_*/`, about 215 MB for the 12 runs) and the resume checkpoints (about 120 MB). File paths inside the records point to the original copy on the cluster.
 
 ## Check the numbers from the run records
 
@@ -41,11 +49,11 @@ This needs only Python 3.10+ and the standard library: no API key, sandbox or da
 
 ```bash
 export PYTHONPATH=templates/problem
-python3 -m helpsteer_problem.analyze runs/hs-mem*-r*        # results table (except invalid rates), LLMBar, top weights
+python3 -m helpsteer_problem.analyze runs/hs-mem*-r*        # results table, LLMBar, top weights
 python3 -m helpsteer_problem.token_budget runs/hs-mem*-r*   # token-budget comparison; --plot fig.png needs matplotlib
 ```
 
-`token_budget.py` rewrites `runs/token_budget.json` with the same numbers.
+Both scripts write their summary next to the run folders (`runs/helpsteer_summary.json`, `runs/token_budget.json`), and `git checkout runs/` restores the committed files. The LLMBar failure analysis by surface cue also needs the LLMBar data: run `prepare_data.py` first, then add `--llmbar data/helpsteer/llmbar.jsonl` to `analyze`.
 
 ## Run the experiment
 
@@ -57,13 +65,18 @@ python3 -m venv .venv && .venv/bin/pip install -e .
 PYTHONPATH=templates/problem .venv/bin/python -m helpsteer_problem.check  # sandbox smoke check, no API calls
 ```
 
-The 12 runs were SLURM array jobs on Great Lakes, submitted from the repository root with `sbatch templates/problem/helpsteer_problem/memory_ablation.sbatch` (each array task is one run). The script starts every run from the pilot run's start program (`--initial-from runs/hs-pilot2/initialization`), which is not in this repository. Without `--initial-from`, the harness has the LLM write new start programs. To run once without SLURM:
+The 12 runs were SLURM array jobs on Great Lakes, submitted from the repository root:
+- runs 1–3: array tasks 0–5, with `sbatch templates/problem/helpsteer_problem/memory_ablation.sbatch`;
+- runs 4–6: tasks 6–11, with `sbatch --array=6-11 templates/problem/helpsteer_problem/memory_ablation.sbatch`.
+
+Each task is one run. The script uses our course's SLURM account, so change it for your cluster. Every run starts from the shared start program in `runs/hs-pilot2/initialization` (`--initial-from`). Without that option, the harness has the LLM write new start programs. To run once without SLURM:
 
 ```bash
 export OPENAI_API_KEY=...   # your key
 PYTHONPATH=templates/problem .venv/bin/python -m evolve_harness \
   --problem helpsteer_problem.problem:PROBLEM --output runs/hs-test \
   --llm-config templates/problem/helpsteer_problem/luna_openai_low.yaml \
+  --initial-from runs/hs-pilot2/initialization \
   --rationale-inclusion-probability 0.5 --epochs 6 --iterations-per-epoch 10 --run
 ```
 

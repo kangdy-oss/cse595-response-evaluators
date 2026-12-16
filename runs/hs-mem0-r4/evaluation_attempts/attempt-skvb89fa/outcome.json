@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-skvb89fa",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:17:12.140316+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5024056851188754,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "46d2cd61e40179a394a5154af66ea349a65b585fb1f1f282f97a13707311f9f2"
+    }
+  }
+}

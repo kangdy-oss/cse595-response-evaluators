@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cof33hyc",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:21:49.833239+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026930875566885,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "87e2b893f84e7342e7ede27ae0adfdae83a1bd45b86a09cab3ca90e43c131f02"
+    }
+  }
+}

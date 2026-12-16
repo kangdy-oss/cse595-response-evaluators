@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ldd_21pi",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:53.786980+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040443183536323,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "72ea4042b4ad05420e6a9929be7b104e68ea5f06f7ee6889f5012b5c9d441942"
+    }
+  }
+}

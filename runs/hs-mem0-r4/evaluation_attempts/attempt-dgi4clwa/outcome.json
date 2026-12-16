@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dgi4clwa",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:02.732928+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032810071090337,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "91742ae589812134f7e24cebed445a52f7faab8819728c3b7e7a0585e599aa5d"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-7reepikp",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:52.483112+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5014205420001976,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "2fb1b8e2734de519cbeaa13727a3acf593bb72e53a0b18ff153d6737a63ed889"
+    }
+  }
+}

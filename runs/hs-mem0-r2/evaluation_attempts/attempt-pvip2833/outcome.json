@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-pvip2833",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:16:50.321904+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5014216185809002,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "958fbb5cf5cce495f84c312f369619a8d2bdfde1f254218dda985885aa372381"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uzby8lw4",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:18:01.832033+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.4997264978615077,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "b1424feeb9fce7c04bc0e3e7c238252625ded26bb6f73dab66ebd2c8285db8e7"
+    }
+  }
+}

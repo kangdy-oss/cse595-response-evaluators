@@ -1,0 +1,43 @@
+{
+  "code_sha256": "b15aa58cbd6f4b48f7511c57993cd63356606028f04951b0e2d6b40641b47b26",
+  "seeds": [
+    45
+  ],
+  "feature_names": [
+    "target_prompt_word_overlap",
+    "response_unique_word_ratio",
+    "response_sentence_count",
+    "response_paragraph_count",
+    "response_bullet_count",
+    "response_heading_count",
+    "response_code_fence_count",
+    "response_has_url",
+    "response_number_token_ratio",
+    "response_quality_cue_ratio",
+    "response_hedge_ratio",
+    "response_refusal_cue_ratio",
+    "response_politeness_ratio",
+    "response_first_person_ratio",
+    "response_second_person_ratio",
+    "response_exclamation_count",
+    "response_question_count",
+    "response_starts_with_answer",
+    "response_has_conclusion_cue",
+    "response_has_correction_cue",
+    "prompt_question_mark_count",
+    "prompt_requests_explanation",
+    "prompt_requests_steps",
+    "response_line_count",
+    "response_average_sentence_length",
+    "requested_code_supported",
+    "requested_examples_supported",
+    "requested_comparison_supported",
+    "requested_explanation_supported",
+    "requested_list_supported",
+    "requested_brevity_supported",
+    "requested_format_supported"
+  ],
+  "rmse": 1.2541322899908378,
+  "reference_rmse": 1.2559729634456338,
+  "combined_score": 0.5003666526438036
+}

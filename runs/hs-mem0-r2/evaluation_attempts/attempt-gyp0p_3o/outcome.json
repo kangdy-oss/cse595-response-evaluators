@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-gyp0p_3o",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:45.501206+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025974250059606,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "56f0300764d4a6a7d42202fa94cf5d64026d86b023966c5e60b2dc9b6b957ff4"
+    }
+  }
+}

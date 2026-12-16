@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zeyes8dt",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:43:09.384234+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5024598564312605,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "cecaf604a8e3ebca0d973122009a9916b9dcab3a2b6a5be740ddad2e25398497"
+    }
+  }
+}

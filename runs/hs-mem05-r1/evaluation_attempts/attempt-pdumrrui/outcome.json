@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-pdumrrui",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:05.044025+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034825013323329,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "22923cd1d06cbc21c72d9a32928646896b3d3199be2144994d909fee91392bd0"
+    }
+  }
+}

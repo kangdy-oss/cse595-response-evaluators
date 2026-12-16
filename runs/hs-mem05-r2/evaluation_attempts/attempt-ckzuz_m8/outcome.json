@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ckzuz_m8",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:26:50.063124+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035619674432545,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6fddaea0484cac85d24eefa68e096799973bd31e295076b683c3ad2496cd8b9f"
+    }
+  }
+}

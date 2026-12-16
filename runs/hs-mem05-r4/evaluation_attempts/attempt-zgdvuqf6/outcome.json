@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zgdvuqf6",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:27:24.002013+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5004459121659278,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "4d95a5ee832b14b7d18a85be834f5307ebdf98ff68fdf2a90f325db78676209c"
+    }
+  }
+}

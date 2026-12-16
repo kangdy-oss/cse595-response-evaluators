@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bk_sjko7",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:48.381519+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5042449437592651,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b3d7ded870075a8b61afe3b7593bbea822a9be95f0f7eb20532ab588a19c77de"
+    }
+  }
+}

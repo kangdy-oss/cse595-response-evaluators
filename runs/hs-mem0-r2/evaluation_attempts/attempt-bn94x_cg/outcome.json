@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bn94x_cg",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:45.437747+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026611607085775,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "25b695479aa7ddcc2c1909602cc56515427f1df5eca5f93e79c7e1994501d0f1"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-oszoc9nc",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:41:07.731628+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036785311720174,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f5de9d0d34a6162966c9dfc793d8d1dbe46787b10c8d689749cdf5c1a01bebcf"
+    }
+  }
+}

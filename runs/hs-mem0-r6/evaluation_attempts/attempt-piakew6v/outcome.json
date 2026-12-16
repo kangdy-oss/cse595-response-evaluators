@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-piakew6v",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:42:01.980040+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503067363117513,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "349ea0e7080ded2b39ca16469c8f747dc6e084fc9966517db2106a50d5c1f466"
+    }
+  }
+}

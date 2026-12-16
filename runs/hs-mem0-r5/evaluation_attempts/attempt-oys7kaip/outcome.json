@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-oys7kaip",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:43.143850+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.50337569249346,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "2e231b1b7243d3abce128f65ece0c241ed507494788b853cb8da3615fc1a8f6f"
+    }
+  }
+}

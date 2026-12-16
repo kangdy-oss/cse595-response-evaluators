@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ftkay71u",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:53.390845+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5042340703623925,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "94154c28b1a66645dac2b34c9f24b29369c0de7f53ac1f8d077535d0646448b4"
+    }
+  }
+}

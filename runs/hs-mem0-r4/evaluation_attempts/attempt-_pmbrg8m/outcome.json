@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_pmbrg8m",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:26:15.016900+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033149920093257,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b33ee168362b34e098d958dea27b27970031c12a2f8dc7268336cfb2d7fcbb1d"
+    }
+  }
+}

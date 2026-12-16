@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lzhzy_78",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:16:59.672348+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026785965943641,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e04fd99b3a8fc22a1217c35dd063c382ac3e92b4bff71ea9b4e81f5ed0c1625d"
+    }
+  }
+}

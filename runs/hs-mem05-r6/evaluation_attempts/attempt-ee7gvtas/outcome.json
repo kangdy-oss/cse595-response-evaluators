@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ee7gvtas",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:49:44.699699+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5005936839959306,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "7965d63b5ca138870bf32d33769a5a139de48f669cec2b884ffd6c2f20c22e7d"
+    }
+  }
+}

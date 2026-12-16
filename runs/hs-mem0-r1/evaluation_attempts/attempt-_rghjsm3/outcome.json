@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_rghjsm3",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:09:42.652957+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5051572733681955,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ef44e88c5fa1de98a92808a8eab634176f793ad95f78b74d8ef3aab117c4d7ac"
+    }
+  }
+}

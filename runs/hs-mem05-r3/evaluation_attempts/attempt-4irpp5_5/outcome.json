@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-4irpp5_5",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:39:04.401598+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035085486163915,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "157a514599cb352cbb3f4d57d803b9ba82d3371d45469a2f480667b3cb057058"
+    }
+  }
+}

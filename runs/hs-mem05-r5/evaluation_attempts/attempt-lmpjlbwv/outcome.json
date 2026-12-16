@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lmpjlbwv",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:29:40.909212+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5005351224101403,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "2a444e16e1cccbef2a0bcdc8c8826cafcf0c911c8261bd76cfc2b95f1fcf1108"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cj8cuel3",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:05:21.948309+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5043057500968438,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "9f51eb4b25e9818ad6775169de97ae86913469d051acdf6a5ffcb0544ad22f15"
+    }
+  }
+}

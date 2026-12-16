@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fotkzowj",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:21:19.526188+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.501753828326434,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "2f5185606551b897d17af7ad8e4b0972ac49145616cc923f42a53548286b36bf"
+    }
+  }
+}

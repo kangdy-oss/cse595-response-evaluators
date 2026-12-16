@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-41ph_s4s",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:22.083138+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5022566461864508,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "a82a3bfaf953d9433215912c4b8a00fd046f3bbf915607ff0d4656b5ce8d062d"
+    }
+  }
+}

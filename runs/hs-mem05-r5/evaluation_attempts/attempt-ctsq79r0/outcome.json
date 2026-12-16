@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ctsq79r0",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:28:24.023233+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028480222118151,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "0008a0ab4f3e2d33ff8d3a4d4e3725d055b30c0d62dc8119ab1fba5f4cc67c52"
+    }
+  }
+}

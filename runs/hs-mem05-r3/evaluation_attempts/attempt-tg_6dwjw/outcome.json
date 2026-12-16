@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-tg_6dwjw",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:39:04.748756+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040103270893485,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "411053ad3f9367a6be8a4167cceb00badc156dd9cd1f480c96ebb009c3df85fd"
+    }
+  }
+}

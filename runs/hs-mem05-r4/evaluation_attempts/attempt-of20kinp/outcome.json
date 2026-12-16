@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-of20kinp",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:31.854663+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036642507472467,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b29de51c2217d7459232c45a93ab2cbf795bdfd8ceba2d4158edd9e32cbfceda"
+    }
+  }
+}

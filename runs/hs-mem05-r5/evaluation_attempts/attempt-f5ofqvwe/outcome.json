@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-f5ofqvwe",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:41:52.595379+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033081576262275,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "386d454fc0be9183b80f0535a3a6e6a4102ae94cf3e8faf50a0727aa9b336fe1"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_kraggb4",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:37.998628+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033903299420457,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "88c537fc407fae561a7717f2c478ed38198b17cb158557a613c81e0cda32e991"
+    }
+  }
+}

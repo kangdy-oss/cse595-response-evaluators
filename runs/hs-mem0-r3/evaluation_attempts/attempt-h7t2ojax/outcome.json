@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-h7t2ojax",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:27:55.468177+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033166512550873,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "daaa4dc1b0600f71bdffcbaa3306f741cc2cf6b7c00f00866c58f5bb167b8611"
+    }
+  }
+}

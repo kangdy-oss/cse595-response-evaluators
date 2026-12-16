@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-415tstyc",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:19:48.712562+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034650149613532,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "784910bf00d48e6995e7a491e69f623ac981806de87a422c104e7d4494e754dc"
+    }
+  }
+}

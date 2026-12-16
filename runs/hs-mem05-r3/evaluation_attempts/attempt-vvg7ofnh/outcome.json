@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vvg7ofnh",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:36:56.844758+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5043416327349598,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f12b0c979a4ef3cd0052761ed727395af372662fe7b17b9b07d38815157ff4d5"
+    }
+  }
+}

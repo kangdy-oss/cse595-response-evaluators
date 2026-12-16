@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-83tcmge1",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:41:52.256738+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034268215201645,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ae12959176f2bddd7445050155cbec02a85b7e0a8f54f1cb247f21f7f174709a"
+    }
+  }
+}

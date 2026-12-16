@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-iewis2ex",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:35.229261+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023846265870344,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f5fba7d0640902a212d776a05b4a8d1bb16eab6ad3df338b17bbf88e92a86511"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rlq6lfls",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:30.425096+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023960335810085,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c94b96b784968353c87092f01f8d362fe6b552285ebdbff3ae0842721d746379"
+    }
+  }
+}

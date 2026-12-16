@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-si82zlbg",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:53:40.631706+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034505434538525,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c25d89a3dc18b778aba9f77df6b42ac2f038e89ae0fa16adc1e989cdb94a9eae"
+    }
+  }
+}

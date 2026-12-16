@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hktm3_z7",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:49:44.863918+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034757584999434,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "00610470817d279898c4702b9115f64612e6dc74c44880dd2d04890b0e86f14d"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wv7l2ds2",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:50.469771+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039815415661824,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "3184b08da583ba98ffcb1cb754f02b5e1448d4200aab416362057e5b1db7385c"
+    }
+  }
+}

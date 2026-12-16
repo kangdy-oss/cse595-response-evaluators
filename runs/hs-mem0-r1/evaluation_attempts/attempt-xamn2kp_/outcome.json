@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xamn2kp_",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:52.792484+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503707319204507,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "90dd49e9adbe3e5e18f7cd01733dc5898893e7a3c32d430e0625b9a614b17d75"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-x54l068r",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:24:57.848201+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5009720034701263,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "7223fae8df182a045b8b3926d575736a64a016da20aa8b363ad171056543cc03"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-te03dwdv",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:04:08.639987+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026819815360246,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0f5dbf7ca8112c915be7e950fcd70204243722d440bfba7eb94e1c85dee51ffc"
+    }
+  }
+}

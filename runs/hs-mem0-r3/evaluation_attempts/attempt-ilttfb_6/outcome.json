@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ilttfb_6",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:29:42.057040+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032920979928809,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "42323a5c98d6ec636e081affd7c8b0f591f2fff0d0c31285910cd876b7df2d39"
+    }
+  }
+}

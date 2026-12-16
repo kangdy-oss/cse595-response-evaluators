@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rigcekm3",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:34:04.067394+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023337290897197,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6c1db156849b5da5400afdfdf156bc9ce86676deebf788f81c9d1c3b0faf1d73"
+    }
+  }
+}

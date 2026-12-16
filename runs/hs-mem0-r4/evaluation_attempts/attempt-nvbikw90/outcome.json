@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nvbikw90",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:19.083716+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039242853456409,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d9ae9e8a8d593c790ac5f9fce7b6fc9a89f21eb3df924c85dc1e79245afc63a5"
+    }
+  }
+}

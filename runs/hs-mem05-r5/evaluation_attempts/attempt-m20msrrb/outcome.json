@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-m20msrrb",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:53.338417+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036262673764184,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "1d1becbcb53634730a2f458c1d155c288f172ada460c5995079ac0fc145fb9f8"
+    }
+  }
+}

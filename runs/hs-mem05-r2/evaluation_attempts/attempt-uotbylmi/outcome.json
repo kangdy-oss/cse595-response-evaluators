@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uotbylmi",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:10.882542+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5017508259876732,
+      "feature_count": 27.0
+    },
+    "details": {
+      "evaluation": "1b50bb0bea1d1ce86fbb41ba9aa3e7d3cb919391d5afcd12a03bc95279dbb02e"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-atl_duh4",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:48.551870+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028807015608697,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "517e409e9ec07169358a8240a7b750ad656cc11ced4693f7c33c56c5c122df95"
+    }
+  }
+}

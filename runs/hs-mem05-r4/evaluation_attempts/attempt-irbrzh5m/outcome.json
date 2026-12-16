@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-irbrzh5m",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:27.798040+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502891625254586,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "230418b00965df731104f953062992e63707f4d28e5e3ed078655becb4fe7748"
+    }
+  }
+}

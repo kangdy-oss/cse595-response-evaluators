@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-iphco2bi",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:42:21.755303+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030383628208582,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "5bd680ded6a220f17927c04d237fd4923a7c59b5df9e0ed235624d4eac8d4a7e"
+    }
+  }
+}

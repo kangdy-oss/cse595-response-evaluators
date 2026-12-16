@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cnpbo0wp",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:44.681734+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032184429626749,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "3c891f4d2856800c72b2004a63f38c7bf8804bf5bb9ceb7b04dad11f4f8ceb18"
+    }
+  }
+}

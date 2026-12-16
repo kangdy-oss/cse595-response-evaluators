@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-l74veudh",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:30:18.104819+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502795339898248,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b0fa108e214a7f2fe5ef2f5323ffc54468ffe533dcebdbcb7f5fd6f99760ab60"
+    }
+  }
+}

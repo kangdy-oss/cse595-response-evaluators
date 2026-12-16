@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_i2iltk_",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:09:42.991595+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.50343013482942,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "2b26f5eed80cbadfe53a33203ab889cba16277af542f98f18e650c5199057daa"
+    }
+  }
+}

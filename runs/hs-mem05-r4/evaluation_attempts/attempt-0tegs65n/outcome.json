@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-0tegs65n",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:15:09.189130+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5003850242860393,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "84c90b23d926a1f63e000b5cf0cc6ef44a6d533162e0c5001890825ddbb4efc1"
+    }
+  }
+}

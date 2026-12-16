@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qs1mkema",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:37:43.878974+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5047529643701416,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ab5be3961160e690747756d17c3f2929a5a637a38b8fc696156c56ce2bb2289f"
+    }
+  }
+}

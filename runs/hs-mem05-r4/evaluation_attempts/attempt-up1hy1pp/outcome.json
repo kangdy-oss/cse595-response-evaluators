@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-up1hy1pp",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:17:51.860647+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5007672802149712,
+      "feature_count": 27.0
+    },
+    "details": {
+      "evaluation": "ef4fd79ffa4e39f569650df4c8b263574f20a1cb48132884d064eafd59da5cae"
+    }
+  }
+}

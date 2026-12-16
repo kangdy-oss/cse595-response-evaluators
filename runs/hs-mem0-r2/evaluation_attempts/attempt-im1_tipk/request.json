@@ -1,0 +1,20 @@
+{
+  "attempt_id": "attempt-im1_tipk",
+  "phase": "proposal",
+  "started_at": "2026-12-04T03:19:44.924227+00:00",
+  "code_sha256": "04eded1eb1c0cb7c2f29804f22989beb67480e27ee1eaaf4e9c22e80b6087256",
+  "source_redacted": false,
+  "context": {
+    "seeds": [
+      44
+    ],
+    "sample_index": 2,
+    "proposal_index": 29,
+    "league_key": null,
+    "problem": "helpsteer_problem.problem:PROBLEM",
+    "manifest_sha256": "2465cb9220a1bff040e59e2a4ae3d57c7e5b9fab5d00405399d4b9bedd8b3f2a",
+    "infrastructure_attempt": 1,
+    "infrastructure_max_attempts": 3,
+    "retry_of": null
+  }
+}

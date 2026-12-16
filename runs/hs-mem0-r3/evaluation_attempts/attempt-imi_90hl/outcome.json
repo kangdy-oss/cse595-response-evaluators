@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-imi_90hl",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:38:00.720687+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5001159128520863,
+      "feature_count": 27.0
+    },
+    "details": {
+      "evaluation": "90ef4df74f3d4d26372e50d684f3ed5bcd3b6eddad728b333a5984f8bad5d48f"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ymeshyek",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:30:45.799353+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503136010350456,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "58b79556478f73cb9fa80a73405c4bd44a9c63e4a331e05e4127b012bd18bed5"
+    }
+  }
+}

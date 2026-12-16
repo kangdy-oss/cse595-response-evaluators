@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-tyb2nwjd",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:46:35.507125+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033312102412298,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0e3e6ec44e68de7aaab5d32113c223d3a778d687ba516389d7dda05791186af3"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-z33mivex",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:14:26.787980+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5010547445835078,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "f6ed6d5c98af9c29dc05d28399cf2ead03a756f709d32015e8804df0de93860e"
+    }
+  }
+}

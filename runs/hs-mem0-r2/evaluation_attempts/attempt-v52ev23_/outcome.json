@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-v52ev23_",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:16:39.779526+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026288437237101,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "f27ace2f82cc75c61724a1981c47b1e4c0a2f8581f7c565c6b254e7669584255"
+    }
+  }
+}

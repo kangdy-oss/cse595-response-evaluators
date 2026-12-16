@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-2ct2azmh",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:23:00.133147+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032962794077384,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "37d500fde12e316c2f5b64bdb31fa54a324db669676b1cb9016f7a18fa323f47"
+    }
+  }
+}

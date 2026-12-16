@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-k4tuhgr4",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:26:50.702821+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5037144480348581,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f7f2aa311002879705284bd5354c591ab4606a0c60c306f092fac6257b97a420"
+    }
+  }
+}

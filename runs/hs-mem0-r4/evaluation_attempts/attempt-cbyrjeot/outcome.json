@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cbyrjeot",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:02.688118+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030005212827036,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bc734a817c2e65c7fe50a8ce10a4440cc48e50b62b7ba124c0b9abfec6978b99"
+    }
+  }
+}

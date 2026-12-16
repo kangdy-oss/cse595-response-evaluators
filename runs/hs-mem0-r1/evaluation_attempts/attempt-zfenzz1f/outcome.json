@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zfenzz1f",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:09:42.838976+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5011015824829035,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "8f2cec06bb306b5b8126a1f1177b6e2f9a61d71a914c94a391f8749832df747d"
+    }
+  }
+}

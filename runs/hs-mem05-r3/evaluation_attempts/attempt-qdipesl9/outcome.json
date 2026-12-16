@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qdipesl9",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:39:04.332425+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034595502965876,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0dc735ea54ae936b58a791d14c43e631d73a726feda4c918493408c2f2f82470"
+    }
+  }
+}

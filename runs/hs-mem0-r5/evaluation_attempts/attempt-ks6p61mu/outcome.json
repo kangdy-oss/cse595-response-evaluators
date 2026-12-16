@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ks6p61mu",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:58.598345+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027808752890531,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "539088a772c07f2fb5e3ce3f31e2eae274f07909e0e35a06e55fd35571c50fca"
+    }
+  }
+}

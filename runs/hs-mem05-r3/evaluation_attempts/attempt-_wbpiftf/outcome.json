@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_wbpiftf",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:01.848831+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031956174085661,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "da37e874cc3eb6f9b44329a5439414ccb9110437bff841eb071304d3c273647a"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_fmk3j_g",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:16:47.062296+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5012486353772694,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6303a65fdab071723375025180041704bdda16e252ddf0b2412c9940a0503cf4"
+    }
+  }
+}

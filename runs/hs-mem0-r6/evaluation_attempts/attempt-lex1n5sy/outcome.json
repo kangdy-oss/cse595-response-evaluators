@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lex1n5sy",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:46:07.016795+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031398724152512,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ff229a7f1a083798db48fbb8d71f17b3a1a452ea001282c0a393d2fcf6331fce"
+    }
+  }
+}

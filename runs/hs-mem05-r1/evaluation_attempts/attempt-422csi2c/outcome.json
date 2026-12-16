@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-422csi2c",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:07:55.593935+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027963116055372,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "1483d405f99c8414460adeec0de177e6ab2e7e36fe2bf06d2e605a4d90de644e"
+    }
+  }
+}

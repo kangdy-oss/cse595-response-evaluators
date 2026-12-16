@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-u4egchgz",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:49:44.823298+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029900739649991,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "90d10f67b3bc10976f4fcef36173563f8cc95f0e3622f4c93c521f9f51fb95da"
+    }
+  }
+}

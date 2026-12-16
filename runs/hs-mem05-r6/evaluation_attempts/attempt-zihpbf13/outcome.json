@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zihpbf13",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:49:56.165486+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027003526928236,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "3d3f4033fab1b7a9f5a854e1a0669ef22c8c42193ab33a4943b4de211fba5dc3"
+    }
+  }
+}

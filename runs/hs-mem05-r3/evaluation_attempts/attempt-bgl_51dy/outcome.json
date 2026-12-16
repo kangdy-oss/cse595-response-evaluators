@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bgl_51dy",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:29:09.066570+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.500943325542118,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "672e7c1cbc26d2a32e2a51edde19a189ac52204142e0713f0e54765f4dbe248a"
+    }
+  }
+}

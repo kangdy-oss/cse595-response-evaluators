@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-yzfn_tt1",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:29.455332+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502837823008257,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "99a65eb74bec467b387175efedd9856636d10036cb0113810d8ff4c59d027660"
+    }
+  }
+}

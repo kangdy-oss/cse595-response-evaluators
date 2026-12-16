@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-9enczym5",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:20:36.061418+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5013851603290672,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7f163150c90dd369c6a3f529a0f9243c1fbbf99465a57e0d3a647bce9fb68e9d"
+    }
+  }
+}

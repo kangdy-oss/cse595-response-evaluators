@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hmapk4jj",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:22.562345+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032856701020861,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ac3cf9059f1cd4a3da86b6132ee783f5e5cd7400ae07194dbae21d0f68644343"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-sce1ewrz",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:34:58.849728+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5000942312895044,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "5e9ec566fb8e46ff190114259f29d6c632d980bd4c722e2d2ea7c4d049577f4c"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rg1ki470",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:52:46.281987+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034897219982436,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f2e84bb2c1623b413ca3a6752e8934ee70bccc674959694a9e0c0b6ee4f26ffb"
+    }
+  }
+}

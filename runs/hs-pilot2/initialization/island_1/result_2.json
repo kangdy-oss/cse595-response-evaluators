@@ -1,0 +1,9 @@
+{
+  "valid": false,
+  "reason": "The generated module is not valid Python syntax",
+  "design_rationale": "Use interpretable lexical-overlap features and lightweight cues for answer structure, task fit, directness, and uncertainty. These are intended to capture aspects of helpfulness beyond response length, but remain surface-level signals and may not recognize nuanced answers.",
+  "metrics": {
+    "valid": 0.0,
+    "combined_score": 0.0
+  }
+}

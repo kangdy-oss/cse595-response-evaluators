@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-phtgvqnx",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:52:45.744489+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027906562250435,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a021fcb428795b7e7ae8bbdad022f6fa38c1a16d7ea3ab78bee13dfb5326b279"
+    }
+  }
+}

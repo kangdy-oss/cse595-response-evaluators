@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vxe16m0x",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:47:25.515936+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034302451694376,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "3cc2ee81f249430f9ce9c7d77e951034ab4a0de1743c0579abc57edefd222d50"
+    }
+  }
+}

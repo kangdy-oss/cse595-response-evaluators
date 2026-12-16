@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bflspg0s",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:45:16.787287+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5004307987799783,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f5a4a2580ecb1f4b4f22a166ee2828da12de25a8551e5c7de0dc53e1c6300524"
+    }
+  }
+}

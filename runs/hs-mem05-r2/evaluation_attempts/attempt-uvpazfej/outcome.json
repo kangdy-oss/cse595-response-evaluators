@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uvpazfej",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:25.633799+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040729012144307,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "72bdbf0bf3e6022ea075e340697e2f427915eaf772ca7918cdf8b547523714d0"
+    }
+  }
+}

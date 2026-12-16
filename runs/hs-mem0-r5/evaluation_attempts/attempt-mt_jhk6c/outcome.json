@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mt_jhk6c",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:31:23.130422+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.500191760286548,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "8df5a8563d9aca53b31a7daa90f53e45643f6860890fa31a99ad5870bc6cfe3a"
+    }
+  }
+}

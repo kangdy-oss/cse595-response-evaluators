@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lcwbko5d",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:41:18.655585+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023517952744149,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "6d87296987cd38e3eb9e7939f3a0766f803a8ea45a5fe5fdabff917b839ee2e1"
+    }
+  }
+}

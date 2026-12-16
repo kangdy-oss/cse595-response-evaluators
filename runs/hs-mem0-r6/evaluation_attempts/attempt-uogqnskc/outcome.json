@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uogqnskc",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:43:02.056043+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028176264869246,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7c5fedf61cd6764747d9a7f304a1076f74fdf391ce9c146eaa7123cc62d89bd4"
+    }
+  }
+}

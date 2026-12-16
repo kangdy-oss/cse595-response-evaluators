@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ndd2o4fg",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:27:29.300472+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033078483385428,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "4df684c5701a42e6eaa070ea1428e379e96d02ffeddb8e70d3b622711253d393"
+    }
+  }
+}

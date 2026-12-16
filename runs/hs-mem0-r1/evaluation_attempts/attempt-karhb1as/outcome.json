@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-karhb1as",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:14:16.520930+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031114849911128,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6f839508de70d0f827785a5430c2e9905ae79d1688e0efa40d14571125d35ac7"
+    }
+  }
+}

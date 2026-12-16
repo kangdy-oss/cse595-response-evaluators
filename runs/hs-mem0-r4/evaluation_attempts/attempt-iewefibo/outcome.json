@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-iewefibo",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:25:29.221618+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025879348318194,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "05b9185765879caf29e5d14ca1f15bbb2bfab47b7af3d90d9e28c710d559b83e"
+    }
+  }
+}

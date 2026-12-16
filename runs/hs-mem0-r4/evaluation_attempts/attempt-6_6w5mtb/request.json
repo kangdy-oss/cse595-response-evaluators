@@ -1,0 +1,20 @@
+{
+  "attempt_id": "attempt-6_6w5mtb",
+  "phase": "final_selection",
+  "started_at": "2026-12-04T06:26:14.411535+00:00",
+  "code_sha256": "910cf1b30b74e0544f2b65db3c23691a9877b00545101d41c30a6a940dfa7910",
+  "source_redacted": false,
+  "context": {
+    "seeds": [
+      100042,
+      100043,
+      100044
+    ],
+    "league_key": null,
+    "problem": "helpsteer_problem.problem:PROBLEM",
+    "manifest_sha256": "8ecac932e26532ed5219e1197ff835b732c69022a7295d0436a36b45ad458c3e",
+    "infrastructure_attempt": 1,
+    "infrastructure_max_attempts": 3,
+    "retry_of": null
+  }
+}

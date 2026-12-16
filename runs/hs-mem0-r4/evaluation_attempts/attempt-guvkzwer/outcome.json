@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-guvkzwer",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:15:58.307866+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5004680708572342,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "6c923626a60ca64dda4dd49f74a2419a434119a764086a5b9efaf09edac2610d"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "exception_type": "InvalidCandidate",
+  "reason": "Isolated execution failed or exceeded a resource limit",
+  "stage": "isolated_execution",
+  "details": {
+    "returncode": 1,
+    "worker_log_truncated": false
+  },
+  "recorded_at": "2026-12-04T06:47:03.250464+00:00"
+}

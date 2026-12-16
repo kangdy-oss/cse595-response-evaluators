@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nw3talob",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:36:56.449333+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039957883752032,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0ce7232bb34a46104f87ceb599cd9ebbd8b736499ba83332d1f4d4fb40bd43ab"
+    }
+  }
+}

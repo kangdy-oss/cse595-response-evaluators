@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qer24p6i",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:50:35.619415+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5013655143708937,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "38b1e1f653264323accab8075e332a93385ca78f8cab9c35ec4150087b95727d"
+    }
+  }
+}

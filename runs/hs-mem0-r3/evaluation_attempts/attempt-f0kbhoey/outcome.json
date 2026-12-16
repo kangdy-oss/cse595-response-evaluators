@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-f0kbhoey",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:38:04.379942+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5041498356311499,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ea68f8dc834585b4b3fccfc6cab70031454eb7c9f77d8d740a6ab7da2a55d1ea"
+    }
+  }
+}

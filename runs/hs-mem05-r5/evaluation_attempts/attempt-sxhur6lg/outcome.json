@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-sxhur6lg",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:31:12.763310+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5005473759241238,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "b1b14c71bc5c1ab96e8c6826f21a1e86652d0bbe247dcbdc1834ee815296cefb"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-gg5cbems",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:49.773815+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034341666366371,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "4131b5cae38f31525519b9857864d03b52c66c352bcacb03b3a5e3dd508e8312"
+    }
+  }
+}

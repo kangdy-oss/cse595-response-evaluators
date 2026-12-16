@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-s5kih79k",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:20:25.105753+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5012293482370408,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "3f826e221714507bdcd012b38c1028cf0e962f7992de9ec39f70fad79abc57b0"
+    }
+  }
+}

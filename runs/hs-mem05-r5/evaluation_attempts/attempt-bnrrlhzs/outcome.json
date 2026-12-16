@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bnrrlhzs",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:22.223743+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034049745265661,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "06af5e0e6b2d41626dca607c8e1184772ec15c33fde23d7fe842fa3a3bd2a128"
+    }
+  }
+}

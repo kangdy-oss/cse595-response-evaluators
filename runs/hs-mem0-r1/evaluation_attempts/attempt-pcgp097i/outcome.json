@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-pcgp097i",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:09:42.761902+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.504236311922298,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "72adb10611e8f6d7956b6d474aef3eb28fe0d0cbb5784b5cb9b9f9cc62d0364b"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-jan2lgd5",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:52.721611+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5048453643304844,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "9f60385b8fa4a9cac067eac18d51ca0ed1acb3b269b7737c8f5ee9c69b4d4928"
+    }
+  }
+}

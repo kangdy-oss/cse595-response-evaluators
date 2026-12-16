@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-7lndbjpm",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:44:25.527111+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5003679193807222,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "cf92a117a856293fa16792809c2b4585d3185716ae41a1e943ee4cff3382ad01"
+    }
+  }
+}

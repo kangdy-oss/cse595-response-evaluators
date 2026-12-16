@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-opa0gdg9",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:29:43.800191+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5005286796546098,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "cda000c3c74231cb235f8976408316e933c7f19a6a483fad7e6e2f2fd69f7c83"
+    }
+  }
+}

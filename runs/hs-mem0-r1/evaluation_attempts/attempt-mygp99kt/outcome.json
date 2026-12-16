@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mygp99kt",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:09:42.724338+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5008370736942966,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "0c08a744f36b0f29316654a4f8808e3c5cc05624f5895fc3e5de6f807f33a659"
+    }
+  }
+}

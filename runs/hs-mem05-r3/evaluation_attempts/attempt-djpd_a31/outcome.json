@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-djpd_a31",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:39:05.007571+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036851999083972,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b0b9aa42cfe64dbb1965146f61da294984d06d56c38d7c331f400fcc9083b91b"
+    }
+  }
+}

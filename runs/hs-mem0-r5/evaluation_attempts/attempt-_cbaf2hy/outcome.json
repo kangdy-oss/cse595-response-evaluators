@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_cbaf2hy",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:38:34.279143+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031681468670843,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "dfa8c34ab3bd3b956f2ee8a4282285e5e98a4393e91acb870e7248d8eaa0d547"
+    }
+  }
+}

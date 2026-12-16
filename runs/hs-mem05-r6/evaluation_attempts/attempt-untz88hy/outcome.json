@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-untz88hy",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:53:40.058314+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030829486326498,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "1eb4f1be2c19f9f9a1a906ab444b35d0c6837de2f9d66dc544eb23dc93c80555"
+    }
+  }
+}

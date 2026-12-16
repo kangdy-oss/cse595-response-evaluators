@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-viv_81m5",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:19:57.859537+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023000829997291,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "b165b8d349c746bdf3559afd0510cc4e7a3d4e0c9a08fc22b364df9de3693c8f"
+    }
+  }
+}

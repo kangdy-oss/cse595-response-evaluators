@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hgvp4ilv",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:18:07.747309+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028072606843453,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "93375b54b65f6509e8f6ef5ddb7e218c5191bfad21f0466b5387c2507f82980d"
+    }
+  }
+}

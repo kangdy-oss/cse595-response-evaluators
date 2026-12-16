@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nh4ciqlr",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:21:19.849783+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5018717946623967,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "87d05baeb6bed87149f306f568bb21b4c2fe48c1d887605f9e818e939b85d5a8"
+    }
+  }
+}

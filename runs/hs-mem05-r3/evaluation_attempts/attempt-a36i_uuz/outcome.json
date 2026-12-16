@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-a36i_uuz",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:29:02.829173+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033667914901749,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b300f7d4e69c3352eee1e34f6646df0b615c1a1f6be1333f2a14190e0c31026c"
+    }
+  }
+}

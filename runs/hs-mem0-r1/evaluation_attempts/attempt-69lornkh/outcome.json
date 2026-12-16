@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-69lornkh",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:03:41.261765+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032711899624469,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "52d29f9b5699c2ab1feac57028c50f2dd623c7f23186f1e3bb233bd109318f41"
+    }
+  }
+}

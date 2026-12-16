@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-iadua38m",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:05.374354+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035885851561761,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d3889211105d67528c107637ca9f89bd7723e11c0db49401749ccd49a46aace3"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-8_7h79eh",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:21:30.753559+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034650149613532,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "37909936b5b8c6e5fb180d10d3b848a8bfae7d73e08811d3790bd1a4ebb3ee39"
+    }
+  }
+}

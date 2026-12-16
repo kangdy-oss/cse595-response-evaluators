@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-2cnlo_sj",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:48:27.229459+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031281751835585,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d0c5de6bccb4622d85f0406efd8c8d799977506c668c8e3a2191526ee57577b4"
+    }
+  }
+}

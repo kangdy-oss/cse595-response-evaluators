@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-e9znp_j6",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:17:59.376224+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023396681738564,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "d23f9b8da6885cf1dd0e3a3f4f8c9d259c31e0fc04fbe1e75fe70faf9f0baa7e"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ra218h1i",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:28.570811+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040589448316101,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "65cf5ae422bd7b1c516f58e8b859d1a4f459994bac38f3a60cb20ac2a2853590"
+    }
+  }
+}

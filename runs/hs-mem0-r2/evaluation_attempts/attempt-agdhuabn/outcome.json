@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-agdhuabn",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:45.738012+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027660755539712,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "956762d006b35debe4686d7967138060fc852ba624c7ea60f5301b3115bcc329"
+    }
+  }
+}

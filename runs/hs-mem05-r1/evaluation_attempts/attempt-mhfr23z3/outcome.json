@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mhfr23z3",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:03.695733+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502787442994666,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "49b8ba1677ae3d4f3557929c7e5d812ed3a6dbc38418b6647d4458684b81c2d1"
+    }
+  }
+}

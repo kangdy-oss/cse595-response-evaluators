@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xsxopbai",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:27:24.070559+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5004165020585702,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "b20a2112db51998583558117e6979bc47bf68597af0dabf4790e8cdebeb9eb68"
+    }
+  }
+}

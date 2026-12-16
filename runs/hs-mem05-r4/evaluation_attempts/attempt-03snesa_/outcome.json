@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-03snesa_",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:20:07.587109+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503224814201598,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ff7f435d10d930522d1f5329d2cf16e93ceedae9aea959434afb8a9129b82cfd"
+    }
+  }
+}

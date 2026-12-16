@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wvfsedfs",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:31.011841+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5050049179717827,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b4b2b7dc63218813b05419636da776b5b5f9eca0e714c0294ce3c19bbdc81465"
+    }
+  }
+}

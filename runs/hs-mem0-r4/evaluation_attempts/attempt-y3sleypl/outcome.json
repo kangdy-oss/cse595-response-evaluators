@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-y3sleypl",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:01.094737+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5037926181740108,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "83307eb3403c3f0c1547a59e05167d4b063c9edfcb5e0ae78af5d165959e6402"
+    }
+  }
+}

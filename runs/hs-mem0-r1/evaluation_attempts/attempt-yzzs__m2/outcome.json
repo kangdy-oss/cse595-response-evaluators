@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-yzzs__m2",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:02:43.765319+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5003763438265042,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "3ddeeea697362281254715fb5d1bf22b93d7c412aee0cd971deb9361634e5b37"
+    }
+  }
+}

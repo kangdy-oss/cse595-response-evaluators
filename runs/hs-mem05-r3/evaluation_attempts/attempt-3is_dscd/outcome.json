@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-3is_dscd",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:32:44.484243+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5008558367129136,
+      "feature_count": 27.0
+    },
+    "details": {
+      "evaluation": "76d32d4a42e52b2a047146d957f7490e28f9ef917d2d086343f1c49c3caf4160"
+    }
+  }
+}

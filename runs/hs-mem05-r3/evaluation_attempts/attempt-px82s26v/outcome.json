@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-px82s26v",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:28:29.872097+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5024584611185663,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6a44cb620ce4bb616dc2e902906c3e5c2c8826b884b0b360bc6483b9f549aefe"
+    }
+  }
+}

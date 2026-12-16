@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-baiipk99",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:53.553859+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039605112243113,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0d668cd67f9f323ecc50d1b5e7c959dc62739b2b70a0e43af22fb5fd4a4dafa1"
+    }
+  }
+}

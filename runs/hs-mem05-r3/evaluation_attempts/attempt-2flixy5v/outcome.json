@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-2flixy5v",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:39:04.265933+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503520794290892,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "5725732ba2735c19871a5820749927baaa07a51b487f74e40ddb30d1db8eb904"
+    }
+  }
+}

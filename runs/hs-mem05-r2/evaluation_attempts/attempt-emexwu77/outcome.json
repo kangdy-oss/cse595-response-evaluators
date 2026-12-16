@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-emexwu77",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:22:19.070465+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.504055892120157,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "18a71404a0a73facffa3cc7163bbe84dd27a231e95118a5506330a5c938843cc"
+    }
+  }
+}

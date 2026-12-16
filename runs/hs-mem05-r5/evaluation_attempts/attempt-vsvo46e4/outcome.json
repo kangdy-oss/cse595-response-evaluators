@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vsvo46e4",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:41:51.965237+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503208181897931,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "664bdce14835da6bde84a2aa2fad46387d5017f5d2f0f401fc99d8838146a53a"
+    }
+  }
+}

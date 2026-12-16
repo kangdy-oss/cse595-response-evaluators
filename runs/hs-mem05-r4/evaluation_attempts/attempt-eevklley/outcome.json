@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-eevklley",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:32.067916+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033718756704529,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "416ca68e7a234bb5b98c19a98a443b237dddd4addaafed506e853f02599b7ef9"
+    }
+  }
+}

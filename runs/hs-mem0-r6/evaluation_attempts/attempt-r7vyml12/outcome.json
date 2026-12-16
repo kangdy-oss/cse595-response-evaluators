@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-r7vyml12",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:46:06.826258+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006991287270025,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "deb5d396d40e8aecf969a791faa3d0f05ad9988ec6c2325e998b2b554e8278ea"
+    }
+  }
+}

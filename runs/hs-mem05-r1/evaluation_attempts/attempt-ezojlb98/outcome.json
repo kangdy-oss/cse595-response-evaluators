@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ezojlb98",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:05.292574+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036524846361358,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ca0f7f92e132a1748fd06d1fa1beaa83122190b8f7851f326a71b91cd25ff4a5"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ramfbtr7",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:46:23.681380+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034302451694376,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6813d7ffb9ccc2525406d93beb27ce78af48d99991f6b69682375b2f4b4e520e"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-erktch38",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:39:04.538847+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034611480811446,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "4865629d59a36d2de3efacb4549769ca0648f95447d8743795a42ff4129d99ab"
+    }
+  }
+}

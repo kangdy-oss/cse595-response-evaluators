@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nsjpgqrd",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:28:56.278126+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5019878698452473,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "874966d564b850eacb47f3065e34310886ba902e8eb22c9ba3acb91693506fe6"
+    }
+  }
+}

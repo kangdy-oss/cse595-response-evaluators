@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uiox429a",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:27:24.591397+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503605811084393,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "de55f4dda65dd060439d081afb86c329788e3b20daae6daaa5dcd91e9c130ac3"
+    }
+  }
+}

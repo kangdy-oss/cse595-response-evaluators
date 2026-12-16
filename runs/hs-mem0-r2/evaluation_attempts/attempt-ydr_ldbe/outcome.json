@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ydr_ldbe",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:22:50.475438+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027791944100062,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "619993e351950029bbf0e1de828b1b3ef56b87a9f3b025398eee58d09b862002"
+    }
+  }
+}

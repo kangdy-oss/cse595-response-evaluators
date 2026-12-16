@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zo21ybbr",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:42.758168+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5011012038747247,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "45ceb1b44e2c625002787e98c8bfc45b7c793b1db6b84244a3f2deb936720ba0"
+    }
+  }
+}

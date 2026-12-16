@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dpsp7lbx",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:49.839542+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5016582637246918,
+      "feature_count": 27.0
+    },
+    "details": {
+      "evaluation": "359cb4e8aadc170d51621c42456c0bfb475b03e82c4bd91e639ce6da3f86f107"
+    }
+  }
+}

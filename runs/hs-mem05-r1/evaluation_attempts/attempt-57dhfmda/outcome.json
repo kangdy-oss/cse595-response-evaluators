@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-57dhfmda",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:02:56.639974+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028364770778412,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "97ee8cfedabbf7be428392642d3dd3d5ccbfa5b52249a7a71d7dd28579a7fe66"
+    }
+  }
+}

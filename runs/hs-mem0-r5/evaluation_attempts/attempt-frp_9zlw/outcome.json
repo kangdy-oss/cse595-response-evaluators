@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-frp_9zlw",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:57.494127+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025541192639258,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "891cf662d2a3548f516715f9220a4ce93eb492fd52026442c3bde46236a6343a"
+    }
+  }
+}

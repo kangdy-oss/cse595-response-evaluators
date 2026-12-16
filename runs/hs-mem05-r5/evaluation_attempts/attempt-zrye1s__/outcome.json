@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zrye1s__",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:41:52.670787+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035287268011551,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f4174d9591488d5883019913a3f59c90101b11aa15434ffb7796fcfb94ca2486"
+    }
+  }
+}

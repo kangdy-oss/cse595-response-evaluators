@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vmm0mx4_",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:28:33.105541+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5003412724122313,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "0e115638c2ee9c191adfa482a65d50d981b38900403aa51e2dc09723b737bd5c"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-umud8neo",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:49.487221+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030042532672362,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0174d8f2ffbbc70aae1765495df2657f44c26d4f4a92fcd4a0ab523404ac1dd2"
+    }
+  }
+}

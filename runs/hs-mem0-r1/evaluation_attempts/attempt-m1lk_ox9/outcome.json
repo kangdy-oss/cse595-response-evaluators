@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-m1lk_ox9",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:51.642276+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.504887377613052,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a2befa854f1421eec2495e86a274439c53aad155d1c32d7b7666aaf700c5d2cb"
+    }
+  }
+}

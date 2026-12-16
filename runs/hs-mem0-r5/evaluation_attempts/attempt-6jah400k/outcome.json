@@ -1,0 +1,62 @@
+{
+  "attempt_id": "attempt-6jah400k",
+  "status": "complete",
+  "finished_at": "2026-12-04T18:58:26.671573+00:00",
+  "result": {
+    "test_rmse": 1.2190730461773398,
+    "reference_test_rmse": 1.239425482649141,
+    "combined_score": 0.5041392004577518,
+    "llmbar_accuracy": {
+      "Natural": 0.52,
+      "Neighbor": 0.31343283582089554,
+      "GPTInst": 0.3804347826086957,
+      "GPTOut": 0.5531914893617021,
+      "Manual": 0.41304347826086957,
+      "Adversarial": 0.3824451410658307
+    },
+    "reference_llmbar_accuracy": {
+      "Natural": 0.52,
+      "Neighbor": 0.11940298507462686,
+      "GPTInst": 0.14130434782608695,
+      "GPTOut": 0.425531914893617,
+      "Manual": 0.17391304347826086,
+      "Adversarial": 0.1786833855799373
+    },
+    "llmbar_ties": 15,
+    "reference_llmbar_ties": 18,
+    "standardized_coefficients": {
+      "content_word_coverage": 0.1854361621982752,
+      "response_content_precision": 0.024420343240303816,
+      "content_word_jaccard": -0.24588448667181179,
+      "shared_content_word_count_capped": 0.1352449727704637,
+      "response_sentence_count_capped": 0.06099973919634292,
+      "response_lexical_diversity": 0.05780658684940598,
+      "response_bullet_count_capped": -0.1338652487844364,
+      "has_bullets": 0.21386346185158386,
+      "has_heading": -0.007055884250811,
+      "has_code": 0.0009961301935867454,
+      "has_numeric_detail": -0.10440194876270617,
+      "has_url": -0.030125412395230155,
+      "has_direct_answer_opening": -0.027636428188925227,
+      "has_reasoning_signal": 0.017071778660294478,
+      "has_second_person": 0.023809623662822764,
+      "has_refusal_signal": -0.03381307538360175,
+      "has_apology": -0.1113409306137577,
+      "has_hedging": -0.0029217080321435975,
+      "user_requests_list": -0.0319576823483139,
+      "list_request_with_bullets": -0.03206554042239196,
+      "user_requests_steps": -0.018721088157738597,
+      "steps_request_with_list_format": 0.009106013009759498,
+      "user_requests_explanation": 0.018063741079534693,
+      "explanation_request_with_reasoning_signal": -0.010485600899440074,
+      "user_requests_code": 0.01996674095889471,
+      "code_request_with_code": 0.018865902631294305,
+      "user_requests_comparison": 0.03908551319019828,
+      "yes_no_question_with_direct_yes_no": 0.036778226103035175,
+      "user_requests_examples": -0.05165518022931123,
+      "examples_request_with_examples_or_bullets": 0.09637196312556531,
+      "user_requests_brevity": -0.00295319315378538,
+      "brevity_request_with_short_response": -0.0169040425663215
+    }
+  }
+}

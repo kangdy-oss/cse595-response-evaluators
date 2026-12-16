@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-enmb89zj",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:19:36.362727+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027933283248056,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7662515ef1e5253754141d009cff295bfbd39c230d777948cf56af738e617249"
+    }
+  }
+}

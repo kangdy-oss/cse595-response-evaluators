@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bd5mz9on",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:34:07.099376+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503111963832607,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "60dde5df3e5ca08696ca9c57cb8014ef1b48ccb7f84f389b2bdd3ea43fd34af6"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ti51axkm",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:19:48.256701+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5012646154381962,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "b6150c935b76c80370a8ad225e164eaf77ab34c4e7680187a2a75158bebc30c0"
+    }
+  }
+}

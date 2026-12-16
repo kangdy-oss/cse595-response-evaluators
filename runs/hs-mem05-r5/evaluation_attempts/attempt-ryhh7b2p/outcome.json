@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ryhh7b2p",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:21.859708+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503300734385956,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "021ca97bb23221a15aa25f5638ac357cf11b2bc3380b93bfb7b92fc9174776b9"
+    }
+  }
+}

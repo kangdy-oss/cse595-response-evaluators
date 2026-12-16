@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ivmixj88",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:48:56.472169+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5043252605160468,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bcf9d59f9953a2ee519e024f82f1fc7cdf0530d3db0c3bcdce56f60283ca6843"
+    }
+  }
+}

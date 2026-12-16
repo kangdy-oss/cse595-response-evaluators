@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dnnax_n8",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:35:36.787656+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036379439706364,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6b1ec530b76e534c36067d8f3078b7e779ac4a5118db5e4760225f785c32e185"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-debumr12",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:01.216453+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034237581945782,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "63bac408c455cb8323d8ae714635e7893fdbb7263889a3a6ff80eeda963aa549"
+    }
+  }
+}

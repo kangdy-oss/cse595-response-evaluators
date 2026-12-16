@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rw8ex16o",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:30:05.358974+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502251970611304,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c308bd179a67e8905e17405803ffdd460327b061ac44e143e7f61013f7391a89"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-51cnn681",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:15:25.879519+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5004325438407736,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "df7ebdb57a44a4e3411d57e966016696c707845c062835bd2c74c5ea5dfd2258"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wb4eipet",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:46:20.929498+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006121356727513,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "fd3763b009069756756fe019447295a008ede8d37c306b28643b69bd660af3b0"
+    }
+  }
+}

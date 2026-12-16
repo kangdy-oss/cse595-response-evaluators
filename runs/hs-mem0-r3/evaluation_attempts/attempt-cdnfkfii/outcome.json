@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cdnfkfii",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:37:59.437449+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5045852578913205,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "11378b8ab884582c8a12d24ec5a5c0d5df71a6e5392f3d4b04944226c1153a6b"
+    }
+  }
+}

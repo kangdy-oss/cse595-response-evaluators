@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-oujna3rv",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:29:38.234057+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5008708969617619,
+      "feature_count": 27.0
+    },
+    "details": {
+      "evaluation": "71b9331867f8ba60455e2088d1e04af7f29e13e910fefc84f426548315f33e64"
+    }
+  }
+}

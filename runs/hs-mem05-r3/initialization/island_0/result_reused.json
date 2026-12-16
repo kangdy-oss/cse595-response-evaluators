@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "metrics": {
+    "combined_score": 0.5003768389038842,
+    "feature_count": 25.0,
+    "fitness_epoch": 0,
+    "fitness_is_stale": 0.0,
+    "evaluation_iteration": 0
+  },
+  "evaluation": "3ca3d77d014a6753347b7c0c4bdaddd24131d32184b7a6668d984f34d7db40db",
+  "evaluation_attempt": "attempt-51ulrqpc",
+  "code_sha256": "4271622a935de5c3b65b0c2e80656a86bb44613b657308e24ff93b52d612279a",
+  "design_rationale": "Use interpretable lexical and structural cues alongside prompt\u2013response word overlap to capture potential relevance, clarity, and usefulness beyond length. These are lightweight proxies rather than measures of factual correctness, so their benefit is a hypothesis and may be limited on tasks requiring deep semantic evaluation.",
+  "reused_from": "/home/kangdy/evolve_private-main/runs/hs-pilot2/initialization/island_0",
+  "source_metrics": {
+    "combined_score": 0.5003768389038842,
+    "feature_count": 25.0,
+    "fitness_epoch": 0,
+    "fitness_is_stale": 0.0,
+    "evaluation_iteration": 0
+  }
+}

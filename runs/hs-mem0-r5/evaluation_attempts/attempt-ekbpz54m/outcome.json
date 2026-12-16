@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ekbpz54m",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:33:15.972305+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028910192823073,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "4fb901a2b33084ccc7212ad244e930696569cabacbae4f8f18c5ce0d10d7127f"
+    }
+  }
+}

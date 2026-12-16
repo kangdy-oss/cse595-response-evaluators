@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ap3vk76c",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:15:30.324691+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503370597922854,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "4136eb62c01336da12e8d38a77ca11c874aa4a52e3a7994e59286d0fe8bef3c7"
+    }
+  }
+}

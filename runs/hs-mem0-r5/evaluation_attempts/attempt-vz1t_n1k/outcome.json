@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vz1t_n1k",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:17.167782+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030890141074843,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "11a11851ea759c69b71ac67fa7380abd2ff10f2642de3c6bfc6e47fcde00bfb1"
+    }
+  }
+}

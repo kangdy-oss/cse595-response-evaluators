@@ -1,0 +1,20 @@
+{
+  "attempt_id": "attempt-czylgobh",
+  "phase": "proposal",
+  "started_at": "2026-12-04T06:19:09.125696+00:00",
+  "code_sha256": "3ced3785990f9fe46f04a8207cc890fac7c31c60eca2d6c0995a82476746f534",
+  "source_redacted": false,
+  "context": {
+    "seeds": [
+      44
+    ],
+    "sample_index": 2,
+    "proposal_index": 26,
+    "league_key": null,
+    "problem": "helpsteer_problem.problem:PROBLEM",
+    "manifest_sha256": "8ecac932e26532ed5219e1197ff835b732c69022a7295d0436a36b45ad458c3e",
+    "infrastructure_attempt": 1,
+    "infrastructure_max_attempts": 3,
+    "retry_of": null
+  }
+}

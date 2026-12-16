@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nut37lb1",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:31.501475+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025281545507476,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "72136745a7783cd901357977a4756c45fe07e2f3fd146463f8082534e4844ebf"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-omo624no",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:36:56.805384+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033294792341871,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "badc1f1e9ebc64c91767de58179282e4626ef15f95290112817375e03142b37a"
+    }
+  }
+}

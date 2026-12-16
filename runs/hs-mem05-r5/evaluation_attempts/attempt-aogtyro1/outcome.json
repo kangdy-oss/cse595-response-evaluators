@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-aogtyro1",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:13.255900+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502844086990767,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "5dbfceeba36823fca65c96be27a4896843b2e57fdbb1a3bcb742a498aafd191a"
+    }
+  }
+}

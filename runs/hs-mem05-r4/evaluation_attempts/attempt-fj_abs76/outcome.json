@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fj_abs76",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:20:05.462988+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006676814243379,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "fd7724a4809d1d39cddb44265891389942f0be42162ea72624c50ed6c27aadcb"
+    }
+  }
+}

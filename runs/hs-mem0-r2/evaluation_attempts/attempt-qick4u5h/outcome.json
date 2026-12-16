@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qick4u5h",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:21:49.651975+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5022398048536623,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "e34a3838866588af440ce03a8b43fe4528c418a3377d9f87e5170af46a030a9e"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-focvew1u",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:36:52.181400+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036693997242766,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ef4775127b7bdc7b22488c0c0a3ead11ec978b00cb43aa6c0b3e9d44daa6612f"
+    }
+  }
+}

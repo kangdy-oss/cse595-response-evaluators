@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qmf7pmuj",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:06:05.432655+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035722700636243,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "52fabf276a6e9e9935005bf924b82346c4a43608e2515c47d2583c66aed46760"
+    }
+  }
+}

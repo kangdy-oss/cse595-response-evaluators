@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dogm0iun",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:13.592243+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502896004773796,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "d355e7030ca5c931d5c149dab422fad56373225c3679b5767e1b621aa1dee56f"
+    }
+  }
+}

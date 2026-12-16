@@ -1,0 +1,20 @@
+{
+  "attempt_id": "attempt-mdo_8avm",
+  "phase": "final_selection",
+  "started_at": "2026-12-04T06:39:58.611904+00:00",
+  "code_sha256": "b81650fd1945dffde987acfe2b2352f1af83ce993b353f07ab0a4a555138457f",
+  "source_redacted": false,
+  "context": {
+    "seeds": [
+      100042,
+      100043,
+      100044
+    ],
+    "league_key": null,
+    "problem": "helpsteer_problem.problem:PROBLEM",
+    "manifest_sha256": "0d422b370a1e69fb5580673ba033c3529156714026315ce3aa7dcf7ab94d4d97",
+    "infrastructure_attempt": 1,
+    "infrastructure_max_attempts": 3,
+    "retry_of": null
+  }
+}

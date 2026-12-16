@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hdx_isux",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:33:48.018233+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503114889991233,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "4ac5524b6a11240ef0b6663f46fa0e62e6832d9b893619f2c2bc98669266717b"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-0pyi_kx9",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:32:47.595093+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032421836077117,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e86da2921e06c2e0bb8c79a8ac77ae4d30c654bcde4447777061a67792ecd0e9"
+    }
+  }
+}

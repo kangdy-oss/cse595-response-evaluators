@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bwdlxzf4",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:08:42.431315+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035502069158301,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ed4b88eeab2459a8f84d1e3e604bcdd8954510c39c4712cc957da994caaeb50e"
+    }
+  }
+}

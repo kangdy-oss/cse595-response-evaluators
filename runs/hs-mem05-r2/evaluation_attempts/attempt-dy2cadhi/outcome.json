@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dy2cadhi",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:21:31.734244+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503199089326988,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bd0b72364b4b1f52f16c9b8e4b5320acd03a6635c1377198a6b929cdbca7ca20"
+    }
+  }
+}

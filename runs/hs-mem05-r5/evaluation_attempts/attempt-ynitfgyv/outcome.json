@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ynitfgyv",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:47.415304+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036559769614041,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6451567ff34ae150c7ab51e65d32b816c15f19d4cf93b60058d68f28659c9cda"
+    }
+  }
+}

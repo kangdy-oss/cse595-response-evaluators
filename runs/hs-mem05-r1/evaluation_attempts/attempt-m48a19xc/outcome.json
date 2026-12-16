@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-m48a19xc",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:08:26.388314+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034109616333363,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "29da7e88acc0d62393e61e318ebc1b7e3f8a805b8c7b314560b71f2103aa1915"
+    }
+  }
+}

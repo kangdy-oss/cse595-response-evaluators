@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bxr6459t",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:06:20.735252+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5002786264211667,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "34bf4864570ff3f7310c7ff8a9a3488716b1f448c3ffd648e96e29c410d5a93a"
+    }
+  }
+}

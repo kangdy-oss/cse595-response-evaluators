@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-2udiexly",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:04:09.640767+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5011878157450353,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "62e488246021949a204530725a44432078eafd19f75e9dcc5fec3f65f350ef63"
+    }
+  }
+}

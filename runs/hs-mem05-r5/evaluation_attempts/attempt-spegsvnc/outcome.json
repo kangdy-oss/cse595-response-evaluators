@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-spegsvnc",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:32:46.913419+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.4997806269058612,
+      "feature_count": 25.0
+    },
+    "details": {
+      "evaluation": "619123dc78d702ccffd5e99363f85ae7ad9facecb4ca346e7b86421dc40c82e0"
+    }
+  }
+}

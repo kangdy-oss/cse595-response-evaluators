@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-sp7bsvil",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:19:48.760703+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5014764307132838,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ca921f1e5e2c91bd5f7a219227bedfd7458bd1f1bdf537735e4521a66fb0aa4a"
+    }
+  }
+}

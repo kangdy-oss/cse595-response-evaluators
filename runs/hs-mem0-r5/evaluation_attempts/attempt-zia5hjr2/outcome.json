@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zia5hjr2",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:33:13.255631+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5024618108065563,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "2678a18b67610d22e4e4c030ea84f8d213b64eb95b232cddbea2718da408491c"
+    }
+  }
+}

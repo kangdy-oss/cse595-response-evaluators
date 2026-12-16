@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mjkg18iq",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:22.883796+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031955785753576,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c947e1c3c23459d3693beefb0456f8ebffa044484b73be7240a94c41e724981c"
+    }
+  }
+}

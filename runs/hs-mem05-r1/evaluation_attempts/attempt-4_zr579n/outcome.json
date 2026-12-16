@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-4_zr579n",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:09:48.452726+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034222447256954,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bcc13fa4241a2362d755bdcc9b6d0002599d3ccb1a91f091ad8f7d4521acc387"
+    }
+  }
+}

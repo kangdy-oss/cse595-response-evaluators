@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-akejgrx6",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:35:52.565209+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5021409912434535,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "9806cb4a39989c767ebc7061b3624916a278fff0889ddc783acfad478571fca6"
+    }
+  }
+}

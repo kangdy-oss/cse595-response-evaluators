@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-kr2t1fbp",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:41.589984+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5049730935675686,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d70dbc9a7b050888a204179cdd7d360130ec1f57277b44ac222f4495b03e7b5c"
+    }
+  }
+}

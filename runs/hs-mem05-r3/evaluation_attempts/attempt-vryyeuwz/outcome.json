@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vryyeuwz",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:34:50.546460+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035566453140882,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "e6cf3f3fb1b5dbfe2637dfbc126ec842b89eae315ca011c4078e411679c83f81"
+    }
+  }
+}

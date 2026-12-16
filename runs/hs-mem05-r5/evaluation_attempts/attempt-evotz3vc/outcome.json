@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-evotz3vc",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:41:52.463656+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031830324244984,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "772909daae2f419dc1b67c827c309b9d7ded6ff8c7a3522eff3a1e75905b2d4b"
+    }
+  }
+}

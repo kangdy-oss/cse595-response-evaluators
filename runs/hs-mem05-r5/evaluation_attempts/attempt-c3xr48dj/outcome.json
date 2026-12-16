@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-c3xr48dj",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:36:02.922403+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027522270681645,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7616ae1046dd1cc648d5ed0d96fc57046632cbe677e927c4cc6cb434262be890"
+    }
+  }
+}

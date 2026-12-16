@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-555_0dib",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:38:43.235584+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028184446659416,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "91e3551bd36f84fea169c79092881b65991f71ba21def04b87c679ff8f26bcf8"
+    }
+  }
+}

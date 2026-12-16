@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-j0es32s_",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:19:29.081487+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023764072221375,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "8dcfbad02b3fb4ec72766a8658a9f0673f60236174237831768a13130380240e"
+    }
+  }
+}

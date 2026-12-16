@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-u588ktjn",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:20:03.077745+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027616219887915,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c82532a421887012dcb19a260da11b17293cefb355fbf14a6494006d5d15e099"
+    }
+  }
+}

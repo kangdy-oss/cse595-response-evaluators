@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dnaoamoa",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:20.736347+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5041678050324725,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "75b6577b7b8279f5ace2d4ed4c40626c01891c4dc4adcb218c62089cfbe22b20"
+    }
+  }
+}

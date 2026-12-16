@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dujwm1u1",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:21:25.652893+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5044383650395106,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "1bd201ff8fa5c2cb86a36a3d7cc3f3a0089c5cccd31f37450929acf1d620bb1d"
+    }
+  }
+}

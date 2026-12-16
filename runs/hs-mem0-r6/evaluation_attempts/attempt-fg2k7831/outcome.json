@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fg2k7831",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:52:45.863589+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031389656475307,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "95d238b24d84f5f9e77e7a54bb420365191a35bfb91c427c5fa8de8b723663c6"
+    }
+  }
+}

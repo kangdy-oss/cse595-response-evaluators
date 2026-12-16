@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lg3aldba",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:17.406054+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036872858220963,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f42e443b3913bcc33845eee2c9aeac6fcabc6a796ebad31105e43ba68e241a78"
+    }
+  }
+}

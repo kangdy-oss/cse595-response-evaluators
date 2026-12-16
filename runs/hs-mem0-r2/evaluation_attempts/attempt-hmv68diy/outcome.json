@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hmv68diy",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:24:09.625921+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040825945405548,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "da55640a9a6c3b812ce92d8d0588c9bd957a47a9c205feb09814c33ec70b90b2"
+    }
+  }
+}

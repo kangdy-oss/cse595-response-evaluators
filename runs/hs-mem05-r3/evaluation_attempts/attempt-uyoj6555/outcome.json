@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uyoj6555",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:39:04.811233+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034481453234878,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "9571d3f0222eea131b879d6afbe96d47eeda0c9f8b03f3f9674c97ea1151a486"
+    }
+  }
+}

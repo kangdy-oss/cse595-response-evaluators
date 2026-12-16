@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-r8dswgga",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:35:48.322955+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5005017506041328,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "9bd743a0cd3fa8559a5c712af48773dcec9b186ac3ad33be32cb288f4ac34e76"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-g9mvmpv5",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:01.811506+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035804994139063,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "4503b8f3c41860c4664963e6152a7a570bd8a074bcb17eac6183aa09ff42f160"
+    }
+  }
+}

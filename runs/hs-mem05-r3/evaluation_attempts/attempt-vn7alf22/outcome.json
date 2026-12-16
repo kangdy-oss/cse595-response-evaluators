@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vn7alf22",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:36:55.449428+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5042241042896254,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bc58df3e77ce0a7b3dbc1cfd9c4a321c37259d2e00524aea09959fb6548e6dc8"
+    }
+  }
+}

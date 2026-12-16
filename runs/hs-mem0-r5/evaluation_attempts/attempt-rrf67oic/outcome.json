@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rrf67oic",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:29:04.734932+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5007107525856893,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "2948f0928b65ff40061883a58eacbab25d0147ac0e0e918fafd7b86baacbde0d"
+    }
+  }
+}

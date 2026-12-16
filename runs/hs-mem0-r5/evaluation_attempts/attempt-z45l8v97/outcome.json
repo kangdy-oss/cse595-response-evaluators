@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-z45l8v97",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:57.948166+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026752699349792,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "826bda7a76330c6d3965abdad1a8e76425b10f028ecc999ce315ad46dcfdcd5d"
+    }
+  }
+}

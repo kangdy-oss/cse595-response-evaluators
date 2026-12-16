@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rdxwovm0",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:49.711965+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5018079779883359,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "74764174f715d0db4060b4a00148476b16bea6c15ce01e4f5f6ade219f319958"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uug32zbs",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:16:20.806621+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5014068659102988,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "966684b4338026d526d38084a55d3eeda2a412210cba9d459c16b255c3842328"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uipub25v",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:28:53.909164+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5008151217062737,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "e4a68b2bef778f302c6f2e9974c719e15e22baa821f567e416da2b15300e8dcd"
+    }
+  }
+}

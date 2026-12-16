@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-pyo_qcwz",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:53:40.256880+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039305392147778,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "3caecbd2cfb25992cd3c3b5833d27bc7fb28945ddeedb3d86b153979190f735b"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-tqqlfpoz",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:52.419784+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5051325556152827,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d77be2ced27e3dd914382eab203d37a474866ba380421493e5da49d4e0b593e9"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-3unpm3mu",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:08:57.055546+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5048461910395203,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0bffe5fe7d4b9be38ccd8139f59744f7d7e9eee41965aa906ff2308742bfad7b"
+    }
+  }
+}

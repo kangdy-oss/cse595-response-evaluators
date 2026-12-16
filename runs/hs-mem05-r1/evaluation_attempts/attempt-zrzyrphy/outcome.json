@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zrzyrphy",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:07:56.697467+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032205441325006,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e839a504dc906858bcd84037823fccec034ebf1766f668695e9516b5d4cd6fb9"
+    }
+  }
+}

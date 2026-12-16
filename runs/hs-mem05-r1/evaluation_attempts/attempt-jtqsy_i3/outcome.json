@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-jtqsy_i3",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:21.906837+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032594430773556,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "505c45d63cfdf2f00f411046d0a9e99ce7912ab37e342551c6363d0b84a32b5c"
+    }
+  }
+}

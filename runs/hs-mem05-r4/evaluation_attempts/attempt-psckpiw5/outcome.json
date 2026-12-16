@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-psckpiw5",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:23:43.423689+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034862432015963,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "49ab33bd23ee2559b76d7fd4fe0851238a13f77da4be9765c5396b301ca1d6a2"
+    }
+  }
+}

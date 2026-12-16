@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rq91msjc",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:18:11.797644+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5002415227895763,
+      "feature_count": 27.0
+    },
+    "details": {
+      "evaluation": "d55005a7d3445fa3a2037a2a9fe07e25d6954d86f7ae163afd7ab859b3e11e88"
+    }
+  }
+}

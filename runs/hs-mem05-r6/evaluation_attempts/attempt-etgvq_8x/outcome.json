@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-etgvq_8x",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:49:24.248465+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030495573902413,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c8b7309dc97c5495e79c80bb0aa6fa2b0c4096bd7b530dd169686600668bbd55"
+    }
+  }
+}

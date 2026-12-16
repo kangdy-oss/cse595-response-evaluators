@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hvp_piy2",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:12.245699+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5038268382829719,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d8a6d22b4fc7cdfb15e6aa6d6fa2269611d7aee0000043335ce42b8c425c2d1b"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zccgv222",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:22.144773+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032255879701183,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f98a01f489c94733c8a097ce27ba197abdc4694c59f51df7157b2e3d3fa62718"
+    }
+  }
+}

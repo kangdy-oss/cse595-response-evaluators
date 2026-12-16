@@ -1,0 +1,9 @@
+{
+  "exception_type": "InvalidCandidate",
+  "reason": "Invalid isolated result",
+  "stage": "output_validation",
+  "details": {
+    "worker_log_truncated": false
+  },
+  "recorded_at": "2026-12-04T03:16:15.270174+00:00"
+}

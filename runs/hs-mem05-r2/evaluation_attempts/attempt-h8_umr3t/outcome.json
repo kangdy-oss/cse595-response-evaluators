@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-h8_umr3t",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:26:07.612628+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5042578090423495,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7643abb4dc626bd60bacb6d14a06372e8bab5024e7c97d0c17b763613cf26c6e"
+    }
+  }
+}

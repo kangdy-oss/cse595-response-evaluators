@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-pdhcfly6",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:30:47.678711+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.500191760286548,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7e4f5909e515717c322d3438b5baceb81e793cfafdc5c9e08dff6b2eb8a3b23d"
+    }
+  }
+}

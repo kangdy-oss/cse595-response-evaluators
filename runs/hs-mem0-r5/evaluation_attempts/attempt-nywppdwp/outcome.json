@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nywppdwp",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:18.013191+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034045251870867,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "aece608fea8b5191c95fd1b755844e376ec8efb9fa91bfa411a7af3e28525b24"
+    }
+  }
+}

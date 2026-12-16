@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xngpoe5v",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:06.991567+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503189800434638,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ea437fdb3516ca5ea683e15dc982bdd15b59a9ceae820f7ccbb38e06630f5b5e"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dqzn7_ec",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:33:40.459386+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5022778049311614,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "0377f9baec1f4e96bf8a345f2c3bcbcbe8e027429b17d42a58cdcbaa1609e407"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-gz52ip2t",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:37:21.123093+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028644347832308,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6cb63ba19b868b87bc02a48a057168e9d4a57f45c8eb97bf9df013fcaf96fd22"
+    }
+  }
+}

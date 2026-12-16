@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-whyy2qlb",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:04.835644+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5016278772641866,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "f3fbfebbb9683c4fafd61acae9c14ec04b3b8d924d08d4ba398f1d27cbe98742"
+    }
+  }
+}

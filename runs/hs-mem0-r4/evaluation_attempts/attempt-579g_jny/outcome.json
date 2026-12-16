@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-579g_jny",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:12.469516+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032247269037664,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e3339b08dc73300c2366d31d8480acfe8b0f2244b917c842eeccc7d1ddbbff4e"
+    }
+  }
+}

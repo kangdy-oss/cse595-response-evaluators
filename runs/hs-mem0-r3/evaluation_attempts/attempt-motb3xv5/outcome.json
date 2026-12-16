@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-motb3xv5",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:33:40.198733+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5010516538289241,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c630b0e00a908fa10e2c0d4723df2079525159e6b1cab71d63a87de2f8f2fbc2"
+    }
+  }
+}

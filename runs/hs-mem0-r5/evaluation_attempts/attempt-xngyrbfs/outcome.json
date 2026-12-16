@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xngyrbfs",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:31.624276+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028618273253966,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c8b22fdf3a373809e88452c1b7a8408110b71df1b367b512ac5eff5fe08a37e2"
+    }
+  }
+}

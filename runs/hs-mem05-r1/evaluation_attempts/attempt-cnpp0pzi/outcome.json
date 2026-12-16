@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cnpp0pzi",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:02:09.167566+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5003719654233647,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "70239801d72cebafd6b9b460f7c61d38faea2c19fcbff8e12f0013e64e4a2249"
+    }
+  }
+}

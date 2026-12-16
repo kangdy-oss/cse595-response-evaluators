@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bl2_b58v",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:33:01.974137+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502693254619888,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f654590bacd677350af654690e894481b314ac74534ba6226f5f155670a4e190"
+    }
+  }
+}

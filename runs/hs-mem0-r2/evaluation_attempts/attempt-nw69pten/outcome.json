@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nw69pten",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:50.573832+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031138682469681,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "e8e0800fa9f6e142644c8114de4614739bf47c11f8bc648296dd4996fc354c45"
+    }
+  }
+}

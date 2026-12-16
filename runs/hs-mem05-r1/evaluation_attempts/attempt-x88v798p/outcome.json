@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-x88v798p",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:03:58.533567+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.500577255519098,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "81273342db1b082bf74272595c93e2f5d306f002d059a056b853386c7d87ae2e"
+    }
+  }
+}

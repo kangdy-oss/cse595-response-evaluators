@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fua116sa",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:15:14.642393+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035255237189952,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "1bd80a15782c0739f4850100e95f1d12bc74b4c2a0f697ae9362fb20dc6d7eaa"
+    }
+  }
+}

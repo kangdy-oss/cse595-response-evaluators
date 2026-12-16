@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-06arok2j",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:38.830855+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031977752579678,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "48661c4b94c80dbf0f60afc9cf6198185ba40cb179ff4be4984d33ca85bcceba"
+    }
+  }
+}

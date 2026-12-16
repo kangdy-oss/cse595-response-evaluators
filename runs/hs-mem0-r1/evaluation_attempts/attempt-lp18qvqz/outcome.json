@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lp18qvqz",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:07:26.628258+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028560946969209,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e7bbcec50c2f6fe81589391bf881f08659ed56160411ab21c51b21513582497b"
+    }
+  }
+}

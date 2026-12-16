@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-kw_t3jtm",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:14:16.837675+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033819157429837,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "5900cbb2bf81b6cc35bd2526989e724aff8a9d92411cbb36efef6d962647f4eb"
+    }
+  }
+}

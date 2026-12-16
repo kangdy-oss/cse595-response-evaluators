@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-j48oapdf",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:01.776051+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503614750879554,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0cfec3310cb817a98435d3ac8e136a51558d440425dcf2f5a9e147dcf5f94725"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-my5y1iki",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:45.021063+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034216022801863,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "78c38804fcc09127da71e57e99cd57eaf93542265bf14f67f3ece4e9e5f6d056"
+    }
+  }
+}

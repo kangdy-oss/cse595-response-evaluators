@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/bootstrap.py", line 24, in <module>
+    runpy.run_path("/worker.py", run_name="__main__")
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/worker.py", line 33, in <module>
+    main()
+  File "/worker.py", line 25, in main
+    raise ValueError("Feature schema changed or values are not finite")
+ValueError: Feature schema changed or values are not finite

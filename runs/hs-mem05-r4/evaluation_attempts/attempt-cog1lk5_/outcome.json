@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cog1lk5_",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:33.212597+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5037247175026155,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "db565d467d8265ddb409447cfdf680479ce081ad1a7f94db5fb3bbcc5333dd0c"
+    }
+  }
+}

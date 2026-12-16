@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-sjbourep",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:20:11.979764+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025582394622993,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "433fa045678c7e9a2a2f7f6df752612b54b149ae156706340aec0b67351dd8a9"
+    }
+  }
+}

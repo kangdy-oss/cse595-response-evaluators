@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-omnxmhqw",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:50.366593+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5038001815607929,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7680a3ca7eb11050232ebb7e91a169aad34b68e7b511dadec16eb1754015353f"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lsmgnjjq",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:19:51.019571+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5012287661395055,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "869de5407cd32ecbe5e788d5997138cf2b637a8f3ef4d639f7430f907348b181"
+    }
+  }
+}

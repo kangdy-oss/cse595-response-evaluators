@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cdlyvldn",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:38:00.664273+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006543005057389,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "209515a66025a6b0bf8f729dcb9c6c8444fbef393b368a31cadf1e3299785763"
+    }
+  }
+}

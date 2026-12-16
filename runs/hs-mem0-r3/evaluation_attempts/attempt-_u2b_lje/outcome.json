@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_u2b_lje",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:33:39.257970+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023846563766714,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7819e92d9d39198623da5d2db16fffef840da650a387e7ccbd95a3e54a09816e"
+    }
+  }
+}

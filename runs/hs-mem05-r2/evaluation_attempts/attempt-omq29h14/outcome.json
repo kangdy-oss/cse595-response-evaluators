@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-omq29h14",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:26:50.446076+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039924667708671,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "4c3790485bdccfd427a613d1a5b9bb5751ae4317df63da8345a2a3478d75846a"
+    }
+  }
+}

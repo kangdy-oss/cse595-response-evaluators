@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-qersmar4",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:18:23.217996+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.500211380072078,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "d7480d60c083051da8d932c946948c6672a5390afa55b241c96103caf5253d7d"
+    }
+  }
+}

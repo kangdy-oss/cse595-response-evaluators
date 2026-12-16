@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cbokmztn",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:46.915760+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033088343036728,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d0478ba143103c90966c89e3159def9cec844d33777362dc1faeabafcbfb3c69"
+    }
+  }
+}

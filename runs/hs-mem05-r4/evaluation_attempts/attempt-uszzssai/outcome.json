@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uszzssai",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:16:35.166303+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502756425144052,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a981cb467da0de41fa9ac8e72cb1c65d379810bd5c425b46e8bfc7d85ac83dfd"
+    }
+  }
+}

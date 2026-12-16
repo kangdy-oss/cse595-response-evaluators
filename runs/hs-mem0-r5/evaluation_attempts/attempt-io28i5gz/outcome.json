@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-io28i5gz",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:27:07.874116+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5013209764928632,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "668672410f140d431b6b3aa1a0ba1c009ee25444a62b0ccd4d86665f9f8e1bb8"
+    }
+  }
+}

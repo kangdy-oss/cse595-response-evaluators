@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ic_geimn",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:33:25.335215+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029223515681133,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "62f454e3965c3a613532dc0c2509e997ff7af7587df0be0805f5d957e0d25420"
+    }
+  }
+}

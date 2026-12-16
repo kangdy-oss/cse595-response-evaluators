@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-9oikidcs",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:45.927634+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034312710292628,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "1c0ae69607490c3ca877d8355cbe0147baa483f707f0a53df81b04b21c904db0"
+    }
+  }
+}

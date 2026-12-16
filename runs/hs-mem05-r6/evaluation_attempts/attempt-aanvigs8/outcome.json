@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-aanvigs8",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:47:36.831697+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030791241536738,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "86af02232acb26a6a72a2c3f874b60aee97f102fa82af755cc35bf7c49edba9f"
+    }
+  }
+}

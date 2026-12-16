@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-y_npsd8b",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:48:04.049437+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5026417822841838,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "75cf384a7e081f4bba8ad9fc20325b748f1663e7701ddb18b96d567e9367f2b0"
+    }
+  }
+}

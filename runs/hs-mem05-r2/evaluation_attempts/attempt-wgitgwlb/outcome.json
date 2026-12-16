@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wgitgwlb",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:20:53.580471+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503390633309877,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "dd454dd6d8c1b709547fd0d387fa88542545695a305b803b6948d71e99eaec77"
+    }
+  }
+}

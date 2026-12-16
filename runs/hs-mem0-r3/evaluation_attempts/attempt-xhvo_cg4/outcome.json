@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xhvo_cg4",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:40.712301+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5014396243710675,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "ab5e4767ed7dda1822e2a64c2ab5c6c6f154be4515e2f613f694cd1ddb2eb0d6"
+    }
+  }
+}

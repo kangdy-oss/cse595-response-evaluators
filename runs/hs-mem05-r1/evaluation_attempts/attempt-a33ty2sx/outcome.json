@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-a33ty2sx",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:10:57.350486+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029485910233475,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "2f38378a29826a76d206a6915e51d78f4409a9003a83e797366faa285f227c04"
+    }
+  }
+}

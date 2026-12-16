@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xw4xaggi",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:20:20.145315+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034184419891059,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b5e39aac82abbaf425dd7c0ce47f11467402ba55c6c3645e2f7a6eb4a6342cb8"
+    }
+  }
+}

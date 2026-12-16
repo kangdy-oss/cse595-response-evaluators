@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-sn9_sx3w",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:37:52.252919+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030434312575303,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "43fe11cb5c6b6c8ca3cf5412df344d9094b30830694e477d51639e4102d17f8d"
+    }
+  }
+}

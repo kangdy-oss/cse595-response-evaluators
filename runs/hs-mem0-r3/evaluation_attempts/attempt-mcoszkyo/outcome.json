@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mcoszkyo",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:36:03.405591+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.501463083049019,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b1b2d470f6cdf249a9db78d7103ab98b5c35e1179b4a0a497aca28a5e55797e5"
+    }
+  }
+}

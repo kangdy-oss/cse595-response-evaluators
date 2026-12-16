@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zfgg2sr5",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:17:11.179984+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034823323483494,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "dfd1ffe732bba727f33aedc9a159cfcf48e4c8a00054ab307d0a18825364af28"
+    }
+  }
+}

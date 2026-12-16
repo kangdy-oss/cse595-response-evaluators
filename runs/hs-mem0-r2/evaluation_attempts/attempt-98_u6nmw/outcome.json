@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-98_u6nmw",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:46.051223+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034352292188604,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "56840fcc259c7409046c8d79da0b2ce5cde7dc152b757ad3c3af93d945b17bbe"
+    }
+  }
+}

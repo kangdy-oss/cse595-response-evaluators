@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rcilpqkx",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:27:25.164037+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036103868027172,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "1a340f1ad7b113bcdfa2ed716e2048ff9f346bd3370baacf66c629c24f854462"
+    }
+  }
+}

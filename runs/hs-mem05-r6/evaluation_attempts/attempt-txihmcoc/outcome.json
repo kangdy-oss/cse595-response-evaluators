@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-txihmcoc",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:49:44.581025+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027757743994864,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "e08456d799be77d4fbf2795aad12e6c91b0322eb3158dd8a938c830cf97d7225"
+    }
+  }
+}

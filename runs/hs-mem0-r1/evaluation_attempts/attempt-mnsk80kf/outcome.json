@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-mnsk80kf",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:06:39.365283+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5005638797789418,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bb7b66456363b1849303a765ec1d76c32f9c5f9d94b9e6f00d29e23ab05e3d3e"
+    }
+  }
+}

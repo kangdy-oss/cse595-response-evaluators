@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cnm8h1sb",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:21:19.774066+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5031128971642495,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6d5bdf03a6c0998c03e86970d6fb74ceeb0d254b1a3d74c6a85cdf3d93a06d7f"
+    }
+  }
+}

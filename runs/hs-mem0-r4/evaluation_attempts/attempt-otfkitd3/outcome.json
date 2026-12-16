@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-otfkitd3",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:09.898083+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030127447066608,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "728f312ea622885a701fefc41bd9291f056f4b269e499c56768e848d2724ccd2"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fmwftqlm",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:25:01.252085+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5043252366277902,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b9be2a19510fbc292f68361195028d60f39f7793a79ff4e75d36db687c1ccf7f"
+    }
+  }
+}

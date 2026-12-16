@@ -1,0 +1,9 @@
+{
+  "valid": false,
+  "reason": "The generated module is not valid Python syntax",
+  "design_rationale": "Use a small set of interpretable cues for relevance, task fit, and answer quality: lexical overlap with the latest user turn, whether the response appears to match requested formats or task types, and signals of structure, specificity, and directness. These may capture helpfulness beyond length, though surface cues can misjudge nuanced or unconventional answers.",
+  "metrics": {
+    "valid": 0.0,
+    "combined_score": 0.0
+  }
+}

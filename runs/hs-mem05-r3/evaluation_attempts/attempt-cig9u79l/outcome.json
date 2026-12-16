@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cig9u79l",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:39:04.679844+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036602067706963,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "44a17e47de87a36bc647d02027b4a7bef450d1e04da80e42adea1af9db0961b6"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ikk01cw7",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:19:51.665942+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5010279861053565,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "8459f2c059759d3ac3dc4139a5893d1a7c9b66ad902caefeff4680fb7a7f4e58"
+    }
+  }
+}

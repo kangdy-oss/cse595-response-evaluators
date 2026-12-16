@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-jsk5ymsv",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:28:37.572806+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5022314745338575,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "27af77d64034f99e374ac54024a37bb0cca5cc9c16b24687a56e8361b76892c2"
+    }
+  }
+}

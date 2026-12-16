@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-waw_b82_",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:07:27.537005+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5001148541971057,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a2482d5139b6898e49623af1023ebeef5d99286b850d814a070d5c98f33aa1c1"
+    }
+  }
+}

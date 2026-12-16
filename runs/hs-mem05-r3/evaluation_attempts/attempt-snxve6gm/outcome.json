@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-snxve6gm",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:33:08.898031+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035142099182465,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "db612c11476fb736fd36f2f5cee2eb375d7875a6b39830a052d8a63890825fe8"
+    }
+  }
+}

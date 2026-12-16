@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-kyw6_mfu",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:26:50.768102+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5037068377091304,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "159ab58eb38eee93025060b54b4bc4891f3c9d1a474b43f92f97ed725e21f9a6"
+    }
+  }
+}

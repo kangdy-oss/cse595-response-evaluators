@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-szb10rue",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:30:37.776282+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5022476836056171,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "fb0bade6c183efbf83374b197d6d8ec6adc475142271e440a451c95a0d8c1af5"
+    }
+  }
+}

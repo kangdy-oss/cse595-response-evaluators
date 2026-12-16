@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hv276nm7",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:28:27.903265+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5021914827045154,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "283771da2a76a6a8332d0c1d55d9fbe3869c00c56a2a3a154a905bd4d29b291f"
+    }
+  }
+}

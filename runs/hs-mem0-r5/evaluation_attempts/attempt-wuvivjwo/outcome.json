@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wuvivjwo",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:33:19.571534+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5010005204839856,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "9eb0e928fe1a69fcbe9b7659f6cea07b8b06ab1271468f402098f7ac32afe84e"
+    }
+  }
+}

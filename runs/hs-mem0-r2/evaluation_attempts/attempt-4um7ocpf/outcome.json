@@ -1,0 +1,62 @@
+{
+  "attempt_id": "attempt-4um7ocpf",
+  "status": "complete",
+  "finished_at": "2026-12-04T05:37:42.499085+00:00",
+  "result": {
+    "test_rmse": 1.217252116108493,
+    "reference_test_rmse": 1.239425482649141,
+    "combined_score": 0.5045128767714293,
+    "llmbar_accuracy": {
+      "Natural": 0.62,
+      "Neighbor": 0.35074626865671643,
+      "GPTInst": 0.358695652173913,
+      "GPTOut": 0.5106382978723404,
+      "Manual": 0.3695652173913043,
+      "Adversarial": 0.3793103448275862
+    },
+    "reference_llmbar_accuracy": {
+      "Natural": 0.52,
+      "Neighbor": 0.11940298507462686,
+      "GPTInst": 0.14130434782608695,
+      "GPTOut": 0.425531914893617,
+      "Manual": 0.17391304347826086,
+      "Adversarial": 0.1786833855799373
+    },
+    "llmbar_ties": 9,
+    "reference_llmbar_ties": 18,
+    "standardized_coefficients": {
+      "content_word_coverage": 0.16433076704659752,
+      "response_content_precision": -0.019040523796645982,
+      "content_word_jaccard": -0.17412240986801436,
+      "response_content_word_diversity": 0.19469798190787901,
+      "response_word_repetition_rate": 0.13299737549333698,
+      "shared_content_word_count_capped": 0.09983142536928506,
+      "response_sentence_count_capped": 0.03778897138502896,
+      "response_paragraph_count_capped": -0.013127406412356647,
+      "response_bullet_count_capped": -0.14011763507499747,
+      "has_bullets": 0.230842660562232,
+      "has_heading": -0.007926939080675746,
+      "has_code": -0.006642896246199317,
+      "has_numeric_detail": -0.1055564241101852,
+      "example_request_with_illustration": 0.07445746946317895,
+      "has_direct_answer_opening": -0.016645383852620516,
+      "has_reasoning_signal": 0.024757257518301,
+      "has_second_person": 0.04587474137168989,
+      "has_refusal_signal": -0.03551077329803136,
+      "has_apology": -0.09933285606351247,
+      "has_hedging": -0.004344209591901068,
+      "user_requests_list": -0.05368523695089341,
+      "list_request_with_bullets": -0.011017989266174472,
+      "user_requests_steps": -0.018347369954426988,
+      "steps_request_with_list_format": 0.009742171663929078,
+      "user_requests_explanation": 0.01798689972879236,
+      "explanation_request_with_reasoning_signal": -0.013562828204908287,
+      "user_requests_code": 0.018085923503244374,
+      "code_request_with_code": 0.019477561930426476,
+      "user_requests_comparison": 0.040993157562462836,
+      "user_asks_yes_no_question": -0.015262640345803682,
+      "yes_no_question_with_direct_polarity": 0.034699040743892504,
+      "user_requests_examples": -0.023695122346926212
+    }
+  }
+}

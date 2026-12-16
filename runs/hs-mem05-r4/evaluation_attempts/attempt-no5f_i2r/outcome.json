@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-no5f_i2r",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:57.393012+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5038738680613566,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "ae01d09878db4fc4932e7c4d0b449df0f2f2601980f90d79c1652205c82fe992"
+    }
+  }
+}

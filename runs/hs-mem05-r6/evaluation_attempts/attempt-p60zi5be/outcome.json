@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-p60zi5be",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:47:36.572223+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030254804882093,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "39f7e789791ad67d648812dae244dfef635588ee78871e24d57231887f7053d8"
+    }
+  }
+}

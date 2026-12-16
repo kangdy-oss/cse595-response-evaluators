@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bopy2ncd",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:17.657772+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032113389365073,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "be870e5e8f4452bc467f25a1bfdd72480c907d0da74ccce1afb22c06e58a5af5"
+    }
+  }
+}

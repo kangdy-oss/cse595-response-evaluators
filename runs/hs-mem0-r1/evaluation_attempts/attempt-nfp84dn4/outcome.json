@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nfp84dn4",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:07:30.707102+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.50080564020925,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "bf636a77f1832ef9221826ab4bcb84f9d1dd4349cad7f577193149f056c3f8d4"
+    }
+  }
+}

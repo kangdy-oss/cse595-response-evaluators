@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-x6plmdkg",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:56.283241+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035396095971731,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a18e94dffc164994992ddd4ee0ad97451ffea78dcb5973bccfc65ade7a369e4f"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_kwnhwdy",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:15.043105+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027905902819447,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b50c9d5ed74eaa91a31629aeffca613b991aa660f5ad205ae9099cdc16e1d448"
+    }
+  }
+}

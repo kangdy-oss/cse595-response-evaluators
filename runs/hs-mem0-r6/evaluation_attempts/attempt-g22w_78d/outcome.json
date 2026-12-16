@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-g22w_78d",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:48:03.935121+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502442940402238,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "438ba283b63d4057d029f46d03a1d3d2700378aa9f8dd95b30ff42d662283570"
+    }
+  }
+}

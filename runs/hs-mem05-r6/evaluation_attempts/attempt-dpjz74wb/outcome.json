@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-dpjz74wb",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:43:00.214338+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5007836060369555,
+      "feature_count": 29.0
+    },
+    "details": {
+      "evaluation": "6dae015f264edc76972416f88d3772e62393a1f61e9f94531b0678c5ef2e4793"
+    }
+  }
+}

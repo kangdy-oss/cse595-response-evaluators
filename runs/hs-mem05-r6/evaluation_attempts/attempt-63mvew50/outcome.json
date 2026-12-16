@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-63mvew50",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:53:21.434471+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5039765072324888,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c8b86d3e975af24c9ae32632428e4b9e27e0159410339eea3e020f455b0e616d"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-spjg2cyw",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:30:45.864334+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5021724012227807,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e57ffeb50642fc9c218371ed4132e224683526aa9c4eab6964d6ac840d1320b9"
+    }
+  }
+}

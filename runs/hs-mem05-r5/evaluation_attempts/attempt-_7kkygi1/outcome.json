@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-_7kkygi1",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:25.614221+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033448874661918,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b806b17b09c7a7ef3f2e40747bb3ec22c93b98c471a995f3e9bb5c9e1a76076c"
+    }
+  }
+}

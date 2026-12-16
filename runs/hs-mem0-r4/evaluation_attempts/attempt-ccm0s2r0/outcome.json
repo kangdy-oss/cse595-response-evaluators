@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ccm0s2r0",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:18:05.129278+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006485417992977,
+      "feature_count": 30.0
+    },
+    "details": {
+      "evaluation": "224882a32309ab2719296f775746c6649de20bbdfec923d3ed673e8073096647"
+    }
+  }
+}

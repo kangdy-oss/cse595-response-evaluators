@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-bsgmcwdq",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:06.382949+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503237515144862,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "cdc2222d8c933a600459b32356f13eebe3975c4485088317b99df7f22b053175"
+    }
+  }
+}

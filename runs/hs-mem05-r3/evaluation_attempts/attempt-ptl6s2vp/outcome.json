@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ptl6s2vp",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:29:59.816570+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006714768738074,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "2d0ba5aa1800c4e93b85d5e948eddd73511d5baaeec595fa074fd2ea8772316d"
+    }
+  }
+}

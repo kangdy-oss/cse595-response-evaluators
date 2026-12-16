@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-o44lhpah",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:15:30.394180+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.504042214797618,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "bf58dcf04adfbd72201e6b41d036b79376560ffc9900af6e4d0e620497f1e55f"
+    }
+  }
+}

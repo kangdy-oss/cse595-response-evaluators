@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-n3fiodp5",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:18:11.236919+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.502543641478423,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "473799295132a6d27b7682d3daabe1c09b41180b7248ded6400d848020b4cd63"
+    }
+  }
+}

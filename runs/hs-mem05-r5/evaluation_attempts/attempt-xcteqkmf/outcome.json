@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xcteqkmf",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:30:20.286178+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029004534574334,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f2b879e713ccea01ea8bb504d7ea9a237d90af94daecc0480df2b0e8ef8cf062"
+    }
+  }
+}

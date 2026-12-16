@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-16guyoz6",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:35:56.236953+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040605658283546,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "1228686aea6adda4d363f43bca2ce67a47f3a3fb6b0f37eec7c570ce01b97844"
+    }
+  }
+}

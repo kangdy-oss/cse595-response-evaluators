@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-rhsx_bs2",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:40.534273+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025191720214793,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "9f77e5604853fecc3f7979a49d35dafc7fc77516010c1517dcabb45a297afa48"
+    }
+  }
+}

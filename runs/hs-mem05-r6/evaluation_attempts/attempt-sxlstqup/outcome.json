@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-sxlstqup",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:52:40.888983+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5044862133020118,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a33d1436a09a16059959d0a2ce92e772ac8fd9614c124c486bf938e169efdaa4"
+    }
+  }
+}

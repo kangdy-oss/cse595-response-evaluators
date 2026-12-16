@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-uam_rh7s",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:10:03.546847+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5010316910797507,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "73aa350032866cce75e618db67a82729cd6549e6b4737f4a832a640ef3dd5a67"
+    }
+  }
+}

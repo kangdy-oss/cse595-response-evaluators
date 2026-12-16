@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-blnq40ts",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:20:26.306932+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5024108439340224,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e06e831cb5da1aa0355b4215492e4c6a4a5b8abcea36438f96f8a0ec8759eac5"
+    }
+  }
+}

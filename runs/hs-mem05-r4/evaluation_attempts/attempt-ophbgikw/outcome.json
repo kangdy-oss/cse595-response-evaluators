@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ophbgikw",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:50.234250+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503717924698434,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a68cd844b54f5c1b060f2fe6b2bc116223c6d0719f57eee1416b64fe11e5d210"
+    }
+  }
+}

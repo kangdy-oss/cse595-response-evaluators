@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-x_m5u96k",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:26:15.354694+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035692197147439,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "46ae59340b3310ee666c24be8fb06149f1f6149ff0b1381bd6f0df7d04d2599d"
+    }
+  }
+}

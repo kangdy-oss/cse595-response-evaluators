@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cbu8_434",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:05:39.716060+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5047445308702387,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "92bb5142cf80b937f6fcbf4e6bfc8f950e95d63a9aec359776b36e631de4f35b"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cvowh4fv",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:20:39.303152+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5038024084726602,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "11fe27c9aa13be158383ddc342356a81d5c2359fbfcae4b24f95be57bd547855"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fuofwd2_",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:37:08.775778+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033771465025235,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e87126c1bcd134e66cfe9731eecf12756777737910ab721d276831d0325893be"
+    }
+  }
+}

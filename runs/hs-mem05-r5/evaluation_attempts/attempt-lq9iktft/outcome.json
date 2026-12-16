@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lq9iktft",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:50.476832+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033736053931908,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "9da346f5fee8f8083465b68e0077c3c68db32cc217f85f9d0b2ae83a189d94e6"
+    }
+  }
+}

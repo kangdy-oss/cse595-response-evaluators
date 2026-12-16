@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-xumxkbhg",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:32.455754+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5017379292724844,
+      "feature_count": 28.0
+    },
+    "details": {
+      "evaluation": "14472befc1bf609e163a4e7dbc0e51ea791b0d22467472cc2dfcc28ab1f7def0"
+    }
+  }
+}

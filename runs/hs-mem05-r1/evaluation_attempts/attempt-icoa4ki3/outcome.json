@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-icoa4ki3",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:15:30.248875+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035297538040931,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "478f77dc2ebf3e87f08506d02a49af1d67562ffa0246053f6f8993cc55acac50"
+    }
+  }
+}

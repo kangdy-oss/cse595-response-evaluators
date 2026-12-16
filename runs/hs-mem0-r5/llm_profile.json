@@ -1,0 +1,18 @@
+{
+  "llm": {
+    "api_base": "https://api.openai.com/v1",
+    "max_tokens": 32000,
+    "models": [
+      {
+        "name": "gpt-6-luna",
+        "weight": 1.0
+      }
+    ],
+    "reasoning_effort": "low",
+    "retries": 2,
+    "retry_delay": 5,
+    "temperature": null,
+    "timeout": 600,
+    "top_p": null
+  }
+}

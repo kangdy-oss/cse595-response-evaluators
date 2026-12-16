@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nbsi7pys",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:12:59.237885+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.504901361259742,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "16ac307bc515626b2c953d8737623b257e61ff18ea507429c3ed019af56743e0"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-snplv2ih",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:48:56.267864+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5010743938597628,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c29c87c129dbddd99354e71f46ba4e1ffc4cf60fcf9db0d536943b3f1a1683fa"
+    }
+  }
+}

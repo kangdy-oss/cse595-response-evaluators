@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-a_bumihz",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:18:52.553984+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030973867365992,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "5f614f7ae5f1f2ad04023d919e60ba1d986f74ba27a1e22bf6b48a464d539a8e"
+    }
+  }
+}

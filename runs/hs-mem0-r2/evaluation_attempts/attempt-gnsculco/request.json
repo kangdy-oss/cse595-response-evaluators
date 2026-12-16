@@ -1,0 +1,20 @@
+{
+  "attempt_id": "attempt-gnsculco",
+  "phase": "proposal",
+  "started_at": "2026-12-04T03:17:28.276071+00:00",
+  "code_sha256": "efc4a43aee40d126d68dc050485f302eb51ace5a4b364097a53da972a18463e9",
+  "source_redacted": false,
+  "context": {
+    "seeds": [
+      43
+    ],
+    "sample_index": 1,
+    "proposal_index": 16,
+    "league_key": null,
+    "problem": "helpsteer_problem.problem:PROBLEM",
+    "manifest_sha256": "2465cb9220a1bff040e59e2a4ae3d57c7e5b9fab5d00405399d4b9bedd8b3f2a",
+    "infrastructure_attempt": 1,
+    "infrastructure_max_attempts": 3,
+    "retry_of": null
+  }
+}

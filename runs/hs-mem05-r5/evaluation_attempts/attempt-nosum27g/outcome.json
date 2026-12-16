@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nosum27g",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:47.247829+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035403418172839,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d9b722afa95a6864feccf7e307cd7fb35af98193cf7487e05f688aaaba34b19f"
+    }
+  }
+}

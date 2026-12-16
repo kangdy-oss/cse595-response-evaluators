@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-hl8jmsll",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:33:16.371746+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5024518801886145,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b3be8a2330584bee5b7309e3d2f10d101c2933c2ce80c1f03609385344d49714"
+    }
+  }
+}

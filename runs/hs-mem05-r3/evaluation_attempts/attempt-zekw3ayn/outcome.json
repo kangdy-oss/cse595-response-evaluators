@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zekw3ayn",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:35:26.440429+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032273770437212,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "fe9a964020095aae57e9ba7d69a8b87d322c9bb0a0d82e3a69133b211d793aea"
+    }
+  }
+}

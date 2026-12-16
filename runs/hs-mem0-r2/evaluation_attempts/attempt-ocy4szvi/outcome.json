@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ocy4szvi",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:21:41.883048+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033062145730332,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "2bdb1151194836f61eafbbc538c009316ea8a2b23323957ed23403c8785d7665"
+    }
+  }
+}

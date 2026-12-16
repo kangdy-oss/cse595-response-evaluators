@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ekrsup0r",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:22:51.440475+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030938882006989,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "602fb722c0209d77af801590f3df5a660da0b31af33ea9c9f566007518ebe62f"
+    }
+  }
+}

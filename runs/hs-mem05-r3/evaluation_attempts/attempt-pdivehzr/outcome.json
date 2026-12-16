@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-pdivehzr",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:36:45.870007+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5027568339925171,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "5c866517e90d032f30711b2f83fe8168c6b44590452160e8bc8085d7cce5128e"
+    }
+  }
+}

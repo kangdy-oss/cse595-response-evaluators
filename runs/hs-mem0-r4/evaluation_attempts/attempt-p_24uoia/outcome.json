@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-p_24uoia",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:21:55.439403+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5025442118966519,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "f8a18a704011981d43d1f24dbdbc8e0cb5d575dbc528ddcc5f7bb7c382477d69"
+    }
+  }
+}

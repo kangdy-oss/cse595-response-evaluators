@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-aounsbi1",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:14:03.353204+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5049549445099013,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "dc430c2a006ac479e024c64d0347b0200fc226d11148346bedb1cd1a280e1fa6"
+    }
+  }
+}

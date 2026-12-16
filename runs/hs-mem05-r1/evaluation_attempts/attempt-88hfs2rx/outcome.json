@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-88hfs2rx",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:02:28.769042+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.50069011695807,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "692ae573da5d7ba9d3aabf02b052ad3cfb84b3fc66e23153622c8b43efb9f9da"
+    }
+  }
+}

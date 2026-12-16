@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-433s2sbk",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:10:10.750170+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503231190093442,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "efb6319fe368fd098d10e94f3750bc805fdb8407b91520789db240fd0e48c4d9"
+    }
+  }
+}

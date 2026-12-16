@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-awvywxdu",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:47:51.558424+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5011362157902872,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "2aca4ac886c6d88e434495ccb2dca18cd3e6338351edc393fc4a29926e4e5c86"
+    }
+  }
+}

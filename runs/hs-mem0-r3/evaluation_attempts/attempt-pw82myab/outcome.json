@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-pw82myab",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:36:31.596913+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5016488740211993,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "109541d5742e0d354a802a25a6825a01b8014ed94e1a6685efaffe440403dd73"
+    }
+  }
+}

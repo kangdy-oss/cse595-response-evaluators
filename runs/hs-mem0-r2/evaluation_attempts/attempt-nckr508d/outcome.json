@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-nckr508d",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:22:07.535288+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033369972782487,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "6cc01f1791480a33ed3440be19290b34b69ed31054760e5263ef19de8e35a412"
+    }
+  }
+}

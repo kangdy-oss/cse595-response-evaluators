@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-m8m_h5vf",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:09:42.573220+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5029277850574273,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "50c828c52b784abd9c97faa68d1db857541b99d85ee0b3b99e4c30d02a205327"
+    }
+  }
+}

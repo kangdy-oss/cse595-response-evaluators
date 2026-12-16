@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-fyn27a4s",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:11:52.454067+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5046812126440613,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "d2ca70207f9af8849490faeb54e8a1008a9b5d3a550e58eeb7f408e6f1954b22"
+    }
+  }
+}

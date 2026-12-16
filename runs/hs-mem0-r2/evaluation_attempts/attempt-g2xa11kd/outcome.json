@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-g2xa11kd",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:19:57.896325+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028971417619541,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "3a3fbf829a730d5671b6ad1dcbcfadc2909151962d9b2e18558f38af39c26ff3"
+    }
+  }
+}

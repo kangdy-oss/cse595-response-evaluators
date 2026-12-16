@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-vf1kpo5z",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:39:57.861589+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5023808023747336,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "31f4e1c814df85098db11233da652b82402bb046fc1ce06f257cfe56563bf77e"
+    }
+  }
+}

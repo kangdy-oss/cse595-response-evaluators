@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ziboaa3e",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:49:33.652778+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032727504598771,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "9d09696ba17155bda9b12eacbc1565376a278e92ea650769559825386fd51779"
+    }
+  }
+}

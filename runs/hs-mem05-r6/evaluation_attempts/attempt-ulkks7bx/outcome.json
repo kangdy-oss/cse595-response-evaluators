@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ulkks7bx",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:45:52.812525+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030859530162838,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a095537d2ea7acaa78c7adfaa11ea157afa85744f1e4d4e5c0115d43057c5c04"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-lbv243bn",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:20:58.684483+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030814911424454,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "2f6fb20fba8ebf84a4e1105190c2cf642cdfd97f43a294a4d2c432f6d5d051c4"
+    }
+  }
+}

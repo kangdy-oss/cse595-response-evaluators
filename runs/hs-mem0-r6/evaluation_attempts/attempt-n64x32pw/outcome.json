@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-n64x32pw",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:51:01.671208+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5037131865790926,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "fe0775c676c6fe50dc117172e661c6c27e78b62650bed4da3dcc67791fcec5cc"
+    }
+  }
+}

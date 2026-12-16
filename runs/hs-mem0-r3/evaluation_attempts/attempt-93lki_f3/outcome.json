@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-93lki_f3",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:31:40.803357+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5038680375822125,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "56f466671c1fb454ec421e036a4ac597e999dc7c29b6f2a14b2f8169df2ea211"
+    }
+  }
+}

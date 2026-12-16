@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ggb0_tvl",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:29:50.137179+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5004054438679025,
+      "feature_count": 26.0
+    },
+    "details": {
+      "evaluation": "4a52a38d294222dabaeea935dfce3cbd794d619ee2734dc8294f9c8027ed2002"
+    }
+  }
+}

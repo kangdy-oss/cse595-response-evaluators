@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-jojc0uep",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:16:32.536801+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.503366092600225,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c42f2aec4ae70b7222fb6c9008e64e9cf89bbbd3aed191659900cb7ffd0a07ed"
+    }
+  }
+}

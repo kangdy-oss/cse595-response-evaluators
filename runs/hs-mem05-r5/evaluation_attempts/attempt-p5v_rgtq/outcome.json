@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-p5v_rgtq",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:00.172966+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033992399316585,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b63f3d72da2c884eb2ea2d4314bb01cbd98223d5e190a9fbb72833e6a5e6af4e"
+    }
+  }
+}

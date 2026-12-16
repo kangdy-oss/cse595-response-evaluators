@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-jykagplr",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:53:30.131350+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5040426605132928,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "0dc7344f2c2f1e814efe4deb3cafb23ae3538248599999660d91b70f98d75f93"
+    }
+  }
+}

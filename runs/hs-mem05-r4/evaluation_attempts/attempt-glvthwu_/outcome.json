@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-glvthwu_",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:24:50.104806+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5036714354237319,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "a6af01bfd8449df571b69b2c2f2113464aed2731079a2978e338cd7b8c6ca01f"
+    }
+  }
+}

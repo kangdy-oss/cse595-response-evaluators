@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zetttteu",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:48:04.349664+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5028724913942729,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "439bef7648ef628c42ef911ba41963b184ae6b4ce48e647d35410e16289d80b3"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-zhlg7_96",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:23:01.108642+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5041455480445991,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "46db38a51ac14e1bebc8f153ba92c6fc46983e81dd0864029e6c2041dcc25a66"
+    }
+  }
+}

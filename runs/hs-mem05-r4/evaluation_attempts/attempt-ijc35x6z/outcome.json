@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-ijc35x6z",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:27:21.540435+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5034521746139353,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "74ca91443dddd61e21c464f512a0df3f87c1b2d2239262634eafd2ad17b46340"
+    }
+  }
+}

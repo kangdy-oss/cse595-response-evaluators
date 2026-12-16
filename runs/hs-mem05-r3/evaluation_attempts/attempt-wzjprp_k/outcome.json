@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-wzjprp_k",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:30:55.276534+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5032003307424933,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "e5becb894dbfffd46994d8ec48a3e2653d65bc636829ceaeb6d06bd93ea9acf9"
+    }
+  }
+}

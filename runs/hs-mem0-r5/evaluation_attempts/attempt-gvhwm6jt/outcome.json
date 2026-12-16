@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-gvhwm6jt",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:35:30.329702+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5010618025722122,
+      "feature_count": 31.0
+    },
+    "details": {
+      "evaluation": "95c4bf49789a270ad92aad4731f7a75f224c05f1f4f1e7d88139808171fc1625"
+    }
+  }
+}

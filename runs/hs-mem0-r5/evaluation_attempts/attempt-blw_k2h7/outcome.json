@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-blw_k2h7",
+  "status": "complete",
+  "finished_at": "2026-12-04T06:33:34.293860+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5030370913742079,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "c4b6b17a36d96ff5e6d8e598875e7499efe6749aa23068ed0c439d908bb22d50"
+    }
+  }
+}

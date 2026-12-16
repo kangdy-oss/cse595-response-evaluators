@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-t2rlyprf",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:11.276955+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033701084559196,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "b6e916f7853af91411d80c125591c85983ac6304bfef7a4a3fdba38f2e1b8b3a"
+    }
+  }
+}

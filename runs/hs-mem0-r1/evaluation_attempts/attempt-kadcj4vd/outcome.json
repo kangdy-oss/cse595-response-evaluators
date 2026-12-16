@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-kadcj4vd",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:03:37.690601+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5006821012347961,
+      "feature_count": 27.0
+    },
+    "details": {
+      "evaluation": "acdaf47f0fdd042dca7f8ce3b96646e1116eaa9c6652ebb8eabe17a4102920f1"
+    }
+  }
+}

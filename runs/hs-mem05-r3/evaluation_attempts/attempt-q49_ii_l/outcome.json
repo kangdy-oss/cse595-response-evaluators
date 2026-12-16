@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-q49_ii_l",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:29:30.755005+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5033858483219863,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "45c0936fef28b0de3992b72ce49ee0270f1f809fee5aa8042a4c0ce8dc17a3cf"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt_id": "attempt-cvtrau0p",
+  "status": "complete",
+  "finished_at": "2026-12-04T03:13:05.334876+00:00",
+  "result": {
+    "metrics": {
+      "combined_score": 0.5035279222073512,
+      "feature_count": 32.0
+    },
+    "details": {
+      "evaluation": "7c3e55d048188ccd749e2ddb0bdd846b4aea7a653f58b65b2ba48b09a18575d8"
+    }
+  }
+}
